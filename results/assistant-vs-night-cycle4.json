@@ -1,0 +1,5767 @@
+{
+  "assistant": "GPT-6.1 Sol",
+  "assistant_side": 0,
+  "engine_side": 1,
+  "model_source": "training/continuous/night-max-v03/cycle-000004/candidate.json",
+  "model_sha256": "b7374cb0d51ac51bf8d1ea727fe852b42e0c44f678f465d4697e3762dac17e81",
+  "engine_sha256": "4fe1c11492a735a63de0e66a7e56a1cdd4db560760750ee4dd0dd902695b055f",
+  "settings": {
+    "depth": 30,
+    "time_ms": 1000,
+    "nodes": 0,
+    "blend": 1.0,
+    "max_plies": 500
+  },
+  "rules": "KG-core-infinite-draw-v1",
+  "assistant_policy": "Each assistant move selected by GPT-6.1 Sol reasoning; literal rules oracle supplies legal one-step consequences and opponent immediate capture/tuz threats. No engine search queried on assistant turns.",
+  "initial_state": {
+    "pits": [
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9
+    ],
+    "scores": [
+      0,
+      0
+    ],
+    "tuzes": [
+      -1,
+      -1
+    ],
+    "side": 0
+  },
+  "trace": [
+    {
+      "side": 0,
+      "global_move": 6,
+      "local_pit_1based": 7,
+      "before": {
+        "pits": [
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9
+        ],
+        "scores": [
+          0,
+          0
+        ],
+        "tuzes": [
+          -1,
+          -1
+        ],
+        "side": 0
+      },
+      "after": {
+        "pits": [
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          1,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          0,
+          9,
+          9,
+          9
+        ],
+        "scores": [
+          10,
+          0
+        ],
+        "tuzes": [
+          -1,
+          -1
+        ],
+        "side": 1
+      },
+      "note": "Take the opening ten-stone capture while keeping the rear pits stocked.",
+      "search": null,
+      "terminal_after": null
+    },
+    {
+      "side": 1,
+      "global_move": 15,
+      "local_pit_1based": 7,
+      "before": {
+        "pits": [
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          1,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          0,
+          9,
+          9,
+          9
+        ],
+        "scores": [
+          10,
+          0
+        ],
+        "tuzes": [
+          -1,
+          -1
+        ],
+        "side": 1
+      },
+      "after": {
+        "pits": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          0,
+          1,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          0,
+          1,
+          10,
+          10
+        ],
+        "scores": [
+          10,
+          10
+        ],
+        "tuzes": [
+          -1,
+          -1
+        ],
+        "side": 0
+      },
+      "note": "",
+      "search": {
+        "depth": 12,
+        "global_move": 15,
+        "move": 7,
+        "nodes": 3552947,
+        "nps": 3552706,
+        "pv_global_zero_based": [
+          15,
+          8,
+          9,
+          1,
+          14,
+          0,
+          11,
+          3,
+          12,
+          8,
+          17,
+          0
+        ],
+        "score": -807,
+        "status": "estimate",
+        "time_ms": 1000.0676
+      },
+      "terminal_after": null
+    },
+    {
+      "side": 0,
+      "global_move": 8,
+      "local_pit_1based": 9,
+      "before": {
+        "pits": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          0,
+          1,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          0,
+          1,
+          10,
+          10
+        ],
+        "scores": [
+          10,
+          10
+        ],
+        "tuzes": [
+          -1,
+          -1
+        ],
+        "side": 0
+      },
+      "after": {
+        "pits": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          0,
+          1,
+          10,
+          1,
+          11,
+          11,
+          11,
+          11,
+          11,
+          1,
+          2,
+          11,
+          11
+        ],
+        "scores": [
+          10,
+          10
+        ],
+        "tuzes": [
+          -1,
+          -1
+        ],
+        "side": 1
+      },
+      "note": "Change opposing pit parity across the front row; this limits immediate captures to two.",
+      "search": null,
+      "terminal_after": null
+    },
+    {
+      "side": 1,
+      "global_move": 16,
+      "local_pit_1based": 8,
+      "before": {
+        "pits": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          0,
+          1,
+          10,
+          1,
+          11,
+          11,
+          11,
+          11,
+          11,
+          1,
+          2,
+          11,
+          11
+        ],
+        "scores": [
+          10,
+          10
+        ],
+        "tuzes": [
+          -1,
+          -1
+        ],
+        "side": 1
+      },
+      "after": {
+        "pits": [
+          11,
+          11,
+          11,
+          11,
+          11,
+          1,
+          2,
+          11,
+          0,
+          11,
+          11,
+          11,
+          11,
+          11,
+          1,
+          2,
+          1,
+          12
+        ],
+        "scores": [
+          10,
+          12
+        ],
+        "tuzes": [
+          -1,
+          -1
+        ],
+        "side": 0
+      },
+      "note": "",
+      "search": {
+        "depth": 12,
+        "global_move": 16,
+        "move": 8,
+        "nodes": 3610322,
+        "nps": 3610193,
+        "pv_global_zero_based": [
+          16,
+          1,
+          13,
+          4,
+          17,
+          3,
+          17,
+          2,
+          13,
+          7,
+          9,
+          8
+        ],
+        "score": -532,
+        "status": "estimate",
+        "time_ms": 1000.0357
+      },
+      "terminal_after": null
+    },
+    {
+      "side": 0,
+      "global_move": 2,
+      "local_pit_1based": 3,
+      "before": {
+        "pits": [
+          11,
+          11,
+          11,
+          11,
+          11,
+          1,
+          2,
+          11,
+          0,
+          11,
+          11,
+          11,
+          11,
+          11,
+          1,
+          2,
+          1,
+          12
+        ],
+        "scores": [
+          10,
+          12
+        ],
+        "tuzes": [
+          -1,
+          -1
+        ],
+        "side": 0
+      },
+      "after": {
+        "pits": [
+          11,
+          11,
+          1,
+          12,
+          12,
+          2,
+          3,
+          12,
+          1,
+          12,
+          12,
+          12,
+          0,
+          11,
+          1,
+          2,
+          1,
+          12
+        ],
+        "scores": [
+          22,
+          12
+        ],
+        "tuzes": [
+          -1,
+          -1
+        ],
+        "side": 1
+      },
+      "note": "Bank twelve stones and empty a middle opponent pit; accept a possible tuz threat in exchange for the material lead.",
+      "search": null,
+      "terminal_after": null
+    },
+    {
+      "side": 1,
+      "global_move": 13,
+      "local_pit_1based": 5,
+      "before": {
+        "pits": [
+          11,
+          11,
+          1,
+          12,
+          12,
+          2,
+          3,
+          12,
+          1,
+          12,
+          12,
+          12,
+          0,
+          11,
+          1,
+          2,
+          1,
+          12
+        ],
+        "scores": [
+          22,
+          12
+        ],
+        "tuzes": [
+          -1,
+          -1
+        ],
+        "side": 1
+      },
+      "after": {
+        "pits": [
+          12,
+          12,
+          2,
+          13,
+          13,
+          0,
+          3,
+          12,
+          1,
+          12,
+          12,
+          12,
+          0,
+          1,
+          2,
+          3,
+          2,
+          13
+        ],
+        "scores": [
+          22,
+          15
+        ],
+        "tuzes": [
+          -1,
+          5
+        ],
+        "side": 0
+      },
+      "note": "",
+      "search": {
+        "depth": 13,
+        "global_move": 13,
+        "move": 5,
+        "nodes": 3821873,
+        "nps": 3821614,
+        "pv_global_zero_based": [
+          13,
+          3,
+          17,
+          7,
+          11,
+          1,
+          9,
+          0,
+          13,
+          8,
+          14,
+          2,
+          17
+        ],
+        "score": 274,
+        "status": "estimate",
+        "time_ms": 1000.0676
+      },
+      "terminal_after": null
+    },
+    {
+      "side": 0,
+      "global_move": 4,
+      "local_pit_1based": 5,
+      "before": {
+        "pits": [
+          12,
+          12,
+          2,
+          13,
+          13,
+          0,
+          3,
+          12,
+          1,
+          12,
+          12,
+          12,
+          0,
+          1,
+          2,
+          3,
+          2,
+          13
+        ],
+        "scores": [
+          22,
+          15
+        ],
+        "tuzes": [
+          -1,
+          5
+        ],
+        "side": 0
+      },
+      "after": {
+        "pits": [
+          12,
+          12,
+          2,
+          13,
+          1,
+          0,
+          4,
+          13,
+          2,
+          13,
+          13,
+          13,
+          1,
+          2,
+          3,
+          4,
+          0,
+          13
+        ],
+        "scores": [
+          25,
+          16
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "note": "Create my own tuz on opponent pit eight to counter the engine tuz; long-term collection outweighs the immediate reply capture.",
+      "search": null,
+      "terminal_after": null
+    },
+    {
+      "side": 1,
+      "global_move": 9,
+      "local_pit_1based": 1,
+      "before": {
+        "pits": [
+          12,
+          12,
+          2,
+          13,
+          1,
+          0,
+          4,
+          13,
+          2,
+          13,
+          13,
+          13,
+          1,
+          2,
+          3,
+          4,
+          0,
+          13
+        ],
+        "scores": [
+          25,
+          16
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "after": {
+        "pits": [
+          13,
+          13,
+          3,
+          0,
+          1,
+          0,
+          4,
+          13,
+          2,
+          1,
+          14,
+          14,
+          2,
+          3,
+          4,
+          5,
+          0,
+          14
+        ],
+        "scores": [
+          26,
+          30
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "note": "",
+      "search": {
+        "depth": 13,
+        "global_move": 9,
+        "move": 1,
+        "nodes": 3862044,
+        "nps": 3861876,
+        "pv_global_zero_based": [
+          9,
+          7,
+          17,
+          0,
+          10,
+          1,
+          10,
+          2,
+          9,
+          4,
+          11,
+          6,
+          9
+        ],
+        "score": 590,
+        "status": "estimate",
+        "time_ms": 1000.0435
+      },
+      "terminal_after": null
+    },
+    {
+      "side": 0,
+      "global_move": 1,
+      "local_pit_1based": 2,
+      "before": {
+        "pits": [
+          13,
+          13,
+          3,
+          0,
+          1,
+          0,
+          4,
+          13,
+          2,
+          1,
+          14,
+          14,
+          2,
+          3,
+          4,
+          5,
+          0,
+          14
+        ],
+        "scores": [
+          26,
+          30
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "after": {
+        "pits": [
+          13,
+          1,
+          4,
+          1,
+          2,
+          0,
+          5,
+          14,
+          3,
+          2,
+          15,
+          15,
+          3,
+          0,
+          4,
+          5,
+          0,
+          14
+        ],
+        "scores": [
+          30,
+          31
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "note": "Capture four and spread the rear stack, reducing the largest immediate reply from fourteen to seven.",
+      "search": null,
+      "terminal_after": null
+    },
+    {
+      "side": 1,
+      "global_move": 10,
+      "local_pit_1based": 2,
+      "before": {
+        "pits": [
+          13,
+          1,
+          4,
+          1,
+          2,
+          0,
+          5,
+          14,
+          3,
+          2,
+          15,
+          15,
+          3,
+          0,
+          4,
+          5,
+          0,
+          14
+        ],
+        "scores": [
+          30,
+          31
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "after": {
+        "pits": [
+          14,
+          2,
+          5,
+          2,
+          3,
+          0,
+          0,
+          14,
+          3,
+          2,
+          1,
+          16,
+          4,
+          1,
+          5,
+          6,
+          0,
+          15
+        ],
+        "scores": [
+          31,
+          38
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "note": "",
+      "search": {
+        "depth": 13,
+        "global_move": 10,
+        "move": 2,
+        "nodes": 3984171,
+        "nps": 3983990,
+        "pv_global_zero_based": [
+          10,
+          0,
+          9,
+          0,
+          9,
+          3,
+          11,
+          0,
+          9,
+          3,
+          13,
+          1,
+          11
+        ],
+        "score": 526,
+        "status": "estimate",
+        "time_ms": 1000.0452
+      },
+      "terminal_after": null
+    },
+    {
+      "side": 0,
+      "global_move": 0,
+      "local_pit_1based": 1,
+      "before": {
+        "pits": [
+          14,
+          2,
+          5,
+          2,
+          3,
+          0,
+          0,
+          14,
+          3,
+          2,
+          1,
+          16,
+          4,
+          1,
+          5,
+          6,
+          0,
+          15
+        ],
+        "scores": [
+          31,
+          38
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "after": {
+        "pits": [
+          1,
+          3,
+          6,
+          3,
+          4,
+          0,
+          1,
+          15,
+          4,
+          3,
+          2,
+          17,
+          5,
+          0,
+          5,
+          6,
+          0,
+          15
+        ],
+        "scores": [
+          33,
+          39
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "note": "Empty the rear stack with a two-stone capture while keeping immediate enemy capture small.",
+      "search": null,
+      "terminal_after": null
+    },
+    {
+      "side": 1,
+      "global_move": 17,
+      "local_pit_1based": 9,
+      "before": {
+        "pits": [
+          1,
+          3,
+          6,
+          3,
+          4,
+          0,
+          1,
+          15,
+          4,
+          3,
+          2,
+          17,
+          5,
+          0,
+          5,
+          6,
+          0,
+          15
+        ],
+        "scores": [
+          33,
+          39
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "after": {
+        "pits": [
+          2,
+          4,
+          7,
+          4,
+          5,
+          0,
+          2,
+          16,
+          5,
+          4,
+          3,
+          18,
+          6,
+          1,
+          5,
+          6,
+          0,
+          1
+        ],
+        "scores": [
+          33,
+          40
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "note": "",
+      "search": {
+        "depth": 12,
+        "global_move": 17,
+        "move": 9,
+        "nodes": 3998529,
+        "nps": 3998350,
+        "pv_global_zero_based": [
+          17,
+          2,
+          10,
+          8,
+          9,
+          2,
+          17,
+          1,
+          11,
+          8,
+          10,
+          8
+        ],
+        "score": 492,
+        "status": "estimate",
+        "time_ms": 1000.0447
+      },
+      "terminal_after": null
+    },
+    {
+      "side": 0,
+      "global_move": 2,
+      "local_pit_1based": 3,
+      "before": {
+        "pits": [
+          2,
+          4,
+          7,
+          4,
+          5,
+          0,
+          2,
+          16,
+          5,
+          4,
+          3,
+          18,
+          6,
+          1,
+          5,
+          6,
+          0,
+          1
+        ],
+        "scores": [
+          33,
+          40
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "after": {
+        "pits": [
+          2,
+          4,
+          1,
+          5,
+          6,
+          0,
+          3,
+          17,
+          6,
+          4,
+          3,
+          18,
+          6,
+          1,
+          5,
+          6,
+          0,
+          1
+        ],
+        "scores": [
+          33,
+          41
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "note": "Remove the vulnerable seven-stone pile and develop forward; avoid the immediate eight-stone capture.",
+      "search": null,
+      "terminal_after": null
+    },
+    {
+      "side": 1,
+      "global_move": 17,
+      "local_pit_1based": 9,
+      "before": {
+        "pits": [
+          2,
+          4,
+          1,
+          5,
+          6,
+          0,
+          3,
+          17,
+          6,
+          4,
+          3,
+          18,
+          6,
+          1,
+          5,
+          6,
+          0,
+          1
+        ],
+        "scores": [
+          33,
+          41
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "after": {
+        "pits": [
+          3,
+          4,
+          1,
+          5,
+          6,
+          0,
+          3,
+          17,
+          6,
+          4,
+          3,
+          18,
+          6,
+          1,
+          5,
+          6,
+          0,
+          0
+        ],
+        "scores": [
+          33,
+          41
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "note": "",
+      "search": {
+        "depth": 12,
+        "global_move": 17,
+        "move": 9,
+        "nodes": 3827013,
+        "nps": 3826850,
+        "pv_global_zero_based": [
+          17,
+          0,
+          14,
+          1,
+          9,
+          2,
+          11,
+          3,
+          17,
+          7,
+          9,
+          0
+        ],
+        "score": 557,
+        "status": "estimate",
+        "time_ms": 1000.0424
+      },
+      "terminal_after": null
+    },
+    {
+      "side": 0,
+      "global_move": 8,
+      "local_pit_1based": 9,
+      "before": {
+        "pits": [
+          3,
+          4,
+          1,
+          5,
+          6,
+          0,
+          3,
+          17,
+          6,
+          4,
+          3,
+          18,
+          6,
+          1,
+          5,
+          6,
+          0,
+          0
+        ],
+        "scores": [
+          33,
+          41
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "after": {
+        "pits": [
+          3,
+          4,
+          1,
+          5,
+          6,
+          0,
+          3,
+          17,
+          1,
+          5,
+          4,
+          19,
+          7,
+          0,
+          5,
+          6,
+          0,
+          0
+        ],
+        "scores": [
+          35,
+          41
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "note": "Take two on the far side and reduce the forward pile; keep the rear pits as move reserves.",
+      "search": null,
+      "terminal_after": null
+    },
+    {
+      "side": 1,
+      "global_move": 14,
+      "local_pit_1based": 6,
+      "before": {
+        "pits": [
+          3,
+          4,
+          1,
+          5,
+          6,
+          0,
+          3,
+          17,
+          1,
+          5,
+          4,
+          19,
+          7,
+          0,
+          5,
+          6,
+          0,
+          0
+        ],
+        "scores": [
+          35,
+          41
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "after": {
+        "pits": [
+          0,
+          4,
+          1,
+          5,
+          6,
+          0,
+          3,
+          17,
+          1,
+          5,
+          4,
+          19,
+          7,
+          0,
+          1,
+          7,
+          0,
+          1
+        ],
+        "scores": [
+          36,
+          45
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "note": "",
+      "search": {
+        "depth": 13,
+        "global_move": 14,
+        "move": 6,
+        "nodes": 3969849,
+        "nps": 3969679,
+        "pv_global_zero_based": [
+          14,
+          1,
+          10,
+          8,
+          11,
+          0,
+          12,
+          8,
+          12
+        ],
+        "score": 620,
+        "status": "estimate",
+        "time_ms": 1000.0426
+      },
+      "terminal_after": null
+    },
+    {
+      "side": 0,
+      "global_move": 8,
+      "local_pit_1based": 9,
+      "before": {
+        "pits": [
+          0,
+          4,
+          1,
+          5,
+          6,
+          0,
+          3,
+          17,
+          1,
+          5,
+          4,
+          19,
+          7,
+          0,
+          1,
+          7,
+          0,
+          1
+        ],
+        "scores": [
+          36,
+          45
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "after": {
+        "pits": [
+          0,
+          4,
+          1,
+          5,
+          6,
+          0,
+          3,
+          17,
+          0,
+          0,
+          4,
+          19,
+          7,
+          0,
+          1,
+          7,
+          0,
+          1
+        ],
+        "scores": [
+          42,
+          45
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "note": "Use the singleton to capture six without distributing another stone into the enemy tuz.",
+      "search": null,
+      "terminal_after": null
+    },
+    {
+      "side": 1,
+      "global_move": 15,
+      "local_pit_1based": 7,
+      "before": {
+        "pits": [
+          0,
+          4,
+          1,
+          5,
+          6,
+          0,
+          3,
+          17,
+          0,
+          0,
+          4,
+          19,
+          7,
+          0,
+          1,
+          7,
+          0,
+          1
+        ],
+        "scores": [
+          42,
+          45
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "after": {
+        "pits": [
+          1,
+          5,
+          2,
+          0,
+          6,
+          0,
+          3,
+          17,
+          0,
+          0,
+          4,
+          19,
+          7,
+          0,
+          1,
+          1,
+          0,
+          2
+        ],
+        "scores": [
+          43,
+          51
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "note": "",
+      "search": {
+        "depth": 13,
+        "global_move": 15,
+        "move": 7,
+        "nodes": 4022333,
+        "nps": 4022168,
+        "pv_global_zero_based": [
+          15,
+          7,
+          9,
+          2,
+          14,
+          3,
+          13,
+          7,
+          14,
+          6,
+          17
+        ],
+        "score": 787,
+        "status": "estimate",
+        "time_ms": 1000.0408
+      },
+      "terminal_after": null
+    },
+    {
+      "side": 0,
+      "global_move": 7,
+      "local_pit_1based": 8,
+      "before": {
+        "pits": [
+          1,
+          5,
+          2,
+          0,
+          6,
+          0,
+          3,
+          17,
+          0,
+          0,
+          4,
+          19,
+          7,
+          0,
+          1,
+          1,
+          0,
+          2
+        ],
+        "scores": [
+          43,
+          51
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "after": {
+        "pits": [
+          2,
+          6,
+          3,
+          1,
+          7,
+          0,
+          3,
+          1,
+          1,
+          1,
+          5,
+          20,
+          8,
+          1,
+          2,
+          2,
+          0,
+          3
+        ],
+        "scores": [
+          44,
+          52
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "note": "Release the seventeen-stone stack before it becomes vulnerable; collect through my tuz and restore rear mobility.",
+      "search": null,
+      "terminal_after": null
+    },
+    {
+      "side": 1,
+      "global_move": 9,
+      "local_pit_1based": 1,
+      "before": {
+        "pits": [
+          2,
+          6,
+          3,
+          1,
+          7,
+          0,
+          3,
+          1,
+          1,
+          1,
+          5,
+          20,
+          8,
+          1,
+          2,
+          2,
+          0,
+          3
+        ],
+        "scores": [
+          44,
+          52
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "after": {
+        "pits": [
+          2,
+          6,
+          3,
+          1,
+          7,
+          0,
+          3,
+          1,
+          1,
+          0,
+          6,
+          20,
+          8,
+          1,
+          2,
+          2,
+          0,
+          3
+        ],
+        "scores": [
+          44,
+          52
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "note": "",
+      "search": {
+        "depth": 13,
+        "global_move": 9,
+        "move": 1,
+        "nodes": 3996687,
+        "nps": 3996517,
+        "pv_global_zero_based": [
+          9,
+          2,
+          14,
+          3,
+          14
+        ],
+        "score": 736,
+        "status": "estimate",
+        "time_ms": 1000.0425
+      },
+      "terminal_after": null
+    },
+    {
+      "side": 0,
+      "global_move": 4,
+      "local_pit_1based": 5,
+      "before": {
+        "pits": [
+          2,
+          6,
+          3,
+          1,
+          7,
+          0,
+          3,
+          1,
+          1,
+          0,
+          6,
+          20,
+          8,
+          1,
+          2,
+          2,
+          0,
+          3
+        ],
+        "scores": [
+          44,
+          52
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "after": {
+        "pits": [
+          2,
+          6,
+          3,
+          1,
+          1,
+          0,
+          4,
+          2,
+          2,
+          1,
+          7,
+          20,
+          8,
+          1,
+          2,
+          2,
+          0,
+          3
+        ],
+        "scores": [
+          44,
+          53
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "note": "Develop the seven stones toward the opponent and prepare a small capture from pit seven.",
+      "search": null,
+      "terminal_after": null
+    },
+    {
+      "side": 1,
+      "global_move": 11,
+      "local_pit_1based": 3,
+      "before": {
+        "pits": [
+          2,
+          6,
+          3,
+          1,
+          1,
+          0,
+          4,
+          2,
+          2,
+          1,
+          7,
+          20,
+          8,
+          1,
+          2,
+          2,
+          0,
+          3
+        ],
+        "scores": [
+          44,
+          53
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "after": {
+        "pits": [
+          3,
+          7,
+          4,
+          2,
+          2,
+          0,
+          5,
+          3,
+          3,
+          2,
+          8,
+          2,
+          10,
+          2,
+          3,
+          3,
+          0,
+          4
+        ],
+        "scores": [
+          45,
+          54
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "note": "",
+      "search": {
+        "depth": 12,
+        "global_move": 11,
+        "move": 3,
+        "nodes": 4028557,
+        "nps": 4028382,
+        "pv_global_zero_based": [
+          11,
+          3,
+          13,
+          2,
+          17,
+          6,
+          10,
+          7,
+          9,
+          0,
+          17,
+          1
+        ],
+        "score": 1065,
+        "status": "estimate",
+        "time_ms": 1000.0434
+      },
+      "terminal_after": null
+    },
+    {
+      "side": 0,
+      "global_move": 7,
+      "local_pit_1based": 8,
+      "before": {
+        "pits": [
+          3,
+          7,
+          4,
+          2,
+          2,
+          0,
+          5,
+          3,
+          3,
+          2,
+          8,
+          2,
+          10,
+          2,
+          3,
+          3,
+          0,
+          4
+        ],
+        "scores": [
+          45,
+          54
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "after": {
+        "pits": [
+          3,
+          7,
+          4,
+          2,
+          2,
+          0,
+          5,
+          1,
+          4,
+          3,
+          8,
+          2,
+          10,
+          2,
+          3,
+          3,
+          0,
+          4
+        ],
+        "scores": [
+          45,
+          54
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "note": "Advance three stones without feeding the enemy tuz and avoid every immediate enemy capture.",
+      "search": null,
+      "terminal_after": null
+    },
+    {
+      "side": 1,
+      "global_move": 14,
+      "local_pit_1based": 6,
+      "before": {
+        "pits": [
+          3,
+          7,
+          4,
+          2,
+          2,
+          0,
+          5,
+          1,
+          4,
+          3,
+          8,
+          2,
+          10,
+          2,
+          3,
+          3,
+          0,
+          4
+        ],
+        "scores": [
+          45,
+          54
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "after": {
+        "pits": [
+          3,
+          7,
+          4,
+          2,
+          2,
+          0,
+          5,
+          1,
+          4,
+          3,
+          8,
+          2,
+          10,
+          2,
+          1,
+          4,
+          0,
+          4
+        ],
+        "scores": [
+          46,
+          54
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "note": "",
+      "search": {
+        "depth": 13,
+        "global_move": 14,
+        "move": 6,
+        "nodes": 4125843,
+        "nps": 4125661,
+        "pv_global_zero_based": [
+          14,
+          2,
+          15,
+          2,
+          11,
+          8,
+          9,
+          6,
+          13,
+          3,
+          9,
+          3,
+          9
+        ],
+        "score": 1142,
+        "status": "estimate",
+        "time_ms": 1000.044
+      },
+      "terminal_after": null
+    },
+    {
+      "side": 0,
+      "global_move": 8,
+      "local_pit_1based": 9,
+      "before": {
+        "pits": [
+          3,
+          7,
+          4,
+          2,
+          2,
+          0,
+          5,
+          1,
+          4,
+          3,
+          8,
+          2,
+          10,
+          2,
+          1,
+          4,
+          0,
+          4
+        ],
+        "scores": [
+          46,
+          54
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "after": {
+        "pits": [
+          3,
+          7,
+          4,
+          2,
+          2,
+          0,
+          5,
+          1,
+          1,
+          4,
+          9,
+          3,
+          10,
+          2,
+          1,
+          4,
+          0,
+          4
+        ],
+        "scores": [
+          46,
+          54
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "note": "Change the front-row parity and threaten a ten-stone capture from pit seven on the next turn.",
+      "search": null,
+      "terminal_after": null
+    },
+    {
+      "side": 1,
+      "global_move": 9,
+      "local_pit_1based": 1,
+      "before": {
+        "pits": [
+          3,
+          7,
+          4,
+          2,
+          2,
+          0,
+          5,
+          1,
+          1,
+          4,
+          9,
+          3,
+          10,
+          2,
+          1,
+          4,
+          0,
+          4
+        ],
+        "scores": [
+          46,
+          54
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "after": {
+        "pits": [
+          3,
+          7,
+          4,
+          2,
+          2,
+          0,
+          5,
+          1,
+          1,
+          1,
+          10,
+          4,
+          11,
+          2,
+          1,
+          4,
+          0,
+          4
+        ],
+        "scores": [
+          46,
+          54
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "note": "",
+      "search": {
+        "depth": 14,
+        "global_move": 9,
+        "move": 1,
+        "nodes": 4137958,
+        "nps": 4137767,
+        "pv_global_zero_based": [
+          9,
+          8,
+          14,
+          0,
+          17,
+          0,
+          17,
+          6,
+          9,
+          6,
+          13,
+          7,
+          13,
+          8
+        ],
+        "score": 1568,
+        "status": "estimate",
+        "time_ms": 1000.0461
+      },
+      "terminal_after": null
+    },
+    {
+      "side": 0,
+      "global_move": 6,
+      "local_pit_1based": 7,
+      "before": {
+        "pits": [
+          3,
+          7,
+          4,
+          2,
+          2,
+          0,
+          5,
+          1,
+          1,
+          1,
+          10,
+          4,
+          11,
+          2,
+          1,
+          4,
+          0,
+          4
+        ],
+        "scores": [
+          46,
+          54
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "after": {
+        "pits": [
+          3,
+          7,
+          4,
+          2,
+          2,
+          0,
+          1,
+          2,
+          2,
+          2,
+          11,
+          4,
+          11,
+          2,
+          1,
+          4,
+          0,
+          4
+        ],
+        "scores": [
+          46,
+          54
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "note": "Alter the opponent ten-stone stack parity to prevent the eight-stone capture of my rear pit.",
+      "search": null,
+      "terminal_after": null
+    },
+    {
+      "side": 1,
+      "global_move": 14,
+      "local_pit_1based": 6,
+      "before": {
+        "pits": [
+          3,
+          7,
+          4,
+          2,
+          2,
+          0,
+          1,
+          2,
+          2,
+          2,
+          11,
+          4,
+          11,
+          2,
+          1,
+          4,
+          0,
+          4
+        ],
+        "scores": [
+          46,
+          54
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "after": {
+        "pits": [
+          3,
+          7,
+          4,
+          2,
+          2,
+          0,
+          1,
+          2,
+          2,
+          2,
+          11,
+          4,
+          11,
+          2,
+          0,
+          5,
+          0,
+          4
+        ],
+        "scores": [
+          46,
+          54
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "note": "",
+      "search": {
+        "depth": 13,
+        "global_move": 14,
+        "move": 6,
+        "nodes": 4185814,
+        "nps": 4185643,
+        "pv_global_zero_based": [
+          14,
+          0,
+          17,
+          0,
+          9,
+          8,
+          17,
+          7,
+          13,
+          6,
+          11,
+          7,
+          13
+        ],
+        "score": 1527,
+        "status": "estimate",
+        "time_ms": 1000.0407
+      },
+      "terminal_after": null
+    },
+    {
+      "side": 0,
+      "global_move": 1,
+      "local_pit_1based": 2,
+      "before": {
+        "pits": [
+          3,
+          7,
+          4,
+          2,
+          2,
+          0,
+          1,
+          2,
+          2,
+          2,
+          11,
+          4,
+          11,
+          2,
+          0,
+          5,
+          0,
+          4
+        ],
+        "scores": [
+          46,
+          54
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "after": {
+        "pits": [
+          3,
+          1,
+          5,
+          3,
+          3,
+          0,
+          2,
+          3,
+          2,
+          2,
+          11,
+          4,
+          11,
+          2,
+          0,
+          5,
+          0,
+          4
+        ],
+        "scores": [
+          46,
+          55
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "note": "Evacuate the seven-stone rear pile before the engine can capture eight from it.",
+      "search": null,
+      "terminal_after": null
+    },
+    {
+      "side": 1,
+      "global_move": 17,
+      "local_pit_1based": 9,
+      "before": {
+        "pits": [
+          3,
+          1,
+          5,
+          3,
+          3,
+          0,
+          2,
+          3,
+          2,
+          2,
+          11,
+          4,
+          11,
+          2,
+          0,
+          5,
+          0,
+          4
+        ],
+        "scores": [
+          46,
+          55
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "after": {
+        "pits": [
+          4,
+          2,
+          0,
+          3,
+          3,
+          0,
+          2,
+          3,
+          2,
+          2,
+          11,
+          4,
+          11,
+          2,
+          0,
+          5,
+          0,
+          1
+        ],
+        "scores": [
+          46,
+          61
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "note": "",
+      "search": {
+        "depth": 13,
+        "global_move": 17,
+        "move": 9,
+        "nodes": 4176737,
+        "nps": 4176566,
+        "pv_global_zero_based": [
+          17,
+          7,
+          9,
+          3,
+          13,
+          6,
+          11,
+          3,
+          11,
+          6,
+          10,
+          0,
+          12
+        ],
+        "score": 1938,
+        "status": "estimate",
+        "time_ms": 1000.0408
+      },
+      "terminal_after": null
+    },
+    {
+      "side": 0,
+      "global_move": 3,
+      "local_pit_1based": 4,
+      "before": {
+        "pits": [
+          4,
+          2,
+          0,
+          3,
+          3,
+          0,
+          2,
+          3,
+          2,
+          2,
+          11,
+          4,
+          11,
+          2,
+          0,
+          5,
+          0,
+          1
+        ],
+        "scores": [
+          46,
+          61
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "after": {
+        "pits": [
+          4,
+          2,
+          0,
+          1,
+          4,
+          0,
+          2,
+          3,
+          2,
+          2,
+          11,
+          4,
+          11,
+          2,
+          0,
+          5,
+          0,
+          1
+        ],
+        "scores": [
+          46,
+          62
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "note": "Change the middle parity to deny immediate captures from either large opposing stack.",
+      "search": null,
+      "terminal_after": null
+    },
+    {
+      "side": 1,
+      "global_move": 9,
+      "local_pit_1based": 1,
+      "before": {
+        "pits": [
+          4,
+          2,
+          0,
+          1,
+          4,
+          0,
+          2,
+          3,
+          2,
+          2,
+          11,
+          4,
+          11,
+          2,
+          0,
+          5,
+          0,
+          1
+        ],
+        "scores": [
+          46,
+          62
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "after": {
+        "pits": [
+          4,
+          2,
+          0,
+          1,
+          4,
+          0,
+          2,
+          3,
+          2,
+          1,
+          12,
+          4,
+          11,
+          2,
+          0,
+          5,
+          0,
+          1
+        ],
+        "scores": [
+          46,
+          62
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "note": "",
+      "search": {
+        "depth": 13,
+        "global_move": 9,
+        "move": 1,
+        "nodes": 4179561,
+        "nps": 4179397,
+        "pv_global_zero_based": [
+          9,
+          8,
+          15,
+          7,
+          17,
+          1,
+          11,
+          1,
+          12,
+          2,
+          17,
+          8,
+          12
+        ],
+        "score": 2103,
+        "status": "estimate",
+        "time_ms": 1000.0391
+      },
+      "terminal_after": null
+    },
+    {
+      "side": 0,
+      "global_move": 8,
+      "local_pit_1based": 9,
+      "before": {
+        "pits": [
+          4,
+          2,
+          0,
+          1,
+          4,
+          0,
+          2,
+          3,
+          2,
+          1,
+          12,
+          4,
+          11,
+          2,
+          0,
+          5,
+          0,
+          1
+        ],
+        "scores": [
+          46,
+          62
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "after": {
+        "pits": [
+          4,
+          2,
+          0,
+          1,
+          4,
+          0,
+          2,
+          3,
+          1,
+          0,
+          12,
+          4,
+          11,
+          2,
+          0,
+          5,
+          0,
+          1
+        ],
+        "scores": [
+          48,
+          62
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "note": "Take the available two-stone capture while keeping the three-stone pit seven reserve.",
+      "search": null,
+      "terminal_after": null
+    },
+    {
+      "side": 1,
+      "global_move": 15,
+      "local_pit_1based": 7,
+      "before": {
+        "pits": [
+          4,
+          2,
+          0,
+          1,
+          4,
+          0,
+          2,
+          3,
+          1,
+          0,
+          12,
+          4,
+          11,
+          2,
+          0,
+          5,
+          0,
+          1
+        ],
+        "scores": [
+          48,
+          62
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "after": {
+        "pits": [
+          5,
+          3,
+          0,
+          1,
+          4,
+          0,
+          2,
+          3,
+          1,
+          0,
+          12,
+          4,
+          11,
+          2,
+          0,
+          1,
+          0,
+          2
+        ],
+        "scores": [
+          49,
+          62
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "note": "",
+      "search": {
+        "depth": 14,
+        "global_move": 15,
+        "move": 7,
+        "nodes": 4210954,
+        "nps": 4210761,
+        "pv_global_zero_based": [
+          15,
+          1,
+          17,
+          1,
+          13,
+          7,
+          14,
+          8,
+          13,
+          7,
+          14,
+          6,
+          11,
+          2
+        ],
+        "score": 2085,
+        "status": "estimate",
+        "time_ms": 1000.0458
+      },
+      "terminal_after": null
+    },
+    {
+      "side": 0,
+      "global_move": 0,
+      "local_pit_1based": 1,
+      "before": {
+        "pits": [
+          5,
+          3,
+          0,
+          1,
+          4,
+          0,
+          2,
+          3,
+          1,
+          0,
+          12,
+          4,
+          11,
+          2,
+          0,
+          1,
+          0,
+          2
+        ],
+        "scores": [
+          49,
+          62
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "after": {
+        "pits": [
+          1,
+          4,
+          1,
+          2,
+          5,
+          0,
+          2,
+          3,
+          1,
+          0,
+          12,
+          4,
+          11,
+          2,
+          0,
+          1,
+          0,
+          2
+        ],
+        "scores": [
+          49,
+          62
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "note": "Mobilize the exposed five-stone rear pile; force the engine to use a larger stack if it wants the same capture.",
+      "search": null,
+      "terminal_after": null
+    },
+    {
+      "side": 1,
+      "global_move": 12,
+      "local_pit_1based": 4,
+      "before": {
+        "pits": [
+          1,
+          4,
+          1,
+          2,
+          5,
+          0,
+          2,
+          3,
+          1,
+          0,
+          12,
+          4,
+          11,
+          2,
+          0,
+          1,
+          0,
+          2
+        ],
+        "scores": [
+          49,
+          62
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "after": {
+        "pits": [
+          2,
+          5,
+          2,
+          3,
+          0,
+          0,
+          2,
+          3,
+          1,
+          0,
+          12,
+          4,
+          1,
+          3,
+          1,
+          2,
+          0,
+          3
+        ],
+        "scores": [
+          50,
+          68
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "note": "",
+      "search": {
+        "depth": 15,
+        "global_move": 12,
+        "move": 4,
+        "nodes": 4231758,
+        "nps": 4231574,
+        "pv_global_zero_based": [
+          12,
+          1,
+          17,
+          0,
+          17,
+          7,
+          13,
+          8,
+          11,
+          6,
+          13,
+          1,
+          12,
+          7,
+          12
+        ],
+        "score": 2401,
+        "status": "estimate",
+        "time_ms": 1000.0434
+      },
+      "terminal_after": null
+    },
+    {
+      "side": 0,
+      "global_move": 1,
+      "local_pit_1based": 2,
+      "before": {
+        "pits": [
+          2,
+          5,
+          2,
+          3,
+          0,
+          0,
+          2,
+          3,
+          1,
+          0,
+          12,
+          4,
+          1,
+          3,
+          1,
+          2,
+          0,
+          3
+        ],
+        "scores": [
+          50,
+          68
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "after": {
+        "pits": [
+          2,
+          1,
+          3,
+          4,
+          1,
+          0,
+          2,
+          3,
+          1,
+          0,
+          12,
+          4,
+          1,
+          3,
+          1,
+          2,
+          0,
+          3
+        ],
+        "scores": [
+          50,
+          69
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "note": "Save the five-stone pit from a six-stone capture and move stones into the middle.",
+      "search": null,
+      "terminal_after": null
+    },
+    {
+      "side": 1,
+      "global_move": 17,
+      "local_pit_1based": 9,
+      "before": {
+        "pits": [
+          2,
+          1,
+          3,
+          4,
+          1,
+          0,
+          2,
+          3,
+          1,
+          0,
+          12,
+          4,
+          1,
+          3,
+          1,
+          2,
+          0,
+          3
+        ],
+        "scores": [
+          50,
+          69
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "after": {
+        "pits": [
+          3,
+          0,
+          3,
+          4,
+          1,
+          0,
+          2,
+          3,
+          1,
+          0,
+          12,
+          4,
+          1,
+          3,
+          1,
+          2,
+          0,
+          1
+        ],
+        "scores": [
+          50,
+          71
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "note": "",
+      "search": {
+        "depth": 15,
+        "global_move": 17,
+        "move": 9,
+        "nodes": 4347581,
+        "nps": 4347407,
+        "pv_global_zero_based": [
+          17,
+          0,
+          17,
+          7,
+          13,
+          8,
+          14,
+          6,
+          11,
+          7,
+          13,
+          6,
+          12,
+          1,
+          12
+        ],
+        "score": 2426,
+        "status": "estimate",
+        "time_ms": 1000.04
+      },
+      "terminal_after": null
+    },
+    {
+      "side": 0,
+      "global_move": 0,
+      "local_pit_1based": 1,
+      "before": {
+        "pits": [
+          3,
+          0,
+          3,
+          4,
+          1,
+          0,
+          2,
+          3,
+          1,
+          0,
+          12,
+          4,
+          1,
+          3,
+          1,
+          2,
+          0,
+          1
+        ],
+        "scores": [
+          50,
+          71
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "after": {
+        "pits": [
+          1,
+          1,
+          4,
+          4,
+          1,
+          0,
+          2,
+          3,
+          1,
+          0,
+          12,
+          4,
+          1,
+          3,
+          1,
+          2,
+          0,
+          1
+        ],
+        "scores": [
+          50,
+          71
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "note": "Restore a rear singleton and remove the immediate four-stone capture threat.",
+      "search": null,
+      "terminal_after": null
+    },
+    {
+      "side": 1,
+      "global_move": 17,
+      "local_pit_1based": 9,
+      "before": {
+        "pits": [
+          1,
+          1,
+          4,
+          4,
+          1,
+          0,
+          2,
+          3,
+          1,
+          0,
+          12,
+          4,
+          1,
+          3,
+          1,
+          2,
+          0,
+          1
+        ],
+        "scores": [
+          50,
+          71
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "after": {
+        "pits": [
+          0,
+          1,
+          4,
+          4,
+          1,
+          0,
+          2,
+          3,
+          1,
+          0,
+          12,
+          4,
+          1,
+          3,
+          1,
+          2,
+          0,
+          0
+        ],
+        "scores": [
+          50,
+          73
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "note": "",
+      "search": {
+        "depth": 15,
+        "global_move": 17,
+        "move": 9,
+        "nodes": 4256137,
+        "nps": 4255975,
+        "pv_global_zero_based": [
+          17,
+          7,
+          13,
+          8,
+          12,
+          6,
+          14,
+          7,
+          11,
+          6,
+          14,
+          7,
+          13,
+          3,
+          12
+        ],
+        "score": 2482,
+        "status": "estimate",
+        "time_ms": 1000.0379
+      },
+      "terminal_after": null
+    },
+    {
+      "side": 0,
+      "global_move": 7,
+      "local_pit_1based": 8,
+      "before": {
+        "pits": [
+          0,
+          1,
+          4,
+          4,
+          1,
+          0,
+          2,
+          3,
+          1,
+          0,
+          12,
+          4,
+          1,
+          3,
+          1,
+          2,
+          0,
+          0
+        ],
+        "scores": [
+          50,
+          73
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "after": {
+        "pits": [
+          0,
+          1,
+          4,
+          4,
+          1,
+          0,
+          2,
+          1,
+          2,
+          1,
+          12,
+          4,
+          1,
+          3,
+          1,
+          2,
+          0,
+          0
+        ],
+        "scores": [
+          50,
+          73
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "note": "Prepare a two-stone capture from the forward pit while preserving safe middle parity.",
+      "search": null,
+      "terminal_after": null
+    },
+    {
+      "side": 1,
+      "global_move": 13,
+      "local_pit_1based": 5,
+      "before": {
+        "pits": [
+          0,
+          1,
+          4,
+          4,
+          1,
+          0,
+          2,
+          1,
+          2,
+          1,
+          12,
+          4,
+          1,
+          3,
+          1,
+          2,
+          0,
+          0
+        ],
+        "scores": [
+          50,
+          73
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "after": {
+        "pits": [
+          0,
+          1,
+          4,
+          4,
+          1,
+          0,
+          2,
+          1,
+          2,
+          1,
+          12,
+          4,
+          1,
+          1,
+          2,
+          3,
+          0,
+          0
+        ],
+        "scores": [
+          50,
+          73
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "note": "",
+      "search": {
+        "depth": 16,
+        "global_move": 13,
+        "move": 5,
+        "nodes": 4485721,
+        "nps": 4485541,
+        "pv_global_zero_based": [
+          13,
+          8,
+          11,
+          7,
+          11,
+          8,
+          13,
+          8,
+          12,
+          6,
+          13
+        ],
+        "score": 2302,
+        "status": "estimate",
+        "time_ms": 1000.0401
+      },
+      "terminal_after": null
+    },
+    {
+      "side": 0,
+      "global_move": 8,
+      "local_pit_1based": 9,
+      "before": {
+        "pits": [
+          0,
+          1,
+          4,
+          4,
+          1,
+          0,
+          2,
+          1,
+          2,
+          1,
+          12,
+          4,
+          1,
+          1,
+          2,
+          3,
+          0,
+          0
+        ],
+        "scores": [
+          50,
+          73
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "after": {
+        "pits": [
+          0,
+          1,
+          4,
+          4,
+          1,
+          0,
+          2,
+          1,
+          1,
+          0,
+          12,
+          4,
+          1,
+          1,
+          2,
+          3,
+          0,
+          0
+        ],
+        "scores": [
+          52,
+          73
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "note": "Collect the prepared two-stone capture without allowing an immediate reply capture.",
+      "search": null,
+      "terminal_after": null
+    },
+    {
+      "side": 1,
+      "global_move": 14,
+      "local_pit_1based": 6,
+      "before": {
+        "pits": [
+          0,
+          1,
+          4,
+          4,
+          1,
+          0,
+          2,
+          1,
+          1,
+          0,
+          12,
+          4,
+          1,
+          1,
+          2,
+          3,
+          0,
+          0
+        ],
+        "scores": [
+          52,
+          73
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "after": {
+        "pits": [
+          0,
+          1,
+          4,
+          4,
+          1,
+          0,
+          2,
+          1,
+          1,
+          0,
+          12,
+          4,
+          1,
+          1,
+          1,
+          4,
+          0,
+          0
+        ],
+        "scores": [
+          52,
+          73
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "note": "",
+      "search": {
+        "depth": 16,
+        "global_move": 14,
+        "move": 6,
+        "nodes": 4345923,
+        "nps": 4345740,
+        "pv_global_zero_based": [
+          14,
+          7,
+          11,
+          8,
+          14,
+          8,
+          15,
+          0,
+          14,
+          1,
+          12,
+          6,
+          13,
+          7,
+          14,
+          6
+        ],
+        "score": 2320,
+        "status": "estimate",
+        "time_ms": 1000.0419
+      },
+      "terminal_after": null
+    },
+    {
+      "side": 0,
+      "global_move": 6,
+      "local_pit_1based": 7,
+      "before": {
+        "pits": [
+          0,
+          1,
+          4,
+          4,
+          1,
+          0,
+          2,
+          1,
+          1,
+          0,
+          12,
+          4,
+          1,
+          1,
+          1,
+          4,
+          0,
+          0
+        ],
+        "scores": [
+          52,
+          73
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "after": {
+        "pits": [
+          0,
+          1,
+          4,
+          4,
+          1,
+          0,
+          1,
+          2,
+          1,
+          0,
+          12,
+          4,
+          1,
+          1,
+          1,
+          4,
+          0,
+          0
+        ],
+        "scores": [
+          52,
+          73
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "note": "Build the forward reserve with a safe two-stone move, keeping the large enemy stack from capturing.",
+      "search": null,
+      "terminal_after": null
+    },
+    {
+      "side": 1,
+      "global_move": 12,
+      "local_pit_1based": 4,
+      "before": {
+        "pits": [
+          0,
+          1,
+          4,
+          4,
+          1,
+          0,
+          1,
+          2,
+          1,
+          0,
+          12,
+          4,
+          1,
+          1,
+          1,
+          4,
+          0,
+          0
+        ],
+        "scores": [
+          52,
+          73
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "after": {
+        "pits": [
+          0,
+          1,
+          4,
+          4,
+          1,
+          0,
+          1,
+          2,
+          1,
+          0,
+          12,
+          4,
+          0,
+          2,
+          1,
+          4,
+          0,
+          0
+        ],
+        "scores": [
+          52,
+          73
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "note": "",
+      "search": {
+        "depth": 15,
+        "global_move": 12,
+        "move": 4,
+        "nodes": 4384272,
+        "nps": 4384060,
+        "pv_global_zero_based": [
+          12,
+          6,
+          13,
+          7,
+          14,
+          8,
+          11,
+          7,
+          12,
+          3,
+          10,
+          1,
+          17,
+          2,
+          11
+        ],
+        "score": 2553,
+        "status": "estimate",
+        "time_ms": 1000.0483
+      },
+      "terminal_after": null
+    },
+    {
+      "side": 0,
+      "global_move": 8,
+      "local_pit_1based": 9,
+      "before": {
+        "pits": [
+          0,
+          1,
+          4,
+          4,
+          1,
+          0,
+          1,
+          2,
+          1,
+          0,
+          12,
+          4,
+          0,
+          2,
+          1,
+          4,
+          0,
+          0
+        ],
+        "scores": [
+          52,
+          73
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "after": {
+        "pits": [
+          0,
+          1,
+          4,
+          4,
+          1,
+          0,
+          1,
+          2,
+          0,
+          1,
+          12,
+          4,
+          0,
+          2,
+          1,
+          4,
+          0,
+          0
+        ],
+        "scores": [
+          52,
+          73
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "note": "Place a stone on the opponent front pit to set up a later even capture.",
+      "search": null,
+      "terminal_after": null
+    },
+    {
+      "side": 1,
+      "global_move": 14,
+      "local_pit_1based": 6,
+      "before": {
+        "pits": [
+          0,
+          1,
+          4,
+          4,
+          1,
+          0,
+          1,
+          2,
+          0,
+          1,
+          12,
+          4,
+          0,
+          2,
+          1,
+          4,
+          0,
+          0
+        ],
+        "scores": [
+          52,
+          73
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "after": {
+        "pits": [
+          0,
+          1,
+          4,
+          4,
+          1,
+          0,
+          1,
+          2,
+          0,
+          1,
+          12,
+          4,
+          0,
+          2,
+          0,
+          5,
+          0,
+          0
+        ],
+        "scores": [
+          52,
+          73
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "note": "",
+      "search": {
+        "depth": 16,
+        "global_move": 14,
+        "move": 6,
+        "nodes": 4481861,
+        "nps": 4481673,
+        "pv_global_zero_based": [
+          14,
+          7,
+          13,
+          8,
+          11,
+          7,
+          13,
+          6,
+          11,
+          7,
+          12,
+          8,
+          15,
+          0,
+          9,
+          1
+        ],
+        "score": 2387,
+        "status": "estimate",
+        "time_ms": 1000.0419
+      },
+      "terminal_after": null
+    },
+    {
+      "side": 0,
+      "global_move": 1,
+      "local_pit_1based": 2,
+      "before": {
+        "pits": [
+          0,
+          1,
+          4,
+          4,
+          1,
+          0,
+          1,
+          2,
+          0,
+          1,
+          12,
+          4,
+          0,
+          2,
+          0,
+          5,
+          0,
+          0
+        ],
+        "scores": [
+          52,
+          73
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "after": {
+        "pits": [
+          0,
+          0,
+          5,
+          4,
+          1,
+          0,
+          1,
+          2,
+          0,
+          1,
+          12,
+          4,
+          0,
+          2,
+          0,
+          5,
+          0,
+          0
+        ],
+        "scores": [
+          52,
+          73
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "note": "Use the safe rear singleton tempo and deny the two-stone capture on that pit.",
+      "search": null,
+      "terminal_after": null
+    },
+    {
+      "side": 1,
+      "global_move": 13,
+      "local_pit_1based": 5,
+      "before": {
+        "pits": [
+          0,
+          0,
+          5,
+          4,
+          1,
+          0,
+          1,
+          2,
+          0,
+          1,
+          12,
+          4,
+          0,
+          2,
+          0,
+          5,
+          0,
+          0
+        ],
+        "scores": [
+          52,
+          73
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "after": {
+        "pits": [
+          0,
+          0,
+          5,
+          4,
+          1,
+          0,
+          1,
+          2,
+          0,
+          1,
+          12,
+          4,
+          0,
+          1,
+          1,
+          5,
+          0,
+          0
+        ],
+        "scores": [
+          52,
+          73
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "note": "",
+      "search": {
+        "depth": 16,
+        "global_move": 13,
+        "move": 5,
+        "nodes": 4648155,
+        "nps": 4647882,
+        "pv_global_zero_based": [
+          13,
+          3,
+          10,
+          0,
+          9,
+          7,
+          13,
+          7,
+          13,
+          6,
+          12,
+          6,
+          11,
+          2,
+          15,
+          0
+        ],
+        "score": 2445,
+        "status": "estimate",
+        "time_ms": 1000.0587
+      },
+      "terminal_after": null
+    },
+    {
+      "side": 0,
+      "global_move": 6,
+      "local_pit_1based": 7,
+      "before": {
+        "pits": [
+          0,
+          0,
+          5,
+          4,
+          1,
+          0,
+          1,
+          2,
+          0,
+          1,
+          12,
+          4,
+          0,
+          1,
+          1,
+          5,
+          0,
+          0
+        ],
+        "scores": [
+          52,
+          73
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "after": {
+        "pits": [
+          0,
+          0,
+          5,
+          4,
+          1,
+          0,
+          0,
+          3,
+          0,
+          1,
+          12,
+          4,
+          0,
+          1,
+          1,
+          5,
+          0,
+          0
+        ],
+        "scores": [
+          52,
+          73
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "note": "Combine the forward reserve into three stones, threatening the opponent singleton.",
+      "search": null,
+      "terminal_after": null
+    },
+    {
+      "side": 1,
+      "global_move": 14,
+      "local_pit_1based": 6,
+      "before": {
+        "pits": [
+          0,
+          0,
+          5,
+          4,
+          1,
+          0,
+          0,
+          3,
+          0,
+          1,
+          12,
+          4,
+          0,
+          1,
+          1,
+          5,
+          0,
+          0
+        ],
+        "scores": [
+          52,
+          73
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "after": {
+        "pits": [
+          0,
+          0,
+          5,
+          4,
+          1,
+          0,
+          0,
+          3,
+          0,
+          1,
+          12,
+          4,
+          0,
+          1,
+          0,
+          6,
+          0,
+          0
+        ],
+        "scores": [
+          52,
+          73
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "note": "",
+      "search": {
+        "depth": 17,
+        "global_move": 14,
+        "move": 6,
+        "nodes": 4671067,
+        "nps": 4670840,
+        "pv_global_zero_based": [
+          14,
+          7,
+          15,
+          0,
+          11,
+          8,
+          13,
+          1,
+          14,
+          1,
+          11,
+          7,
+          13,
+          8,
+          12,
+          4,
+          12
+        ],
+        "score": 3188,
+        "status": "estimate",
+        "time_ms": 1000.0485
+      },
+      "terminal_after": null
+    },
+    {
+      "side": 0,
+      "global_move": 7,
+      "local_pit_1based": 8,
+      "before": {
+        "pits": [
+          0,
+          0,
+          5,
+          4,
+          1,
+          0,
+          0,
+          3,
+          0,
+          1,
+          12,
+          4,
+          0,
+          1,
+          0,
+          6,
+          0,
+          0
+        ],
+        "scores": [
+          52,
+          73
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "after": {
+        "pits": [
+          0,
+          0,
+          5,
+          4,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          12,
+          4,
+          0,
+          1,
+          0,
+          6,
+          0,
+          0
+        ],
+        "scores": [
+          54,
+          73
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "note": "Take two stones; every legal alternative still allows the same six-stone reply.",
+      "search": null,
+      "terminal_after": null
+    },
+    {
+      "side": 1,
+      "global_move": 15,
+      "local_pit_1based": 7,
+      "before": {
+        "pits": [
+          0,
+          0,
+          5,
+          4,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          12,
+          4,
+          0,
+          1,
+          0,
+          6,
+          0,
+          0
+        ],
+        "scores": [
+          54,
+          73
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "after": {
+        "pits": [
+          1,
+          1,
+          0,
+          4,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          12,
+          4,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "scores": [
+          55,
+          79
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "note": "",
+      "search": {
+        "depth": 19,
+        "global_move": 15,
+        "move": 7,
+        "nodes": 4913555,
+        "nps": 4913261,
+        "pv_global_zero_based": [
+          15,
+          0,
+          11,
+          3,
+          10
+        ],
+        "score": 1000000,
+        "status": "estimate",
+        "time_ms": 1000.0597
+      },
+      "terminal_after": null
+    },
+    {
+      "side": 0,
+      "global_move": 0,
+      "local_pit_1based": 1,
+      "before": {
+        "pits": [
+          1,
+          1,
+          0,
+          4,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          12,
+          4,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "scores": [
+          55,
+          79
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "after": {
+        "pits": [
+          0,
+          2,
+          0,
+          4,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          12,
+          4,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "scores": [
+          55,
+          79
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "note": "Save the exposed rear singleton and deny an immediate capture while the engine needs three more points.",
+      "search": null,
+      "terminal_after": null
+    },
+    {
+      "side": 1,
+      "global_move": 11,
+      "local_pit_1based": 3,
+      "before": {
+        "pits": [
+          0,
+          2,
+          0,
+          4,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          12,
+          4,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "scores": [
+          55,
+          79
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "after": {
+        "pits": [
+          0,
+          2,
+          0,
+          4,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          12,
+          1,
+          1,
+          2,
+          1,
+          1,
+          0,
+          1
+        ],
+        "scores": [
+          55,
+          79
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "note": "",
+      "search": {
+        "depth": 21,
+        "global_move": 11,
+        "move": 3,
+        "nodes": 5538555,
+        "nps": 5538260,
+        "pv_global_zero_based": [
+          11,
+          1,
+          13,
+          7,
+          14,
+          2,
+          10
+        ],
+        "score": 1000000,
+        "status": "estimate",
+        "time_ms": 1000.0531
+      },
+      "terminal_after": null
+    },
+    {
+      "side": 0,
+      "global_move": 8,
+      "local_pit_1based": 9,
+      "before": {
+        "pits": [
+          0,
+          2,
+          0,
+          4,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          12,
+          1,
+          1,
+          2,
+          1,
+          1,
+          0,
+          1
+        ],
+        "scores": [
+          55,
+          79
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "after": {
+        "pits": [
+          0,
+          2,
+          0,
+          4,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          12,
+          1,
+          1,
+          2,
+          1,
+          1,
+          0,
+          1
+        ],
+        "scores": [
+          55,
+          79
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "note": "Start another small capture sequence on the opponent first pit, keeping immediate replies harmless.",
+      "search": null,
+      "terminal_after": null
+    },
+    {
+      "side": 1,
+      "global_move": 13,
+      "local_pit_1based": 5,
+      "before": {
+        "pits": [
+          0,
+          2,
+          0,
+          4,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          12,
+          1,
+          1,
+          2,
+          1,
+          1,
+          0,
+          1
+        ],
+        "scores": [
+          55,
+          79
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "after": {
+        "pits": [
+          0,
+          2,
+          0,
+          4,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          12,
+          1,
+          1,
+          1,
+          2,
+          1,
+          0,
+          1
+        ],
+        "scores": [
+          55,
+          79
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "note": "",
+      "search": {
+        "depth": 20,
+        "global_move": 13,
+        "move": 5,
+        "nodes": 5455264,
+        "nps": 5455011,
+        "pv_global_zero_based": [
+          13,
+          1,
+          14,
+          1,
+          13,
+          7,
+          12,
+          8,
+          11,
+          2,
+          10
+        ],
+        "score": 1000000,
+        "status": "estimate",
+        "time_ms": 1000.0463
+      },
+      "terminal_after": null
+    },
+    {
+      "side": 0,
+      "global_move": 7,
+      "local_pit_1based": 8,
+      "before": {
+        "pits": [
+          0,
+          2,
+          0,
+          4,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          12,
+          1,
+          1,
+          1,
+          2,
+          1,
+          0,
+          1
+        ],
+        "scores": [
+          55,
+          79
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "after": {
+        "pits": [
+          0,
+          2,
+          0,
+          4,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          12,
+          1,
+          1,
+          1,
+          2,
+          1,
+          0,
+          1
+        ],
+        "scores": [
+          55,
+          79
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "note": "Advance the forward singleton to threaten the two-stone capture.",
+      "search": null,
+      "terminal_after": null
+    },
+    {
+      "side": 1,
+      "global_move": 14,
+      "local_pit_1based": 6,
+      "before": {
+        "pits": [
+          0,
+          2,
+          0,
+          4,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          12,
+          1,
+          1,
+          1,
+          2,
+          1,
+          0,
+          1
+        ],
+        "scores": [
+          55,
+          79
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "after": {
+        "pits": [
+          0,
+          2,
+          0,
+          4,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          12,
+          1,
+          1,
+          1,
+          1,
+          2,
+          0,
+          1
+        ],
+        "scores": [
+          55,
+          79
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "note": "",
+      "search": {
+        "depth": 23,
+        "global_move": 14,
+        "move": 6,
+        "nodes": 5486551,
+        "nps": 5486207,
+        "pv_global_zero_based": [
+          14,
+          8,
+          13,
+          1,
+          12,
+          2,
+          10
+        ],
+        "score": 1000000,
+        "status": "estimate",
+        "time_ms": 1000.0626
+      },
+      "terminal_after": null
+    },
+    {
+      "side": 0,
+      "global_move": 8,
+      "local_pit_1based": 9,
+      "before": {
+        "pits": [
+          0,
+          2,
+          0,
+          4,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          12,
+          1,
+          1,
+          1,
+          1,
+          2,
+          0,
+          1
+        ],
+        "scores": [
+          55,
+          79
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "after": {
+        "pits": [
+          0,
+          2,
+          0,
+          4,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          12,
+          1,
+          1,
+          1,
+          1,
+          2,
+          0,
+          1
+        ],
+        "scores": [
+          57,
+          79
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "note": "Take the threatened two stones.",
+      "search": null,
+      "terminal_after": null
+    },
+    {
+      "side": 1,
+      "global_move": 13,
+      "local_pit_1based": 5,
+      "before": {
+        "pits": [
+          0,
+          2,
+          0,
+          4,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          12,
+          1,
+          1,
+          1,
+          1,
+          2,
+          0,
+          1
+        ],
+        "scores": [
+          57,
+          79
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "after": {
+        "pits": [
+          0,
+          2,
+          0,
+          4,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          12,
+          1,
+          1,
+          0,
+          2,
+          2,
+          0,
+          1
+        ],
+        "scores": [
+          57,
+          79
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "note": "",
+      "search": {
+        "depth": 30,
+        "global_move": 13,
+        "move": 5,
+        "nodes": 1757149,
+        "nps": 6494342,
+        "pv_global_zero_based": [
+          13,
+          1,
+          11,
+          1,
+          12,
+          2,
+          10
+        ],
+        "score": 1000000,
+        "status": "estimate",
+        "time_ms": 270.5661
+      },
+      "terminal_after": null
+    },
+    {
+      "side": 0,
+      "global_move": 1,
+      "local_pit_1based": 2,
+      "before": {
+        "pits": [
+          0,
+          2,
+          0,
+          4,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          12,
+          1,
+          1,
+          0,
+          2,
+          2,
+          0,
+          1
+        ],
+        "scores": [
+          57,
+          79
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "after": {
+        "pits": [
+          0,
+          1,
+          1,
+          4,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          12,
+          1,
+          1,
+          0,
+          2,
+          2,
+          0,
+          1
+        ],
+        "scores": [
+          57,
+          79
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "note": "Use a safe rear move; releasing pit four would feed the tuz and allow the engine to reach 82 immediately.",
+      "search": null,
+      "terminal_after": null
+    },
+    {
+      "side": 1,
+      "global_move": 12,
+      "local_pit_1based": 4,
+      "before": {
+        "pits": [
+          0,
+          1,
+          1,
+          4,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          12,
+          1,
+          1,
+          0,
+          2,
+          2,
+          0,
+          1
+        ],
+        "scores": [
+          57,
+          79
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "after": {
+        "pits": [
+          0,
+          1,
+          1,
+          4,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          12,
+          1,
+          0,
+          1,
+          2,
+          2,
+          0,
+          1
+        ],
+        "scores": [
+          57,
+          79
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "note": "",
+      "search": {
+        "depth": 30,
+        "global_move": 12,
+        "move": 4,
+        "nodes": 1267300,
+        "nps": 6869277,
+        "pv_global_zero_based": [
+          12,
+          1,
+          11,
+          4,
+          14,
+          3,
+          10
+        ],
+        "score": 1000000,
+        "status": "estimate",
+        "time_ms": 184.4881
+      },
+      "terminal_after": null
+    },
+    {
+      "side": 0,
+      "global_move": 1,
+      "local_pit_1based": 2,
+      "before": {
+        "pits": [
+          0,
+          1,
+          1,
+          4,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          12,
+          1,
+          0,
+          1,
+          2,
+          2,
+          0,
+          1
+        ],
+        "scores": [
+          57,
+          79
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "after": {
+        "pits": [
+          0,
+          0,
+          2,
+          4,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          12,
+          1,
+          0,
+          1,
+          2,
+          2,
+          0,
+          1
+        ],
+        "scores": [
+          57,
+          79
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "note": "Keep middle parity safe by combining the rear singletons.",
+      "search": null,
+      "terminal_after": null
+    },
+    {
+      "side": 1,
+      "global_move": 11,
+      "local_pit_1based": 3,
+      "before": {
+        "pits": [
+          0,
+          0,
+          2,
+          4,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          12,
+          1,
+          0,
+          1,
+          2,
+          2,
+          0,
+          1
+        ],
+        "scores": [
+          57,
+          79
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "after": {
+        "pits": [
+          0,
+          0,
+          2,
+          4,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          12,
+          0,
+          1,
+          1,
+          2,
+          2,
+          0,
+          1
+        ],
+        "scores": [
+          57,
+          79
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "note": "",
+      "search": {
+        "depth": 30,
+        "global_move": 11,
+        "move": 3,
+        "nodes": 203167,
+        "nps": 6636711,
+        "pv_global_zero_based": [
+          11,
+          4,
+          14,
+          3,
+          10
+        ],
+        "score": 1000000,
+        "status": "estimate",
+        "time_ms": 30.6126
+      },
+      "terminal_after": null
+    },
+    {
+      "side": 0,
+      "global_move": 4,
+      "local_pit_1based": 5,
+      "before": {
+        "pits": [
+          0,
+          0,
+          2,
+          4,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          12,
+          0,
+          1,
+          1,
+          2,
+          2,
+          0,
+          1
+        ],
+        "scores": [
+          57,
+          79
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "after": {
+        "pits": [
+          0,
+          0,
+          2,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          12,
+          0,
+          1,
+          1,
+          2,
+          2,
+          0,
+          1
+        ],
+        "scores": [
+          57,
+          80
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "note": "Spend the singleton into the tuz; the other moves allow the engine to reach the win threshold immediately.",
+      "search": null,
+      "terminal_after": null
+    },
+    {
+      "side": 1,
+      "global_move": 14,
+      "local_pit_1based": 6,
+      "before": {
+        "pits": [
+          0,
+          0,
+          2,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          12,
+          0,
+          1,
+          1,
+          2,
+          2,
+          0,
+          1
+        ],
+        "scores": [
+          57,
+          80
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "after": {
+        "pits": [
+          0,
+          0,
+          2,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          12,
+          0,
+          1,
+          1,
+          1,
+          3,
+          0,
+          1
+        ],
+        "scores": [
+          57,
+          80
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "note": "",
+      "search": {
+        "depth": 30,
+        "global_move": 14,
+        "move": 6,
+        "nodes": 99327,
+        "nps": 6657841,
+        "pv_global_zero_based": [
+          14,
+          3,
+          10
+        ],
+        "score": 1000000,
+        "status": "estimate",
+        "time_ms": 14.9188
+      },
+      "terminal_after": null
+    },
+    {
+      "side": 0,
+      "global_move": 3,
+      "local_pit_1based": 4,
+      "before": {
+        "pits": [
+          0,
+          0,
+          2,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          12,
+          0,
+          1,
+          1,
+          1,
+          3,
+          0,
+          1
+        ],
+        "scores": [
+          57,
+          80
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "after": {
+        "pits": [
+          0,
+          0,
+          2,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          12,
+          0,
+          1,
+          1,
+          1,
+          3,
+          0,
+          1
+        ],
+        "scores": [
+          57,
+          81
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "note": "Release the remaining larger pit; it concedes fewer stones than the only other legal move, though the engine can now finish.",
+      "search": null,
+      "terminal_after": null
+    },
+    {
+      "side": 1,
+      "global_move": 10,
+      "local_pit_1based": 2,
+      "before": {
+        "pits": [
+          0,
+          0,
+          2,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          12,
+          0,
+          1,
+          1,
+          1,
+          3,
+          0,
+          1
+        ],
+        "scores": [
+          57,
+          81
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 1
+      },
+      "after": {
+        "pits": [
+          1,
+          1,
+          3,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          2,
+          4,
+          0,
+          2
+        ],
+        "scores": [
+          58,
+          83
+        ],
+        "tuzes": [
+          7,
+          5
+        ],
+        "side": 0
+      },
+      "note": "",
+      "search": {
+        "depth": 30,
+        "global_move": 10,
+        "move": 2,
+        "nodes": 5084,
+        "nps": 4986269,
+        "pv_global_zero_based": [
+          10
+        ],
+        "score": 1000000,
+        "status": "estimate",
+        "time_ms": 1.0196
+      },
+      "terminal_after": -1
+    }
+  ],
+  "final_state": {
+    "pits": [
+      1,
+      1,
+      3,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      2,
+      2,
+      2,
+      4,
+      0,
+      2
+    ],
+    "scores": [
+      58,
+      83
+    ],
+    "tuzes": [
+      7,
+      5
+    ],
+    "side": 0
+  },
+  "plies": 70,
+  "status": "terminal",
+  "outcome_player0": -1,
+  "elapsed_seconds": 351.66155314445496,
+  "adjudicated_scores": [
+    58,
+    83
+  ]
+}

@@ -1,0 +1,1569 @@
+{
+  "model": "KG-core-infinite-draw-v1",
+  "language": "Python3",
+  "literal_stone_by_stone": true,
+  "fixtures": [
+    {
+      "name": "twenty stones revisit source",
+      "before": {
+        "pits": [
+          20,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        "scores": [
+          70,
+          70
+        ],
+        "tuzes": [
+          -1,
+          -1
+        ],
+        "side": 0
+      },
+      "move": 0,
+      "after": {
+        "pits": [
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        "scores": [
+          70,
+          70
+        ],
+        "tuzes": [
+          -1,
+          -1
+        ],
+        "side": 1
+      },
+      "terminal_after": null
+    },
+    {
+      "name": "thirtyseven stones revisit source twice",
+      "before": {
+        "pits": [
+          0,
+          0,
+          37,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "scores": [
+          62,
+          62
+        ],
+        "tuzes": [
+          -1,
+          -1
+        ],
+        "side": 0
+      },
+      "move": 2,
+      "after": {
+        "pits": [
+          2,
+          2,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3
+        ],
+        "scores": [
+          62,
+          62
+        ],
+        "tuzes": [
+          -1,
+          -1
+        ],
+        "side": 1
+      },
+      "terminal_after": null
+    },
+    {
+      "name": "forty stones with two absorbing tuzes",
+      "before": {
+        "pits": [
+          40,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        "scores": [
+          60,
+          60
+        ],
+        "tuzes": [
+          0,
+          2
+        ],
+        "side": 0
+      },
+      "move": 0,
+      "after": {
+        "pits": [
+          3,
+          3,
+          0,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          0,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          4
+        ],
+        "scores": [
+          62,
+          63
+        ],
+        "tuzes": [
+          0,
+          2
+        ],
+        "side": 1
+      },
+      "terminal_after": null
+    },
+    {
+      "name": "final landing existing own tuz",
+      "before": {
+        "pits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        "scores": [
+          79,
+          79
+        ],
+        "tuzes": [
+          0,
+          -1
+        ],
+        "side": 0
+      },
+      "move": 8,
+      "after": {
+        "pits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        "scores": [
+          80,
+          79
+        ],
+        "tuzes": [
+          0,
+          -1
+        ],
+        "side": 1
+      },
+      "terminal_after": null
+    },
+    {
+      "name": "final landing opponents tuz on own row",
+      "before": {
+        "pits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          11,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        "scores": [
+          74,
+          75
+        ],
+        "tuzes": [
+          -1,
+          0
+        ],
+        "side": 0
+      },
+      "move": 8,
+      "after": {
+        "pits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        "scores": [
+          74,
+          76
+        ],
+        "tuzes": [
+          -1,
+          0
+        ],
+        "side": 1
+      },
+      "terminal_after": null
+    },
+    {
+      "name": "singleton parity capture",
+      "before": {
+        "pits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        "scores": [
+          78,
+          79
+        ],
+        "tuzes": [
+          -1,
+          -1
+        ],
+        "side": 0
+      },
+      "move": 8,
+      "after": {
+        "pits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        "scores": [
+          80,
+          79
+        ],
+        "tuzes": [
+          -1,
+          -1
+        ],
+        "side": 1
+      },
+      "terminal_after": null
+    },
+    {
+      "name": "mandatory tuz creation",
+      "before": {
+        "pits": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        "scores": [
+          78,
+          78
+        ],
+        "tuzes": [
+          -1,
+          -1
+        ],
+        "side": 0
+      },
+      "move": 8,
+      "after": {
+        "pits": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        "scores": [
+          81,
+          78
+        ],
+        "tuzes": [
+          0,
+          -1
+        ],
+        "side": 1
+      },
+      "terminal_after": null
+    },
+    {
+      "name": "ninth pit tuz prohibited",
+      "before": {
+        "pits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        "scores": [
+          75,
+          75
+        ],
+        "tuzes": [
+          -1,
+          -1
+        ],
+        "side": 0
+      },
+      "move": 8,
+      "after": {
+        "pits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        "scores": [
+          75,
+          75
+        ],
+        "tuzes": [
+          -1,
+          -1
+        ],
+        "side": 1
+      },
+      "terminal_after": null
+    },
+    {
+      "name": "second own tuz prohibited",
+      "before": {
+        "pits": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        "scores": [
+          78,
+          78
+        ],
+        "tuzes": [
+          3,
+          -1
+        ],
+        "side": 0
+      },
+      "move": 8,
+      "after": {
+        "pits": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        "scores": [
+          78,
+          78
+        ],
+        "tuzes": [
+          3,
+          -1
+        ],
+        "side": 1
+      },
+      "terminal_after": null
+    },
+    {
+      "name": "same local tuz index prohibited",
+      "before": {
+        "pits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        "scores": [
+          78,
+          78
+        ],
+        "tuzes": [
+          -1,
+          0
+        ],
+        "side": 0
+      },
+      "move": 8,
+      "after": {
+        "pits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        "scores": [
+          78,
+          78
+        ],
+        "tuzes": [
+          -1,
+          0
+        ],
+        "side": 1
+      },
+      "terminal_after": null
+    },
+    {
+      "name": "even own pit not captured",
+      "before": {
+        "pits": [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        "scores": [
+          78,
+          78
+        ],
+        "tuzes": [
+          -1,
+          -1
+        ],
+        "side": 0
+      },
+      "move": 0,
+      "after": {
+        "pits": [
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        "scores": [
+          78,
+          78
+        ],
+        "tuzes": [
+          -1,
+          -1
+        ],
+        "side": 1
+      },
+      "terminal_after": null
+    },
+    {
+      "name": "intermediate even enemy pit not captured",
+      "before": {
+        "pits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        "scores": [
+          78,
+          78
+        ],
+        "tuzes": [
+          -1,
+          -1
+        ],
+        "side": 0
+      },
+      "move": 8,
+      "after": {
+        "pits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        "scores": [
+          78,
+          78
+        ],
+        "tuzes": [
+          -1,
+          -1
+        ],
+        "side": 1
+      },
+      "terminal_after": null
+    }
+  ],
+  "terminal_fixture_count": 6,
+  "cycle": {
+    "period_plies": 18,
+    "all18_transitions_legal": true,
+    "state_and_turn_repeat": true,
+    "reachability_from_initial": "not established",
+    "cycle_does_not_prove_draw": true,
+    "b_alternative_global_pit": 9,
+    "b_alternative_local_pit1based": 1,
+    "b_alternative_result_player0": -1,
+    "b_alternative_state": {
+      "pits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "scores": [
+        80,
+        80
+      ],
+      "tuzes": [
+        -1,
+        -1
+      ],
+      "side": 0
+    },
+    "trace": [
+      {
+        "ply": 0,
+        "state": {
+          "pits": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "scores": [
+            80,
+            80
+          ],
+          "tuzes": [
+            -1,
+            -1
+          ],
+          "side": 0
+        }
+      },
+      {
+        "ply": 1,
+        "action": 8,
+        "state": {
+          "pits": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "scores": [
+            80,
+            80
+          ],
+          "tuzes": [
+            -1,
+            -1
+          ],
+          "side": 1
+        }
+      },
+      {
+        "ply": 2,
+        "action": 17,
+        "state": {
+          "pits": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "scores": [
+            80,
+            80
+          ],
+          "tuzes": [
+            -1,
+            -1
+          ],
+          "side": 0
+        }
+      },
+      {
+        "ply": 3,
+        "action": 0,
+        "state": {
+          "pits": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "scores": [
+            80,
+            80
+          ],
+          "tuzes": [
+            -1,
+            -1
+          ],
+          "side": 1
+        }
+      },
+      {
+        "ply": 4,
+        "action": 9,
+        "state": {
+          "pits": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "scores": [
+            80,
+            80
+          ],
+          "tuzes": [
+            -1,
+            -1
+          ],
+          "side": 0
+        }
+      },
+      {
+        "ply": 5,
+        "action": 1,
+        "state": {
+          "pits": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "scores": [
+            80,
+            80
+          ],
+          "tuzes": [
+            -1,
+            -1
+          ],
+          "side": 1
+        }
+      },
+      {
+        "ply": 6,
+        "action": 10,
+        "state": {
+          "pits": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "scores": [
+            80,
+            80
+          ],
+          "tuzes": [
+            -1,
+            -1
+          ],
+          "side": 0
+        }
+      },
+      {
+        "ply": 7,
+        "action": 2,
+        "state": {
+          "pits": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "scores": [
+            80,
+            80
+          ],
+          "tuzes": [
+            -1,
+            -1
+          ],
+          "side": 1
+        }
+      },
+      {
+        "ply": 8,
+        "action": 11,
+        "state": {
+          "pits": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "scores": [
+            80,
+            80
+          ],
+          "tuzes": [
+            -1,
+            -1
+          ],
+          "side": 0
+        }
+      },
+      {
+        "ply": 9,
+        "action": 3,
+        "state": {
+          "pits": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "scores": [
+            80,
+            80
+          ],
+          "tuzes": [
+            -1,
+            -1
+          ],
+          "side": 1
+        }
+      },
+      {
+        "ply": 10,
+        "action": 12,
+        "state": {
+          "pits": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "scores": [
+            80,
+            80
+          ],
+          "tuzes": [
+            -1,
+            -1
+          ],
+          "side": 0
+        }
+      },
+      {
+        "ply": 11,
+        "action": 4,
+        "state": {
+          "pits": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "scores": [
+            80,
+            80
+          ],
+          "tuzes": [
+            -1,
+            -1
+          ],
+          "side": 1
+        }
+      },
+      {
+        "ply": 12,
+        "action": 13,
+        "state": {
+          "pits": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "scores": [
+            80,
+            80
+          ],
+          "tuzes": [
+            -1,
+            -1
+          ],
+          "side": 0
+        }
+      },
+      {
+        "ply": 13,
+        "action": 5,
+        "state": {
+          "pits": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "scores": [
+            80,
+            80
+          ],
+          "tuzes": [
+            -1,
+            -1
+          ],
+          "side": 1
+        }
+      },
+      {
+        "ply": 14,
+        "action": 14,
+        "state": {
+          "pits": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "scores": [
+            80,
+            80
+          ],
+          "tuzes": [
+            -1,
+            -1
+          ],
+          "side": 0
+        }
+      },
+      {
+        "ply": 15,
+        "action": 6,
+        "state": {
+          "pits": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "scores": [
+            80,
+            80
+          ],
+          "tuzes": [
+            -1,
+            -1
+          ],
+          "side": 1
+        }
+      },
+      {
+        "ply": 16,
+        "action": 15,
+        "state": {
+          "pits": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "scores": [
+            80,
+            80
+          ],
+          "tuzes": [
+            -1,
+            -1
+          ],
+          "side": 0
+        }
+      },
+      {
+        "ply": 17,
+        "action": 7,
+        "state": {
+          "pits": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "scores": [
+            80,
+            80
+          ],
+          "tuzes": [
+            -1,
+            -1
+          ],
+          "side": 1
+        }
+      },
+      {
+        "ply": 18,
+        "action": 16,
+        "state": {
+          "pits": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "scores": [
+            80,
+            80
+          ],
+          "tuzes": [
+            -1,
+            -1
+          ],
+          "side": 0
+        }
+      }
+    ]
+  },
+  "rotation_and_invariant_tests": {
+    "seed": 20261028,
+    "games": 128,
+    "position_visits": 16870,
+    "tested_transitions": 115310,
+    "max_observed_plies": 225,
+    "outcomes": {
+      "player0_win": 73,
+      "player1_win": 53,
+      "draw": 2,
+      "capped": 0
+    },
+    "policy": "uniform random legal move",
+    "note": "These observations do not estimate expert play or prove general termination."
+  },
+  "perft": [
+    {
+      "depth_plies": 1,
+      "leaf_paths_exact_depth": 9,
+      "elapsed_seconds": 2.190002123825252e-05
+    },
+    {
+      "depth_plies": 2,
+      "leaf_paths_exact_depth": 73,
+      "elapsed_seconds": 0.00014059999375604093
+    },
+    {
+      "depth_plies": 3,
+      "leaf_paths_exact_depth": 613,
+      "elapsed_seconds": 0.0012378999963402748
+    },
+    {
+      "depth_plies": 4,
+      "leaf_paths_exact_depth": 5199,
+      "elapsed_seconds": 0.009426799981156364
+    },
+    {
+      "depth_plies": 5,
+      "leaf_paths_exact_depth": 43184,
+      "elapsed_seconds": 0.07825720001710579
+    },
+    {
+      "depth_plies": 6,
+      "leaf_paths_exact_depth": 360035,
+      "elapsed_seconds": 0.6513264000241179
+    }
+  ],
+  "perft_semantics": "exact-depth legal paths; earlier terminal branches count zero",
+  "total_elapsed_seconds": 2.2828364000015426,
+  "no_claim": "No optimality proof, reachability census, or competitive benchmark."
+}

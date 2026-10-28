@@ -1,0 +1,234 @@
+{
+  "id": 2,
+  "cycle": 2,
+  "deepseek_side": 1,
+  "model": "deepseek-flash",
+  "status": "terminal",
+  "state": {
+    "pits": [
+      4,
+      1,
+      4,
+      8,
+      1,
+      2,
+      1,
+      7,
+      3,
+      1,
+      5,
+      2,
+      2,
+      0,
+      2,
+      0,
+      3,
+      6
+    ],
+    "scores": [
+      92,
+      18
+    ],
+    "tuzes": [
+      4,
+      -1
+    ],
+    "side": 1
+  },
+  "moves": [
+    {
+      "move": 6,
+      "side": 0
+    },
+    {
+      "move": 15,
+      "side": 1,
+      "eval": -0.1
+    },
+    {
+      "move": 8,
+      "side": 0
+    },
+    {
+      "move": 13,
+      "side": 1,
+      "eval": 0.1
+    },
+    {
+      "move": 0,
+      "side": 0
+    },
+    {
+      "move": 11,
+      "side": 1,
+      "eval": -0.15
+    },
+    {
+      "move": 1,
+      "side": 0
+    },
+    {
+      "move": 12,
+      "side": 1,
+      "eval": 0
+    },
+    {
+      "move": 8,
+      "side": 0
+    },
+    {
+      "move": 11,
+      "side": 1,
+      "eval": -0.55
+    },
+    {
+      "move": 0,
+      "side": 0
+    },
+    {
+      "move": 9,
+      "side": 1,
+      "eval": 0.1
+    },
+    {
+      "move": 3,
+      "side": 0
+    },
+    {
+      "move": 12,
+      "side": 1,
+      "eval": 0.1
+    },
+    {
+      "move": 0,
+      "side": 0
+    },
+    {
+      "move": 12,
+      "side": 1,
+      "eval": 0.55
+    },
+    {
+      "move": 4,
+      "side": 0
+    },
+    {
+      "move": 17,
+      "side": 1,
+      "eval": -0.35
+    },
+    {
+      "move": 5,
+      "side": 0
+    },
+    {
+      "move": 10,
+      "side": 1,
+      "eval": -0.85
+    },
+    {
+      "move": 8,
+      "side": 0
+    },
+    {
+      "move": 17,
+      "side": 1,
+      "eval": 0
+    },
+    {
+      "move": 7,
+      "side": 0
+    },
+    {
+      "move": 14,
+      "side": 1,
+      "eval": -0.55
+    },
+    {
+      "move": 8,
+      "side": 0
+    },
+    {
+      "move": 12,
+      "side": 1,
+      "eval": -0.95
+    },
+    {
+      "move": 2,
+      "side": 0
+    },
+    {
+      "move": 16,
+      "side": 1,
+      "eval": -0.65
+    },
+    {
+      "move": 1,
+      "side": 0
+    },
+    {
+      "move": 10,
+      "side": 1,
+      "eval": -0.85
+    },
+    {
+      "move": 8,
+      "side": 0
+    },
+    {
+      "move": 14,
+      "side": 1,
+      "eval": -0.95
+    },
+    {
+      "move": 8,
+      "side": 0
+    },
+    {
+      "move": 12,
+      "side": 1,
+      "eval": -0.35
+    },
+    {
+      "move": 5,
+      "side": 0
+    },
+    {
+      "move": 14,
+      "side": 1,
+      "eval": -0.95
+    },
+    {
+      "move": 4,
+      "side": 0
+    },
+    {
+      "move": 9,
+      "side": 1,
+      "eval": -1
+    },
+    {
+      "move": 6,
+      "side": 0
+    }
+  ],
+  "usage": {
+    "requests": 21
+  },
+  "correction": false,
+  "review_complete": true,
+  "deepseek_outcome": -1,
+  "result": {
+    "winner": "player0",
+    "reason": "82_stones",
+    "scores": [
+      92,
+      18
+    ]
+  },
+  "review": {
+    "winner": "player0",
+    "reason": "Игра уже завершена: у игрока 0 — 92 камня, что больше 82, он победил досрочно. Счёт 92:18, ход игрока 1 не требуется."
+  },
+  "review_status": "received"
+}

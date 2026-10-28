@@ -1,0 +1,9 @@
+{
+  "seed": 20261028,
+  "random_graphs": 10000,
+  "expanded_states_checked": 860267,
+  "board_edges_generated": 368313,
+  "mismatches": 0,
+  "max_threshold_sweeps": 6,
+  "model": "generic finite capture-monotone games; early majority; sweep terminals; explicit draws; infinite play draw; not Toguz benchmark"
+}

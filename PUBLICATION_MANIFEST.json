@@ -1,0 +1,1449 @@
+{
+  "snapshot": {
+    "snapshot_utc": "2026-10-28T17:48:02.881189+00:00",
+    "snapshot_bishkek": "2026-10-28T23:48:02.881214+06:00",
+    "completed_cycles": 5,
+    "games_per_cycle": 5000,
+    "completed_cycle_selfplay_games": 25000,
+    "active_cycle": 6,
+    "active_stage": 0,
+    "accepted_model_source": "training\\continuous\\night-max-v03\\cycle-000004\\candidate.json",
+    "accepted_model_sha256": "b7374cb0d51ac51bf8d1ea727fe852b42e0c44f678f465d4697e3762dac17e81",
+    "accepted_checkpoint_sha256": "67b21fe5a31f8f05bc0524d8e90f4f9dd700c1db75eb4131eecee32284fe8d85",
+    "engine_sha256": "4fe1c11492a735a63de0e66a7e56a1cdd4db560760750ee4dd0dd902695b055f",
+    "note": "Completed-cycle self-play count only. Active cycle, arenas, perft, stress checks and older training lineages excluded."
+  },
+  "missing_requested_files": [
+    "CODEX_PROMPT_RU.md",
+    "RESEARCH_REPORT_RU.md",
+    "experiments.json",
+    "search_bench_v2_summary.json"
+  ],
+  "sanitized_path_files": 0,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 132,
+      "sha256": "04369da0ed6b42d211bddb08a0993edf1f328518b805bfd3b044768b121ef7ad",
+      "provenance": null
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 169,
+      "sha256": "dc205f35740b209d3f12baeeb7958f55c5c010d8b00e67b9d444c3b6d31cb221",
+      "provenance": null
+    },
+    {
+      "path": "app/play.py",
+      "bytes": 7273,
+      "sha256": "1dfce4fe7e969c806e7acc6214e4d54c7ca8bb348942606bdf45307fec09ea49",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\app\\play.py",
+        "sha256": "1dfce4fe7e969c806e7acc6214e4d54c7ca8bb348942606bdf45307fec09ea49"
+      }
+    },
+    {
+      "path": "bin/toguz.exe",
+      "bytes": 3249320,
+      "sha256": "4fe1c11492a735a63de0e66a7e56a1cdd4db560760750ee4dd0dd902695b055f",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\bin\\toguz.exe",
+        "sha256": "4fe1c11492a735a63de0e66a7e56a1cdd4db560760750ee4dd0dd902695b055f"
+      }
+    },
+    {
+      "path": "CMakeLists.txt",
+      "bytes": 1157,
+      "sha256": "c9d23d9d77ed2987068975a451877ed961c8c1ab19e11e4f0119413024d0f472",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\CMakeLists.txt",
+        "sha256": "c9d23d9d77ed2987068975a451877ed961c8c1ab19e11e4f0119413024d0f472"
+      }
+    },
+    {
+      "path": "experiments/crosscheck.py",
+      "bytes": 5794,
+      "sha256": "be968be46541cbad97a47e5733b08493a2c83f8f70a46aeda21ff7d3680c8ad6",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\experiments\\crosscheck.py",
+        "sha256": "be968be46541cbad97a47e5733b08493a2c83f8f70a46aeda21ff7d3680c8ad6"
+      }
+    },
+    {
+      "path": "experiments/crosscheck_results.json",
+      "bytes": 1439,
+      "sha256": "037899228fc067404cd8d66a7b2545610d8f95733ff1b6bfa8189889607f1f7b",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\experiments\\crosscheck_results.json",
+        "sha256": "037899228fc067404cd8d66a7b2545610d8f95733ff1b6bfa8189889607f1f7b"
+      }
+    },
+    {
+      "path": "experiments/execution_environment.json",
+      "bytes": 252,
+      "sha256": "9c5763a90d9137ce7701e488a63ba661dab4e3a8d92ed50ecb165e6a3e514f43",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\experiments\\execution_environment.json",
+        "sha256": "9c5763a90d9137ce7701e488a63ba661dab4e3a8d92ed50ecb165e6a3e514f43"
+      }
+    },
+    {
+      "path": "experiments/global_state_bounds.json",
+      "bytes": 211,
+      "sha256": "558be332d73bb562f08aa46e669be14d6d68eb7983be5bd606aefef81779827f",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\experiments\\global_state_bounds.json",
+        "sha256": "558be332d73bb562f08aa46e669be14d6d68eb7983be5bd606aefef81779827f"
+      }
+    },
+    {
+      "path": "experiments/micro_results.json",
+      "bytes": 956,
+      "sha256": "c11fb3eab7375f5be37a51428100527da7d2bf18fd036282f5495af20299b0d0",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\experiments\\micro_results.json",
+        "sha256": "c11fb3eab7375f5be37a51428100527da7d2bf18fd036282f5495af20299b0d0"
+      }
+    },
+    {
+      "path": "experiments/micro_results.json.transitions.jsonl",
+      "bytes": 1827755,
+      "sha256": "432dfa8c7dd2b979d81f6dd05e07997c0ea96d0f3db98584ed65643ef8096000",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\experiments\\micro_results.json.transitions.jsonl",
+        "sha256": "432dfa8c7dd2b979d81f6dd05e07997c0ea96d0f3db98584ed65643ef8096000"
+      }
+    },
+    {
+      "path": "experiments/micro_solver.cpp",
+      "bytes": 13013,
+      "sha256": "efc805ae12c926af414d6367a9c301c2b75c66b9d66785acf7f8c92b59aa2042",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\experiments\\micro_solver.cpp",
+        "sha256": "efc805ae12c926af414d6367a9c301c2b75c66b9d66785acf7f8c92b59aa2042"
+      }
+    },
+    {
+      "path": "experiments/rank_review.md",
+      "bytes": 3055,
+      "sha256": "0edbe57da75725486c450906f78249d059c7c56da99ec3b73c38877508bd38f5",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\experiments\\rank_review.md",
+        "sha256": "0edbe57da75725486c450906f78249d059c7c56da99ec3b73c38877508bd38f5"
+      }
+    },
+    {
+      "path": "experiments/reference.py",
+      "bytes": 10901,
+      "sha256": "3f25614bd01f59cb146f8a95f3e80eb9abffe21f396e71cbe2b867c7edefb22f",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\experiments\\reference.py",
+        "sha256": "3f25614bd01f59cb146f8a95f3e80eb9abffe21f396e71cbe2b867c7edefb22f"
+      }
+    },
+    {
+      "path": "experiments/reference_results.json",
+      "bytes": 25426,
+      "sha256": "40b3db4704f10552b81f5182629bf35fdf4d7dbd06d56090c9c82df1be96e8e2",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\experiments\\reference_results.json",
+        "sha256": "40b3db4704f10552b81f5182629bf35fdf4d7dbd06d56090c9c82df1be96e8e2"
+      }
+    },
+    {
+      "path": "experiments/run_all.py",
+      "bytes": 2028,
+      "sha256": "9f2e0ac535e18681ba6e8a9041a60399efffa1ec51c4e8e49df9cc5fd8ec5c57",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\experiments\\run_all.py",
+        "sha256": "9f2e0ac535e18681ba6e8a9041a60399efffa1ec51c4e8e49df9cc5fd8ec5c57"
+      }
+    },
+    {
+      "path": "experiments/state_bounds.json",
+      "bytes": 2158,
+      "sha256": "5c73410b12e5bfce04fbf6dae8e7af5390f7eda43886924d0034ad3989d8e098",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\experiments\\state_bounds.json",
+        "sha256": "5c73410b12e5bfce04fbf6dae8e7af5390f7eda43886924d0034ad3989d8e098"
+      }
+    },
+    {
+      "path": "experiments/state_bounds.py",
+      "bytes": 1937,
+      "sha256": "ea5fd261a0849a0eb436fd1f6010772dbb0858259a1f02fa4f4b8697857fe524",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\experiments\\state_bounds.py",
+        "sha256": "ea5fd261a0849a0eb436fd1f6010772dbb0858259a1f02fa4f4b8697857fe524"
+      }
+    },
+    {
+      "path": "experiments/threshold_synthetic.py",
+      "bytes": 3339,
+      "sha256": "bcfff9f6b5dc97dc568c7dd0cef8872eaf96d790924b894ca65b176449f83437",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\experiments\\threshold_synthetic.py",
+        "sha256": "bcfff9f6b5dc97dc568c7dd0cef8872eaf96d790924b894ca65b176449f83437"
+      }
+    },
+    {
+      "path": "experiments/threshold_synthetic_results.json",
+      "bytes": 311,
+      "sha256": "83fd051ad231a727575c3b4cfb8a38acc1e5461a3659f453735f26aadcd01697",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\experiments\\threshold_synthetic_results.json",
+        "sha256": "83fd051ad231a727575c3b4cfb8a38acc1e5461a3659f453735f26aadcd01697"
+      }
+    },
+    {
+      "path": "FORMAL_MODEL.md",
+      "bytes": 3024,
+      "sha256": "fedf335b335503e986fcb24e63478f27efe2e1664a13d89297decb74f926cde0",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\FORMAL_MODEL.md",
+        "sha256": "fedf335b335503e986fcb24e63478f27efe2e1664a13d89297decb74f926cde0"
+      }
+    },
+    {
+      "path": "MAX_TRAINING.cmd",
+      "bytes": 1563,
+      "sha256": "51146122eee80f530b556683870b836513e354c32bdbaf4043a8a0a41b5f55ba",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\MAX_TRAINING.cmd",
+        "sha256": "114410ae27a060461276b1c1c05f985c49654a10066b5a1f5ebc47f2c0ee533e"
+      }
+    },
+    {
+      "path": "models/night-start-v03.json",
+      "bytes": 119378,
+      "sha256": "7ef7c151a224c9934be53a868d3abe30903f5a49b14e53b42f9ae14938bd32a8",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\models\\night-start-v03.json",
+        "sha256": "7ef7c151a224c9934be53a868d3abe30903f5a49b14e53b42f9ae14938bd32a8"
+      }
+    },
+    {
+      "path": "models/night-start-v03.parity.json",
+      "bytes": 33300,
+      "sha256": "a53b05ebc825e5ec37ec57718f6d3f4dbe6ce2af5a3c840509a40d2289f0a798",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\models\\night-start-v03.parity.json",
+        "sha256": "a53b05ebc825e5ec37ec57718f6d3f4dbe6ce2af5a3c840509a40d2289f0a798"
+      }
+    },
+    {
+      "path": "models/night-start-v03.pt",
+      "bytes": 107471,
+      "sha256": "607167eee87d5bdf6bba29931fd218a54d8ef4a07db5bbb65224582c26e503a2",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\models\\night-start-v03.pt",
+        "sha256": "607167eee87d5bdf6bba29931fd218a54d8ef4a07db5bbb65224582c26e503a2"
+      }
+    },
+    {
+      "path": "models/night-start-v03.training.json",
+      "bytes": 53165,
+      "sha256": "785de65e1788d5064709c7e9476b6e53c78735209cfc8e07b26a7c7f9d3b2e1d",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\models\\night-start-v03.training.json",
+        "sha256": "785de65e1788d5064709c7e9476b6e53c78735209cfc8e07b26a7c7f9d3b2e1d"
+      }
+    },
+    {
+      "path": "models/value-depth6.json",
+      "bytes": 119179,
+      "sha256": "1429b7a6633ae758505e8280f244708ce19cb2ebb0cd419ff718d64ea3fdfd95",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\models\\value-depth6.json",
+        "sha256": "1429b7a6633ae758505e8280f244708ce19cb2ebb0cd419ff718d64ea3fdfd95"
+      }
+    },
+    {
+      "path": "models/value-depth6.parity.json",
+      "bytes": 35365,
+      "sha256": "48fa4ec11374235a84329432d6e7d6a0f141f709259c25cb120255382d52b7b2",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\models\\value-depth6.parity.json",
+        "sha256": "48fa4ec11374235a84329432d6e7d6a0f141f709259c25cb120255382d52b7b2"
+      }
+    },
+    {
+      "path": "models/value-depth6.pt",
+      "bytes": 107329,
+      "sha256": "adb27af9879392a39f8c6539e68ad31f207de4f30920d774a3c205712d704217",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\models\\value-depth6.pt",
+        "sha256": "adb27af9879392a39f8c6539e68ad31f207de4f30920d774a3c205712d704217"
+      }
+    },
+    {
+      "path": "models/value-depth6.training.json",
+      "bytes": 86110,
+      "sha256": "5ba09da0fa1f14739a6b32bf7c1af1c61dbb55e2f7bcfbb455385798b7629fcd",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\models\\value-depth6.training.json",
+        "sha256": "5ba09da0fa1f14739a6b32bf7c1af1c61dbb55e2f7bcfbb455385798b7629fcd"
+      }
+    },
+    {
+      "path": "models/value-depth8-long.json",
+      "bytes": 118995,
+      "sha256": "7877b8c6b746b393d954983125f48526ac47e67c274c0dda0a2900d514630ee0",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\models\\value-depth8-long.json",
+        "sha256": "7877b8c6b746b393d954983125f48526ac47e67c274c0dda0a2900d514630ee0"
+      }
+    },
+    {
+      "path": "models/value-depth8-long.parity.json",
+      "bytes": 34118,
+      "sha256": "757c3b2cfc45ea072c1ff07a090d5f1c23daf551ff4e730d0ea9348c3526c360",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\models\\value-depth8-long.parity.json",
+        "sha256": "757c3b2cfc45ea072c1ff07a090d5f1c23daf551ff4e730d0ea9348c3526c360"
+      }
+    },
+    {
+      "path": "models/value-depth8-long.pt",
+      "bytes": 107775,
+      "sha256": "43cab1b979fb33dae409eaa88e1706c9fb25bd48fd36cf29499c5888796f1ccb",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\models\\value-depth8-long.pt",
+        "sha256": "43cab1b979fb33dae409eaa88e1706c9fb25bd48fd36cf29499c5888796f1ccb"
+      }
+    },
+    {
+      "path": "models/value-depth8-long.training.json",
+      "bytes": 256770,
+      "sha256": "f0ff9531d5d1d0359c28fead680be4a75192d5260c72e0969cb14386eaebdc19",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\models\\value-depth8-long.training.json",
+        "sha256": "f0ff9531d5d1d0359c28fead680be4a75192d5260c72e0969cb14386eaebdc19"
+      }
+    },
+    {
+      "path": "models/value-depth8.json",
+      "bytes": 119196,
+      "sha256": "270fcb65720104ce9cbe8602ad64a6f6a51f144dd287292f1a8b4b509ec5f301",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\models\\value-depth8.json",
+        "sha256": "270fcb65720104ce9cbe8602ad64a6f6a51f144dd287292f1a8b4b509ec5f301"
+      }
+    },
+    {
+      "path": "models/value-depth8.parity.json",
+      "bytes": 34417,
+      "sha256": "6edb8405329960616df7dd6cbddadfa433b8697383c296f4e46739e865048137",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\models\\value-depth8.parity.json",
+        "sha256": "6edb8405329960616df7dd6cbddadfa433b8697383c296f4e46739e865048137"
+      }
+    },
+    {
+      "path": "models/value-depth8.pt",
+      "bytes": 107329,
+      "sha256": "ffcc790be097d3bb47da4fe5b50e83fb3cff601cf7eb1105acc84ef13cb9874d",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\models\\value-depth8.pt",
+        "sha256": "ffcc790be097d3bb47da4fe5b50e83fb3cff601cf7eb1105acc84ef13cb9874d"
+      }
+    },
+    {
+      "path": "models/value-depth8.training.json",
+      "bytes": 86159,
+      "sha256": "338590d2b941f111c70d2018a1c45c800a75afa50e750cb7b061aeeb594dc7b3",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\models\\value-depth8.training.json",
+        "sha256": "338590d2b941f111c70d2018a1c45c800a75afa50e750cb7b061aeeb594dc7b3"
+      }
+    },
+    {
+      "path": "models/value-night-snapshot.json",
+      "bytes": 119827,
+      "sha256": "b7374cb0d51ac51bf8d1ea727fe852b42e0c44f678f465d4697e3762dac17e81",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\training\\continuous\\night-max-v03\\cycle-000004\\candidate.json",
+        "sha256": "b7374cb0d51ac51bf8d1ea727fe852b42e0c44f678f465d4697e3762dac17e81"
+      }
+    },
+    {
+      "path": "models/value-night-snapshot.parity.json",
+      "bytes": 33655,
+      "sha256": "e83c928d8465c0baace56f916682c49a4ebfb638be5568fd829f4922386d7f74",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\training\\continuous\\night-max-v03\\cycle-000004\\candidate.parity.json",
+        "sha256": "e83c928d8465c0baace56f916682c49a4ebfb638be5568fd829f4922386d7f74"
+      }
+    },
+    {
+      "path": "models/value-night-snapshot.pt",
+      "bytes": 107919,
+      "sha256": "67b21fe5a31f8f05bc0524d8e90f4f9dd700c1db75eb4131eecee32284fe8d85",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\training\\continuous\\night-max-v03\\cycle-000004\\candidate.pt",
+        "sha256": "67b21fe5a31f8f05bc0524d8e90f4f9dd700c1db75eb4131eecee32284fe8d85"
+      }
+    },
+    {
+      "path": "models/value-night-snapshot.training.json",
+      "bytes": 53867,
+      "sha256": "92ba6b3b111276c1dfffea1a0e30e2b780042d94d434b657e09a18733429b08c",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\training\\continuous\\night-max-v03\\cycle-000004\\candidate.training.json",
+        "sha256": "92ba6b3b111276c1dfffea1a0e30e2b780042d94d434b657e09a18733429b08c"
+      }
+    },
+    {
+      "path": "models/value-v1.json",
+      "bytes": 119378,
+      "sha256": "7ef7c151a224c9934be53a868d3abe30903f5a49b14e53b42f9ae14938bd32a8",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\models\\value-v1.json",
+        "sha256": "7ef7c151a224c9934be53a868d3abe30903f5a49b14e53b42f9ae14938bd32a8"
+      }
+    },
+    {
+      "path": "models/value-v1.parity.json",
+      "bytes": 33300,
+      "sha256": "a53b05ebc825e5ec37ec57718f6d3f4dbe6ce2af5a3c840509a40d2289f0a798",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\models\\value-v1.parity.json",
+        "sha256": "a53b05ebc825e5ec37ec57718f6d3f4dbe6ce2af5a3c840509a40d2289f0a798"
+      }
+    },
+    {
+      "path": "models/value-v1.pt",
+      "bytes": 107471,
+      "sha256": "607167eee87d5bdf6bba29931fd218a54d8ef4a07db5bbb65224582c26e503a2",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\models\\value-v1.pt",
+        "sha256": "607167eee87d5bdf6bba29931fd218a54d8ef4a07db5bbb65224582c26e503a2"
+      }
+    },
+    {
+      "path": "models/value-v1.training.json",
+      "bytes": 53165,
+      "sha256": "785de65e1788d5064709c7e9476b6e53c78735209cfc8e07b26a7c7f9d3b2e1d",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\models\\value-v1.training.json",
+        "sha256": "785de65e1788d5064709c7e9476b6e53c78735209cfc8e07b26a7c7f9d3b2e1d"
+      }
+    },
+    {
+      "path": "NIGHT_TRAINING.cmd",
+      "bytes": 808,
+      "sha256": "159cfbdad50e2d772129981a5511e27a0a13efdb410947d40086ad2b717f9295",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\NIGHT_TRAINING.cmd",
+        "sha256": "159cfbdad50e2d772129981a5511e27a0a13efdb410947d40086ad2b717f9295"
+      }
+    },
+    {
+      "path": "PLAY.cmd",
+      "bytes": 66,
+      "sha256": "ea15073bd15b4a6622a2c9351733de6f63595eca7f7c95cd35067d7372b5eb74",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\PLAY.cmd",
+        "sha256": "ea15073bd15b4a6622a2c9351733de6f63595eca7f7c95cd35067d7372b5eb74"
+      }
+    },
+    {
+      "path": "README.md",
+      "bytes": 6944,
+      "sha256": "eb3f29284e82e4fc5163c0cc837b47265c702c094c77ff6d9927fffc799e680e",
+      "provenance": null
+    },
+    {
+      "path": "research/experiments/crosscheck.py",
+      "bytes": 5794,
+      "sha256": "be968be46541cbad97a47e5733b08493a2c83f8f70a46aeda21ff7d3680c8ad6",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\research\\experiments\\crosscheck.py",
+        "sha256": "be968be46541cbad97a47e5733b08493a2c83f8f70a46aeda21ff7d3680c8ad6"
+      }
+    },
+    {
+      "path": "research/experiments/crosscheck_results.json",
+      "bytes": 1476,
+      "sha256": "39de90f240489927df4b0eae13b22d248038696fc51e0390904ddbc4e8f965f5",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\research\\experiments\\crosscheck_results.json",
+        "sha256": "39de90f240489927df4b0eae13b22d248038696fc51e0390904ddbc4e8f965f5"
+      }
+    },
+    {
+      "path": "research/experiments/execution_environment.json",
+      "bytes": 252,
+      "sha256": "9c5763a90d9137ce7701e488a63ba661dab4e3a8d92ed50ecb165e6a3e514f43",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\research\\experiments\\execution_environment.json",
+        "sha256": "9c5763a90d9137ce7701e488a63ba661dab4e3a8d92ed50ecb165e6a3e514f43"
+      }
+    },
+    {
+      "path": "research/experiments/global_state_bounds.json",
+      "bytes": 217,
+      "sha256": "15f82586d56fc59aa7978eaa03db7787b83bf64863a5d0891182352c75efdd70",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\research\\experiments\\global_state_bounds.json",
+        "sha256": "15f82586d56fc59aa7978eaa03db7787b83bf64863a5d0891182352c75efdd70"
+      }
+    },
+    {
+      "path": "research/experiments/micro_results.json",
+      "bytes": 983,
+      "sha256": "046b4618053b0cf50ea4405e21a2930f31904e194430a97fabc296594fe7668d",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\research\\experiments\\micro_results.json",
+        "sha256": "046b4618053b0cf50ea4405e21a2930f31904e194430a97fabc296594fe7668d"
+      }
+    },
+    {
+      "path": "research/experiments/micro_results.json.transitions.jsonl",
+      "bytes": 1837755,
+      "sha256": "eac1f061b4afaf1cb105b4ba043f57afff76741275dcf2080fa7cc89c0ba7471",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\research\\experiments\\micro_results.json.transitions.jsonl",
+        "sha256": "eac1f061b4afaf1cb105b4ba043f57afff76741275dcf2080fa7cc89c0ba7471"
+      }
+    },
+    {
+      "path": "research/experiments/micro_solver.cpp",
+      "bytes": 13013,
+      "sha256": "efc805ae12c926af414d6367a9c301c2b75c66b9d66785acf7f8c92b59aa2042",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\research\\experiments\\micro_solver.cpp",
+        "sha256": "efc805ae12c926af414d6367a9c301c2b75c66b9d66785acf7f8c92b59aa2042"
+      }
+    },
+    {
+      "path": "research/experiments/rank_review.md",
+      "bytes": 3055,
+      "sha256": "0edbe57da75725486c450906f78249d059c7c56da99ec3b73c38877508bd38f5",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\research\\experiments\\rank_review.md",
+        "sha256": "0edbe57da75725486c450906f78249d059c7c56da99ec3b73c38877508bd38f5"
+      }
+    },
+    {
+      "path": "research/experiments/reference.py",
+      "bytes": 10901,
+      "sha256": "3f25614bd01f59cb146f8a95f3e80eb9abffe21f396e71cbe2b867c7edefb22f",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\research\\experiments\\reference.py",
+        "sha256": "3f25614bd01f59cb146f8a95f3e80eb9abffe21f396e71cbe2b867c7edefb22f"
+      }
+    },
+    {
+      "path": "research/experiments/reference_results.json",
+      "bytes": 25426,
+      "sha256": "40b3db4704f10552b81f5182629bf35fdf4d7dbd06d56090c9c82df1be96e8e2",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\research\\experiments\\reference_results.json",
+        "sha256": "40b3db4704f10552b81f5182629bf35fdf4d7dbd06d56090c9c82df1be96e8e2"
+      }
+    },
+    {
+      "path": "research/experiments/run_all.py",
+      "bytes": 2028,
+      "sha256": "9f2e0ac535e18681ba6e8a9041a60399efffa1ec51c4e8e49df9cc5fd8ec5c57",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\research\\experiments\\run_all.py",
+        "sha256": "9f2e0ac535e18681ba6e8a9041a60399efffa1ec51c4e8e49df9cc5fd8ec5c57"
+      }
+    },
+    {
+      "path": "research/experiments/state_bounds.json",
+      "bytes": 2232,
+      "sha256": "66b6c994145a4050ffa8fc6f7fdf69511bcbffb7848ef480ecaf892811b906b8",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\research\\experiments\\state_bounds.json",
+        "sha256": "66b6c994145a4050ffa8fc6f7fdf69511bcbffb7848ef480ecaf892811b906b8"
+      }
+    },
+    {
+      "path": "research/experiments/state_bounds.py",
+      "bytes": 1937,
+      "sha256": "ea5fd261a0849a0eb436fd1f6010772dbb0858259a1f02fa4f4b8697857fe524",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\research\\experiments\\state_bounds.py",
+        "sha256": "ea5fd261a0849a0eb436fd1f6010772dbb0858259a1f02fa4f4b8697857fe524"
+      }
+    },
+    {
+      "path": "research/experiments/threshold_synthetic.py",
+      "bytes": 3339,
+      "sha256": "bcfff9f6b5dc97dc568c7dd0cef8872eaf96d790924b894ca65b176449f83437",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\research\\experiments\\threshold_synthetic.py",
+        "sha256": "bcfff9f6b5dc97dc568c7dd0cef8872eaf96d790924b894ca65b176449f83437"
+      }
+    },
+    {
+      "path": "research/experiments/threshold_synthetic_results.json",
+      "bytes": 320,
+      "sha256": "64ce836c5459ea326570c716c2e82a16e89d59c89437167fc84bbd0bd08e8cdc",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\research\\experiments\\threshold_synthetic_results.json",
+        "sha256": "64ce836c5459ea326570c716c2e82a16e89d59c89437167fc84bbd0bd08e8cdc"
+      }
+    },
+    {
+      "path": "research/FORMAL_MODEL.md",
+      "bytes": 3024,
+      "sha256": "fedf335b335503e986fcb24e63478f27efe2e1664a13d89297decb74f926cde0",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\research\\FORMAL_MODEL.md",
+        "sha256": "fedf335b335503e986fcb24e63478f27efe2e1664a13d89297decb74f926cde0"
+      }
+    },
+    {
+      "path": "research/MANIFEST_SHA256.json",
+      "bytes": 1995,
+      "sha256": "1953dd99e44df05087de07ab52e85614ee696499cb29fe3ff72bedeeb9f7ea05",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\research\\MANIFEST_SHA256.json",
+        "sha256": "1953dd99e44df05087de07ab52e85614ee696499cb29fe3ff72bedeeb9f7ea05"
+      }
+    },
+    {
+      "path": "research/original/ENGINE_V01_TASK_RU.md",
+      "bytes": 11152,
+      "sha256": "a67b7b515cc7bba816b7b5e8544772fcbc6a140654da08d8e09f910b781b1253",
+      "provenance": null
+    },
+    {
+      "path": "research/original/FORMAL_MODEL.md",
+      "bytes": 3024,
+      "sha256": "fedf335b335503e986fcb24e63478f27efe2e1664a13d89297decb74f926cde0",
+      "provenance": {
+        "source": "Downloads/Toguz_Korgool_Research_Package.zip:toguz_korgool_research/FORMAL_MODEL.md",
+        "sha256": "fedf335b335503e986fcb24e63478f27efe2e1664a13d89297decb74f926cde0"
+      }
+    },
+    {
+      "path": "research/original/README.md",
+      "bytes": 6799,
+      "sha256": "75e4af57d3ca3f9b8e9507208c0c15772ebb921f973eedcb02bc45e407bb5e1e",
+      "provenance": {
+        "source": "Downloads/Toguz_Korgool_Research_Package.zip:toguz_korgool_research/README.md",
+        "sha256": "75e4af57d3ca3f9b8e9507208c0c15772ebb921f973eedcb02bc45e407bb5e1e"
+      }
+    },
+    {
+      "path": "research/original/Toguz_Korgool_Research_Report_RU.md",
+      "bytes": 116006,
+      "sha256": "27c31969efab090e494c857c423dc93025ed6f788bc3de1c209d87a28d7f5fe9",
+      "provenance": {
+        "source": "Downloads/Toguz_Korgool_Research_Package.zip:toguz_korgool_research/Toguz_Korgool_Research_Report_RU.md",
+        "sha256": "27c31969efab090e494c857c423dc93025ed6f788bc3de1c209d87a28d7f5fe9"
+      }
+    },
+    {
+      "path": "research/original/Toguz_Korgool_Research_Report_RU.pdf",
+      "bytes": 200905,
+      "sha256": "c8c9fc4221880962e74652b34f8c44292606be1cd0d3efd53c022832863910ea",
+      "provenance": {
+        "source": "Downloads/Toguz_Korgool_Research_Package.zip:toguz_korgool_research/output/pdf/Toguz_Korgool_Research_Report_RU.pdf",
+        "sha256": "c8c9fc4221880962e74652b34f8c44292606be1cd0d3efd53c022832863910ea"
+      }
+    },
+    {
+      "path": "research/README.md",
+      "bytes": 6799,
+      "sha256": "75e4af57d3ca3f9b8e9507208c0c15772ebb921f973eedcb02bc45e407bb5e1e",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\research\\README.md",
+        "sha256": "75e4af57d3ca3f9b8e9507208c0c15772ebb921f973eedcb02bc45e407bb5e1e"
+      }
+    },
+    {
+      "path": "research/REQUESTED_FILES_RU.md",
+      "bytes": 623,
+      "sha256": "9b6bc41a993f99362dfef679baef79e21c5836c664d3a7e026133b2a66e8c9cc",
+      "provenance": null
+    },
+    {
+      "path": "research/Toguz_Korgool_Research_Report_RU.md",
+      "bytes": 116006,
+      "sha256": "27c31969efab090e494c857c423dc93025ed6f788bc3de1c209d87a28d7f5fe9",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\research\\Toguz_Korgool_Research_Report_RU.md",
+        "sha256": "27c31969efab090e494c857c423dc93025ed6f788bc3de1c209d87a28d7f5fe9"
+      }
+    },
+    {
+      "path": "results/assistant-vs-night-cycle4-verification.json",
+      "bytes": 347,
+      "sha256": "e1e6847a4dcc0de3410858727ff48397ba73244315be472ecc8859b015373318",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\results\\assistant-vs-night-cycle4-verification.json",
+        "sha256": "e1e6847a4dcc0de3410858727ff48397ba73244315be472ecc8859b015373318"
+      }
+    },
+    {
+      "path": "results/assistant-vs-night-cycle4.json",
+      "bytes": 94097,
+      "sha256": "d5a5a720e28c6a2173050f566ae244f292f2a8a4d7620c939ef609ac9ce283d2",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\results\\assistant-vs-night-cycle4.json",
+        "sha256": "d5a5a720e28c6a2173050f566ae244f292f2a8a4d7620c939ef609ac9ce283d2"
+      }
+    },
+    {
+      "path": "results/ASSISTANT_GAME_RU.md",
+      "bytes": 4320,
+      "sha256": "70d692133f384cd8677c8e63c13746287efab138aa87e625762a08c984c366aa",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\results\\ASSISTANT_GAME_RU.md",
+        "sha256": "70d692133f384cd8677c8e63c13746287efab138aa87e625762a08c984c366aa"
+      }
+    },
+    {
+      "path": "results/benchmark.jsonl",
+      "bytes": 1040,
+      "sha256": "4e88c17c54fdc64071efdceb8bacc6c0cc654c44c220c5103e8810879ebc0c8b",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\results\\benchmark.jsonl",
+        "sha256": "4e88c17c54fdc64071efdceb8bacc6c0cc654c44c220c5103e8810879ebc0c8b"
+      }
+    },
+    {
+      "path": "results/cycle.json",
+      "bytes": 90,
+      "sha256": "a77e99aad30a5bcf4a30239a3fba89207b02598cf5c672e8c1e9ca6a51dfc207",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\results\\cycle.json",
+        "sha256": "a77e99aad30a5bcf4a30239a3fba89207b02598cf5c672e8c1e9ca6a51dfc207"
+      }
+    },
+    {
+      "path": "results/deepseek/games/game-000001.json",
+      "bytes": 2509,
+      "sha256": "26cccbaa92b234b066d5693405b6963a05f814eddc2dd9736a02b9677414f1de",
+      "provenance": null
+    },
+    {
+      "path": "results/deepseek/games/game-000002.json",
+      "bytes": 3355,
+      "sha256": "66ad0c6c9abdbddbbcda6e4af7f74f57fc18f967c8a004f570d785b096262aa4",
+      "provenance": null
+    },
+    {
+      "path": "results/deepseek/games/game-000003.json",
+      "bytes": 3133,
+      "sha256": "922ea8435220edb9b40bd0aa0d29b5f79af076442eb083c8bb85edefb1340192",
+      "provenance": null
+    },
+    {
+      "path": "results/deepseek/games/game-000004.json",
+      "bytes": 2463,
+      "sha256": "c5a65d3001cab74339a554704cf7803644f46e6c87727feea6d7dd8661a8502f",
+      "provenance": null
+    },
+    {
+      "path": "results/deepseek/games/game-000005.json",
+      "bytes": 2323,
+      "sha256": "d54daa9edc0eb3b36634e128056197ab21a52a2a6ac49cb59ac07d90900980e6",
+      "provenance": null
+    },
+    {
+      "path": "results/deepseek/jobs.json",
+      "bytes": 795,
+      "sha256": "c04e27f6955c41d9c8a001af110c887446077ed0d87bd32d13099f0cec06a220",
+      "provenance": null
+    },
+    {
+      "path": "results/deepseek/models/cycle-000002.json",
+      "bytes": 119705,
+      "sha256": "2c6348722a340190df00f6cc0ca929bde14b11cd70a309c27db3da43eb27e95e",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\training\\continuous\\night-max-v03\\deepseek\\queue\\cycle-000002\\candidate.json",
+        "sha256": "2c6348722a340190df00f6cc0ca929bde14b11cd70a309c27db3da43eb27e95e"
+      }
+    },
+    {
+      "path": "results/deepseek/models/cycle-000003.json",
+      "bytes": 119822,
+      "sha256": "ff95d7239eb152168fa86b95199aca4c56b262ec3d31f559e86dcef58959d06b",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\training\\continuous\\night-max-v03\\deepseek\\queue\\cycle-000003\\candidate.json",
+        "sha256": "ff95d7239eb152168fa86b95199aca4c56b262ec3d31f559e86dcef58959d06b"
+      }
+    },
+    {
+      "path": "results/deepseek/reports/cycle-000002.json",
+      "bytes": 11607,
+      "sha256": "e90f62e71c25f0936cbed429b2d14c4c338d49eabcc572709fd6459772e1957a",
+      "provenance": null
+    },
+    {
+      "path": "results/deepseek/reports/cycle-000003.json",
+      "bytes": 6243,
+      "sha256": "f23008d2ee7a80f2aee64f1f47fad29d6fbe8c8aa8a928c1d0457d76c7eed096",
+      "provenance": null
+    },
+    {
+      "path": "results/deepseek/status.json",
+      "bytes": 258,
+      "sha256": "fbf135d3432011233d1acc420f4148bc7a7460cd3a7e9db47a2af0b80b08f3d1",
+      "provenance": null
+    },
+    {
+      "path": "results/deepseek/SUMMARY_RU.md",
+      "bytes": 1860,
+      "sha256": "7331b8695808dc51516394f7400b860de4b55922287f231204ceae0b5c1d876b",
+      "provenance": null
+    },
+    {
+      "path": "results/games.json",
+      "bytes": 6282,
+      "sha256": "99e0ec6bbbd1a4e6aa9bba200e694400c62c11e6ba9f8ebb990d0f48b959511a",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\results\\games.json",
+        "sha256": "99e0ec6bbbd1a4e6aa9bba200e694400c62c11e6ba9f8ebb990d0f48b959511a"
+      }
+    },
+    {
+      "path": "results/holdout-neural-vs-heuristic.json",
+      "bytes": 202777,
+      "sha256": "4d6ba1de8e42fe0daf20448e79b5b966cf9734c50cd6dc738edd1a48e891d309",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\results\\holdout-neural-vs-heuristic.json",
+        "sha256": "4d6ba1de8e42fe0daf20448e79b5b966cf9734c50cd6dc738edd1a48e891d309"
+      }
+    },
+    {
+      "path": "results/holdout-neural-vs-v01.json",
+      "bytes": 189884,
+      "sha256": "fc7ca10a48462ac8fded544395c94805d56a685bd78589da2bbe851593826283",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\results\\holdout-neural-vs-v01.json",
+        "sha256": "fc7ca10a48462ac8fded544395c94805d56a685bd78589da2bbe851593826283"
+      }
+    },
+    {
+      "path": "results/initial.json",
+      "bytes": 88,
+      "sha256": "fd8e3d35eede5459b49f2c2c716362593ee46a809fccb97119580aa39aa00931",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\results\\initial.json",
+        "sha256": "fd8e3d35eede5459b49f2c2c716362593ee46a809fccb97119580aa39aa00931"
+      }
+    },
+    {
+      "path": "results/neural-validation.json",
+      "bytes": 190,
+      "sha256": "f28a5a73832379d6c89353864609fb4a4ed1b1e53fa0c2dcd8234f084e828c87",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\results\\neural-validation.json",
+        "sha256": "f28a5a73832379d6c89353864609fb4a4ed1b1e53fa0c2dcd8234f084e828c87"
+      }
+    },
+    {
+      "path": "results/NEURO_RESULTS.md",
+      "bytes": 3311,
+      "sha256": "1b0c8dfee52034e155739866ceecc500e691b1d51db441430c79583b8d432fa5",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\results\\NEURO_RESULTS.md",
+        "sha256": "1b0c8dfee52034e155739866ceecc500e691b1d51db441430c79583b8d432fa5"
+      }
+    },
+    {
+      "path": "results/night-training-snapshot.json",
+      "bytes": 776,
+      "sha256": "13886cc276064383c35f234d6628291ec8b1f5419597b2a8a757c8dac21c38c7",
+      "provenance": null
+    },
+    {
+      "path": "results/resource-workers-benchmark.json",
+      "bytes": 1908,
+      "sha256": "3fc9bcdb2c71a4b451bca845acb64df383b70fb4e5b7ed196508ba3714cf4ba4",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\results\\resource-workers-benchmark.json",
+        "sha256": "3fc9bcdb2c71a4b451bca845acb64df383b70fb4e5b7ed196508ba3714cf4ba4"
+      }
+    },
+    {
+      "path": "results/RESULTS.md",
+      "bytes": 5091,
+      "sha256": "c58dd2e20778d00ed5e74bd1af3d9a59fb3b4e05d78222892938657528d8d482",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\results\\RESULTS.md",
+        "sha256": "c58dd2e20778d00ed5e74bd1af3d9a59fb3b4e05d78222892938657528d8d482"
+      }
+    },
+    {
+      "path": "results/search-parallel-stress.json",
+      "bytes": 31288,
+      "sha256": "81b75e136ee8b12eb437dd6b0a07aace12dd4ca4712ddcc42aceac5f02835060",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\results\\search-parallel-stress.json",
+        "sha256": "81b75e136ee8b12eb437dd6b0a07aace12dd4ca4712ddcc42aceac5f02835060"
+      }
+    },
+    {
+      "path": "results/search-upgrade-arena-64.json",
+      "bytes": 202277,
+      "sha256": "c2e650e4b7784920a665048382c7880a113dab3df546ae9e49d07af7c30c70e9",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\results\\search-upgrade-arena-64.json",
+        "sha256": "c2e650e4b7784920a665048382c7880a113dab3df546ae9e49d07af7c30c70e9"
+      }
+    },
+    {
+      "path": "results/search-upgrade-bench.json",
+      "bytes": 44496,
+      "sha256": "a0ac87525a705ec2dda952a8071f5b0f98027acb362329420aabc400119fda6f",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\results\\search-upgrade-bench.json",
+        "sha256": "a0ac87525a705ec2dda952a8071f5b0f98027acb362329420aabc400119fda6f"
+      }
+    },
+    {
+      "path": "results/search-upgrade-checks-final.json",
+      "bytes": 92963,
+      "sha256": "6aa4dec12bc9f1e4d9356e52fd1796738cce1f45c35140109a51b1574129cd40",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\results\\search-upgrade-checks-final.json",
+        "sha256": "6aa4dec12bc9f1e4d9356e52fd1796738cce1f45c35140109a51b1574129cd40"
+      }
+    },
+    {
+      "path": "results/search-upgrade-checks.json",
+      "bytes": 92844,
+      "sha256": "c733dff8bafaccd2386e5f5f914ec59a08973e9957bf95217ed8c209dc0fdf29",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\results\\search-upgrade-checks.json",
+        "sha256": "c733dff8bafaccd2386e5f5f914ec59a08973e9957bf95217ed8c209dc0fdf29"
+      }
+    },
+    {
+      "path": "results/tune-depth6-blend0.25.json",
+      "bytes": 47392,
+      "sha256": "a06d7d6fd260ca3fd1d98b2aebbc73743b8d2e85186ed43f02d0c5abbeaeba28",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\results\\tune-depth6-blend0.25.json",
+        "sha256": "a06d7d6fd260ca3fd1d98b2aebbc73743b8d2e85186ed43f02d0c5abbeaeba28"
+      }
+    },
+    {
+      "path": "results/tune-depth6-blend0.5.json",
+      "bytes": 47799,
+      "sha256": "2eb70fc0f1c11d55ba6776ef0c42adbf0383a06074ae7a80946bc64781138eb4",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\results\\tune-depth6-blend0.5.json",
+        "sha256": "2eb70fc0f1c11d55ba6776ef0c42adbf0383a06074ae7a80946bc64781138eb4"
+      }
+    },
+    {
+      "path": "results/tune-depth6-blend0.75.json",
+      "bytes": 46679,
+      "sha256": "b3fd625a3b2169836b9c6f584bea813aa3e104897a4646beba59892cd3e13bed",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\results\\tune-depth6-blend0.75.json",
+        "sha256": "b3fd625a3b2169836b9c6f584bea813aa3e104897a4646beba59892cd3e13bed"
+      }
+    },
+    {
+      "path": "results/tune-depth6-time30-blend0.75.json",
+      "bytes": 49952,
+      "sha256": "384c3e818803e7519b81d9dcfd0219a8de0a0b619513b74eee633f900743bdf3",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\results\\tune-depth6-time30-blend0.75.json",
+        "sha256": "384c3e818803e7519b81d9dcfd0219a8de0a0b619513b74eee633f900743bdf3"
+      }
+    },
+    {
+      "path": "results/tune-depth6-vs-v01-time30.json",
+      "bytes": 47664,
+      "sha256": "48d2da5c6bdd2e4e174e829db490b2c93a137458bab10f4f6b374cbcbc9eb8e4",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\results\\tune-depth6-vs-v01-time30.json",
+        "sha256": "48d2da5c6bdd2e4e174e829db490b2c93a137458bab10f4f6b374cbcbc9eb8e4"
+      }
+    },
+    {
+      "path": "results/tune-depth8-blend0.5.json",
+      "bytes": 48373,
+      "sha256": "16354444532f7f222d06d8441af860ce6eaea5fd5b762787bb3efa0ab14a8dc1",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\results\\tune-depth8-blend0.5.json",
+        "sha256": "16354444532f7f222d06d8441af860ce6eaea5fd5b762787bb3efa0ab14a8dc1"
+      }
+    },
+    {
+      "path": "results/tune-depth8-blend0.75.json",
+      "bytes": 49918,
+      "sha256": "aed98f360a4656959d129fefdb934d5907d244f47d0c57dfab95ee242a0f2bed",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\results\\tune-depth8-blend0.75.json",
+        "sha256": "aed98f360a4656959d129fefdb934d5907d244f47d0c57dfab95ee242a0f2bed"
+      }
+    },
+    {
+      "path": "results/tune-depth8-blend1.json",
+      "bytes": 49751,
+      "sha256": "3f47fa778e79d3d5657b29c6a4a0c929944ea0af908c33f45dda143a82c40ca0",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\results\\tune-depth8-blend1.json",
+        "sha256": "3f47fa778e79d3d5657b29c6a4a0c929944ea0af908c33f45dda143a82c40ca0"
+      }
+    },
+    {
+      "path": "results/tune-long-time30-blend0.5.json",
+      "bytes": 48202,
+      "sha256": "7eec62658a01a3ba85b1e8c98bffc0ea4f906f7cb1ee85295f7d9e4dc7c50301",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\results\\tune-long-time30-blend0.5.json",
+        "sha256": "7eec62658a01a3ba85b1e8c98bffc0ea4f906f7cb1ee85295f7d9e4dc7c50301"
+      }
+    },
+    {
+      "path": "results/tune-long-time30-blend0.75.json",
+      "bytes": 50108,
+      "sha256": "60bc781b73854cf1219521be1459feb63782433f1be0108be238ce015500e11f",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\results\\tune-long-time30-blend0.75.json",
+        "sha256": "60bc781b73854cf1219521be1459feb63782433f1be0108be238ce015500e11f"
+      }
+    },
+    {
+      "path": "results/tune-long-time30-blend1.json",
+      "bytes": 49256,
+      "sha256": "3d8b42bf357d3af92e900010dbe4ae0e79e20fddd247c1ac925e5778e72f572e",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\results\\tune-long-time30-blend1.json",
+        "sha256": "3d8b42bf357d3af92e900010dbe4ae0e79e20fddd247c1ac925e5778e72f572e"
+      }
+    },
+    {
+      "path": "results/V03_RESULTS.md",
+      "bytes": 5965,
+      "sha256": "888009f0f2d1f09f2aee26cf28863c2640c515bcce60f98cfdf50316fe5b2364",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\results\\V03_RESULTS.md",
+        "sha256": "888009f0f2d1f09f2aee26cf28863c2640c515bcce60f98cfdf50316fe5b2364"
+      }
+    },
+    {
+      "path": "src/core.cpp",
+      "bytes": 8358,
+      "sha256": "c7aee38996018c6f8d4222da4dfdae5e1ab36e7380c4a2120645d3e1f09c2b7e",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\src\\core.cpp",
+        "sha256": "c7aee38996018c6f8d4222da4dfdae5e1ab36e7380c4a2120645d3e1f09c2b7e"
+      }
+    },
+    {
+      "path": "src/core.hpp",
+      "bytes": 903,
+      "sha256": "46780043fc73d4ad424e7bd025fa2413547465089d48775cbd4a742479ec905f",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\src\\core.hpp",
+        "sha256": "46780043fc73d4ad424e7bd025fa2413547465089d48775cbd4a742479ec905f"
+      }
+    },
+    {
+      "path": "src/exact.cpp",
+      "bytes": 2010,
+      "sha256": "86a09a378af3deed02851688ac4ae843b1c762f895776585c019769ed3ff9971",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\src\\exact.cpp",
+        "sha256": "86a09a378af3deed02851688ac4ae843b1c762f895776585c019769ed3ff9971"
+      }
+    },
+    {
+      "path": "src/exact.hpp",
+      "bytes": 177,
+      "sha256": "bdfd104644b89ad27dad063af572c99525a8bdbd0369ab17e2b03724aece3bad",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\src\\exact.hpp",
+        "sha256": "bdfd104644b89ad27dad063af572c99525a8bdbd0369ab17e2b03724aece3bad"
+      }
+    },
+    {
+      "path": "src/JSON-LICENSE.txt",
+      "bytes": 1076,
+      "sha256": "86b998c792894ccb911a1cb7994f7a9652894e7a094c0b5e45be2f553f45cf14",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\src\\JSON-LICENSE.txt",
+        "sha256": "86b998c792894ccb911a1cb7994f7a9652894e7a094c0b5e45be2f553f45cf14"
+      }
+    },
+    {
+      "path": "src/json.hpp",
+      "bytes": 919975,
+      "sha256": "9bea4c8066ef4a1c206b2be5a36302f8926f7fdc6087af5d20b417d0cf103ea6",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\src\\json.hpp",
+        "sha256": "9bea4c8066ef4a1c206b2be5a36302f8926f7fdc6087af5d20b417d0cf103ea6"
+      }
+    },
+    {
+      "path": "src/main.cpp",
+      "bytes": 7965,
+      "sha256": "4a6bb621f8624a6177dc927ec22f9c7882ff341cabfa652bf28240d262641ef5",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\src\\main.cpp",
+        "sha256": "4a6bb621f8624a6177dc927ec22f9c7882ff341cabfa652bf28240d262641ef5"
+      }
+    },
+    {
+      "path": "src/neural.cpp",
+      "bytes": 2437,
+      "sha256": "e8aeb2ec07a14f0d4019ca4bedc5bfa013b3e638b41ddb9fcd6518d6988259ad",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\src\\neural.cpp",
+        "sha256": "e8aeb2ec07a14f0d4019ca4bedc5bfa013b3e638b41ddb9fcd6518d6988259ad"
+      }
+    },
+    {
+      "path": "src/neural.hpp",
+      "bytes": 426,
+      "sha256": "294c18779160e07534b42c93bd3f988639ef40ac5b1ed0611fa928bb7b4b95cd",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\src\\neural.hpp",
+        "sha256": "294c18779160e07534b42c93bd3f988639ef40ac5b1ed0611fa928bb7b4b95cd"
+      }
+    },
+    {
+      "path": "START_TRAINING.cmd",
+      "bytes": 629,
+      "sha256": "36f69b5ffcfeece4354e871f9e1b20bfa3f60821e9d61699980e908137b0f68f",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\START_TRAINING.cmd",
+        "sha256": "41166813f06c620364ea97b7366c4ecee93143f148cb91ace340e72bf3c204d4"
+      }
+    },
+    {
+      "path": "START_WEB.cmd",
+      "bytes": 264,
+      "sha256": "58435372190cbfb76a91aafdeb486a121f50c67f63a77a15998edd8d38c29ef8",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\START_WEB.cmd",
+        "sha256": "58435372190cbfb76a91aafdeb486a121f50c67f63a77a15998edd8d38c29ef8"
+      }
+    },
+    {
+      "path": "STOP_MAX_TRAINING.cmd",
+      "bytes": 464,
+      "sha256": "d5fe3493d6fb061e4e78974cc03e5097d98a8250d6c2b4fcf3615059eaed94e1",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\STOP_MAX_TRAINING.cmd",
+        "sha256": "d5fe3493d6fb061e4e78974cc03e5097d98a8250d6c2b4fcf3615059eaed94e1"
+      }
+    },
+    {
+      "path": "STOP_NIGHT_TRAINING.cmd",
+      "bytes": 422,
+      "sha256": "d93b83a00894d13cdebcfdd1dc1d8d0d39d848381a502d9f6f4cbbf05da8e792",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\STOP_NIGHT_TRAINING.cmd",
+        "sha256": "d93b83a00894d13cdebcfdd1dc1d8d0d39d848381a502d9f6f4cbbf05da8e792"
+      }
+    },
+    {
+      "path": "tests/core_tests.cpp",
+      "bytes": 1321,
+      "sha256": "9172a29d0fcbc5d61ddde69b93f1d2af61c507695e0c4716834c39e3d06a7234",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\tests\\core_tests.cpp",
+        "sha256": "9172a29d0fcbc5d61ddde69b93f1d2af61c507695e0c4716834c39e3d06a7234"
+      }
+    },
+    {
+      "path": "tests/exact_crosscheck.py",
+      "bytes": 2299,
+      "sha256": "6e319da21f3be904c3ef5e1be8dc99d994db3a169cb4e860e172710fd1b2bc94",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\tests\\exact_crosscheck.py",
+        "sha256": "6e319da21f3be904c3ef5e1be8dc99d994db3a169cb4e860e172710fd1b2bc94"
+      }
+    },
+    {
+      "path": "tests/neural_arena.py",
+      "bytes": 8584,
+      "sha256": "f4fa08318935e05aee11a5d4a1e7ea6ce13b3342bef770230f53c42c48700e63",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\tests\\neural_arena.py",
+        "sha256": "f4fa08318935e05aee11a5d4a1e7ea6ce13b3342bef770230f53c42c48700e63"
+      }
+    },
+    {
+      "path": "tests/neural_checks.py",
+      "bytes": 5334,
+      "sha256": "7470b43affc7316e6bbb04467a302bbd656c7f6f3812dfc09514c55ca8a6e6ba",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\tests\\neural_checks.py",
+        "sha256": "7470b43affc7316e6bbb04467a302bbd656c7f6f3812dfc09514c55ca8a6e6ba"
+      }
+    },
+    {
+      "path": "tests/NEURAL_TESTING.md",
+      "bytes": 2290,
+      "sha256": "b05e96dc81600fd576ab2ec429b81c582856b92b0ac50d81ab14a458e6ea8b5d",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\tests\\NEURAL_TESTING.md",
+        "sha256": "b05e96dc81600fd576ab2ec429b81c582856b92b0ac50d81ab14a458e6ea8b5d"
+      }
+    },
+    {
+      "path": "tests/oracle.py",
+      "bytes": 1323,
+      "sha256": "1542c682091ce63d9f0be918d57e2f1f71fd71b5e6d99d71f299df3fc494c85d",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\tests\\oracle.py",
+        "sha256": "1542c682091ce63d9f0be918d57e2f1f71fd71b5e6d99d71f299df3fc494c85d"
+      }
+    },
+    {
+      "path": "tests/search_parallel_stress.py",
+      "bytes": 5596,
+      "sha256": "88eb13e7b9f83b85e1a10d5f0a5d5d5e3d1da11ed65ca1589a9eb14f07a0872c",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\tests\\search_parallel_stress.py",
+        "sha256": "88eb13e7b9f83b85e1a10d5f0a5d5d5e3d1da11ed65ca1589a9eb14f07a0872c"
+      }
+    },
+    {
+      "path": "tests/search_upgrade_bench.py",
+      "bytes": 2150,
+      "sha256": "da68318a57f18bdaec039b349c2bace17d4aea5eedbffee02409062249464961",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\tests\\search_upgrade_bench.py",
+        "sha256": "da68318a57f18bdaec039b349c2bace17d4aea5eedbffee02409062249464961"
+      }
+    },
+    {
+      "path": "tests/search_upgrade_checks.py",
+      "bytes": 6929,
+      "sha256": "8aa6136addbcafe3ae8762ccecd200c8ac1a30b8d5d63ef8be952de1ede16059",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\tests\\search_upgrade_checks.py",
+        "sha256": "8aa6136addbcafe3ae8762ccecd200c8ac1a30b8d5d63ef8be952de1ede16059"
+      }
+    },
+    {
+      "path": "tests/test_continuous_max.py",
+      "bytes": 10231,
+      "sha256": "c6b96792ca9280b3d8c0c7b0f06fdf4c96713098b2ab6c331d7010455f002bec",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\tests\\test_continuous_max.py",
+        "sha256": "c6b96792ca9280b3d8c0c7b0f06fdf4c96713098b2ab6c331d7010455f002bec"
+      }
+    },
+    {
+      "path": "tests/test_deepseek_matches.py",
+      "bytes": 18949,
+      "sha256": "09c38159dd55e448bba95a749d97440421ae1b0a1d7526e1e75f7366e30227e6",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\tests\\test_deepseek_matches.py",
+        "sha256": "09c38159dd55e448bba95a749d97440421ae1b0a1d7526e1e75f7366e30227e6"
+      }
+    },
+    {
+      "path": "tests/trial_games.py",
+      "bytes": 1574,
+      "sha256": "6bacd503b77cc81c2573f5bdd588964f96e250fd55372a18876127521b96138c",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\tests\\trial_games.py",
+        "sha256": "6bacd503b77cc81c2573f5bdd588964f96e250fd55372a18876127521b96138c"
+      }
+    },
+    {
+      "path": "Toguz_Korgool_Research_Report_RU.md",
+      "bytes": 116006,
+      "sha256": "27c31969efab090e494c857c423dc93025ed6f788bc3de1c209d87a28d7f5fe9",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\Toguz_Korgool_Research_Report_RU.md",
+        "sha256": "27c31969efab090e494c857c423dc93025ed6f788bc3de1c209d87a28d7f5fe9"
+      }
+    },
+    {
+      "path": "training/continuous.py",
+      "bytes": 16563,
+      "sha256": "6408e7484be24a29c29ce8d5317b3e60e1a2d83f6fd815bd8c3dda83f3d55d64",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\training\\continuous.py",
+        "sha256": "6408e7484be24a29c29ce8d5317b3e60e1a2d83f6fd815bd8c3dda83f3d55d64"
+      }
+    },
+    {
+      "path": "training/continuous_max.py",
+      "bytes": 24267,
+      "sha256": "680b4ee61d645d14872890ad21c733aeb8157a90a40d55de686d06592234a512",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\training\\continuous_max.py",
+        "sha256": "680b4ee61d645d14872890ad21c733aeb8157a90a40d55de686d06592234a512"
+      }
+    },
+    {
+      "path": "training/CONTINUOUS_RU.md",
+      "bytes": 9110,
+      "sha256": "5b928af136c9f968f5a1886fea2a8d2d658a515fd5ee7f9b7e4a0cbc4b4d0ff7",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\training\\CONTINUOUS_RU.md",
+        "sha256": "78aca196946c271c5942c74245a6477492c61a65fc202d65fa5bffbcf8c70c1e"
+      }
+    },
+    {
+      "path": "training/deepseek_matches.py",
+      "bytes": 24870,
+      "sha256": "aaf06e162622d4fdc36fa57e8b6ea6887642ef5314715c67fc645b38c6ddfeab",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\training\\deepseek_matches.py",
+        "sha256": "aaf06e162622d4fdc36fa57e8b6ea6887642ef5314715c67fc645b38c6ddfeab"
+      }
+    },
+    {
+      "path": "training/DEEPSEEK_RU.md",
+      "bytes": 6734,
+      "sha256": "5842f0f7edbd9fb0e740323ed48dd2007652062aa4b16075f60e960758d3df90",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\training\\DEEPSEEK_RU.md",
+        "sha256": "5842f0f7edbd9fb0e740323ed48dd2007652062aa4b16075f60e960758d3df90"
+      }
+    },
+    {
+      "path": "training/MAX_RU.md",
+      "bytes": 6107,
+      "sha256": "b50ca8672a4eb6e1e1e6d9562a6910a66f21ca7ae4f31c4b9418d687d01199be",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\training\\MAX_RU.md",
+        "sha256": "60589bdecba9b7746b91c033e639fdab947563fd9b675c7636df67e09361c344"
+      }
+    },
+    {
+      "path": "training/monitor_status.py",
+      "bytes": 7072,
+      "sha256": "c4ecf4a4deae469deede770a30acd2bf243ad9e123e0b83578be7e4685964fec",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\training\\monitor_status.py",
+        "sha256": "c4ecf4a4deae469deede770a30acd2bf243ad9e123e0b83578be7e4685964fec"
+      }
+    },
+    {
+      "path": "training/OPTIMIZATION_V03_RU.md",
+      "bytes": 10955,
+      "sha256": "9a1eb8553d5a214fbe2ba906468c4de5ae698792b1ceff52a55442212bf32173",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\training\\OPTIMIZATION_V03_RU.md",
+        "sha256": "9a1eb8553d5a214fbe2ba906468c4de5ae698792b1ceff52a55442212bf32173"
+      }
+    },
+    {
+      "path": "training/README.md",
+      "bytes": 6328,
+      "sha256": "69be36f2b213a6f09791462893c7b6aba8a282328a62426184387e4e28277712",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\training\\README.md",
+        "sha256": "69be36f2b213a6f09791462893c7b6aba8a282328a62426184387e4e28277712"
+      }
+    },
+    {
+      "path": "training/train-local.ps1",
+      "bytes": 999,
+      "sha256": "52fa619b15cffe7a2ca27654c8a8aa9a54c241f1ad8b4031eae02be0555a3284",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\training\\train-local.ps1",
+        "sha256": "52fa619b15cffe7a2ca27654c8a8aa9a54c241f1ad8b4031eae02be0555a3284"
+      }
+    },
+    {
+      "path": "training/train.py",
+      "bytes": 14657,
+      "sha256": "074e327493bcc9f04e7ecdb816293da536d576a7d6e255e10065aca0ac4e888a",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\training\\train.py",
+        "sha256": "074e327493bcc9f04e7ecdb816293da536d576a7d6e255e10065aca0ac4e888a"
+      }
+    },
+    {
+      "path": "training/train_local.ps1",
+      "bytes": 1854,
+      "sha256": "0779406ab43d620b26fbbfeeffd18dee77970b0b1b7fbf489ad333e82435b0b2",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\training\\train_local.ps1",
+        "sha256": "0779406ab43d620b26fbbfeeffd18dee77970b0b1b7fbf489ad333e82435b0b2"
+      }
+    },
+    {
+      "path": "web/app.js",
+      "bytes": 10435,
+      "sha256": "a6db4eb73cb32a376d1859253298c1e6bf54a94dc23269e8b0b77649be941e97",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\web\\app.js",
+        "sha256": "a6db4eb73cb32a376d1859253298c1e6bf54a94dc23269e8b0b77649be941e97"
+      }
+    },
+    {
+      "path": "web/index.html",
+      "bytes": 4312,
+      "sha256": "69704e0c1b63cd9e72e9eab86eb015a5bd5c98a54fb04a9de2b21a622fe5c110",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\web\\index.html",
+        "sha256": "69704e0c1b63cd9e72e9eab86eb015a5bd5c98a54fb04a9de2b21a622fe5c110"
+      }
+    },
+    {
+      "path": "web/server.py",
+      "bytes": 10097,
+      "sha256": "01914e76296ff89d7b05ea8e8b9bef8db0b93363efa4beb9a8190660e183418b",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\web\\server.py",
+        "sha256": "01914e76296ff89d7b05ea8e8b9bef8db0b93363efa4beb9a8190660e183418b"
+      }
+    },
+    {
+      "path": "web/style.css",
+      "bytes": 9604,
+      "sha256": "9fa97695a7b6b18f13422100fb41b5476db184df445bdd3f383f97b96b13d70f",
+      "provenance": {
+        "source": "outputs\\Toguz-Korgool-Engine\\web\\style.css",
+        "sha256": "9fa97695a7b6b18f13422100fb41b5476db184df445bdd3f383f97b96b13d70f"
+      }
+    }
+  ],
+  "validation": {
+    "file_count_excluding_manifest": 159,
+    "total_bytes_excluding_manifest": 12779587,
+    "json_files_parsed": 70,
+    "readme_broken_relative_links": [],
+    "secret_pattern_matches": 0,
+    "deepseek_games_replayed": [
+      {
+        "game": 1,
+        "plies": 26,
+        "deepseek_outcome": -1
+      },
+      {
+        "game": 2,
+        "plies": 39,
+        "deepseek_outcome": -1
+      },
+      {
+        "game": 3,
+        "plies": 36,
+        "deepseek_outcome": -1
+      },
+      {
+        "game": 4,
+        "plies": 25,
+        "deepseek_outcome": -1
+      },
+      {
+        "game": 5,
+        "plies": 26,
+        "deepseek_outcome": -1
+      }
+    ],
+    "assistant_game_verification": "results/assistant-vs-night-cycle4-verification.json",
+    "note": "Ongoing training was not stopped or modified. Generated Python bytecode caches are ignored by Git."
+  },
+  "publication": {
+    "repository": "graz1p777dev/toguz-korgool-engine",
+    "visibility": "private",
+    "git_byte_preservation": "No line-ending normalization; SHA256 values describe exact tracked file bytes."
+  }
+}

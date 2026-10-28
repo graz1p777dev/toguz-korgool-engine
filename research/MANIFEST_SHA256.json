@@ -1,0 +1,21 @@
+{
+  "README.md": "75e4af57d3ca3f9b8e9507208c0c15772ebb921f973eedcb02bc45e407bb5e1e",
+  "FORMAL_MODEL.md": "fedf335b335503e986fcb24e63478f27efe2e1664a13d89297decb74f926cde0",
+  "Toguz_Korgool_Research_Report_RU.md": "27c31969efab090e494c857c423dc93025ed6f788bc3de1c209d87a28d7f5fe9",
+  "output/pdf/Toguz_Korgool_Research_Report_RU.pdf": "c8c9fc4221880962e74652b34f8c44292606be1cd0d3efd53c022832863910ea",
+  "experiments/crosscheck.py": "be968be46541cbad97a47e5733b08493a2c83f8f70a46aeda21ff7d3680c8ad6",
+  "experiments/crosscheck_results.json": "037899228fc067404cd8d66a7b2545610d8f95733ff1b6bfa8189889607f1f7b",
+  "experiments/execution_environment.json": "9c5763a90d9137ce7701e488a63ba661dab4e3a8d92ed50ecb165e6a3e514f43",
+  "experiments/global_state_bounds.json": "558be332d73bb562f08aa46e669be14d6d68eb7983be5bd606aefef81779827f",
+  "experiments/micro_results.json": "c11fb3eab7375f5be37a51428100527da7d2bf18fd036282f5495af20299b0d0",
+  "experiments/micro_results.json.transitions.jsonl": "432dfa8c7dd2b979d81f6dd05e07997c0ea96d0f3db98584ed65643ef8096000",
+  "experiments/micro_solver.cpp": "efc805ae12c926af414d6367a9c301c2b75c66b9d66785acf7f8c92b59aa2042",
+  "experiments/rank_review.md": "0edbe57da75725486c450906f78249d059c7c56da99ec3b73c38877508bd38f5",
+  "experiments/reference.py": "3f25614bd01f59cb146f8a95f3e80eb9abffe21f396e71cbe2b867c7edefb22f",
+  "experiments/reference_results.json": "44801e6d1da22320240a330d74dfe0e263e50919390f9c640bc112e65b59789e",
+  "experiments/run_all.py": "9f2e0ac535e18681ba6e8a9041a60399efffa1ec51c4e8e49df9cc5fd8ec5c57",
+  "experiments/state_bounds.json": "5c73410b12e5bfce04fbf6dae8e7af5390f7eda43886924d0034ad3989d8e098",
+  "experiments/state_bounds.py": "ea5fd261a0849a0eb436fd1f6010772dbb0858259a1f02fa4f4b8697857fe524",
+  "experiments/threshold_synthetic.py": "bcfff9f6b5dc97dc568c7dd0cef8872eaf96d790924b894ca65b176449f83437",
+  "experiments/threshold_synthetic_results.json": "83fd051ad231a727575c3b4cfb8a38acc1e5461a3659f453735f26aadcd01697"
+}

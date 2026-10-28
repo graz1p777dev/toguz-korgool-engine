@@ -1,0 +1,5 @@
+# Preserve exact bytes of research evidence and the SHA256 publication manifest.
+* -text
+*.exe binary
+*.pt binary
+*.pdf binary

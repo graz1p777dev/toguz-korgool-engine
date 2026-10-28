@@ -1,0 +1,1 @@
+{"model": "models\\value-depth8-long.json", "positions": 128, "max_neural_score_abs_error": 0.0027354713877230097, "malformed_models_rejected": 5, "terminal_and_resource_checks": "passed"}

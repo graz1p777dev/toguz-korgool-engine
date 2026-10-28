@@ -1,0 +1,4631 @@
+{
+  "summary": {
+    "positions": 16,
+    "both_sides": [
+      0,
+      1
+    ],
+    "fixed_depth_score_equality": "passed before/after TT on/off",
+    "independent_minimax": 8,
+    "node_interruption_checks": 336,
+    "aspiration_research_interruption_checks": 46,
+    "short_time_checks": 32,
+    "aspiration_fail_high_cases": 22,
+    "aspiration_fail_low_cases": 24,
+    "before": {
+      "nodes": 16134,
+      "engine_ms": 5.6358
+    },
+    "after": {
+      "nodes": 15086,
+      "engine_ms": 5.2901
+    }
+  },
+  "seed": 20261228,
+  "settings": {
+    "engine": "build-search-v03/toguz.exe",
+    "baseline": "bin/toguz-before-search-v03.exe",
+    "model": "training/continuous/local/cycle-000004/candidate.json",
+    "out": "results/search-upgrade-checks.json"
+  },
+  "sha256": {
+    "engine": "f7b3f30ecff5b21b1a82d89d479dff41e8eaba94f539a4ff81c9d17f593befef",
+    "baseline": "55d42aeb6ed68a566d9ccb310eba876b1785942753f7fc2583f501e476f2ae34",
+    "model": "7ef7c151a224c9934be53a868d3abe30903f5a49b14e53b42f9ae14938bd32a8"
+  },
+  "wall_seconds": 0.6958956000162289,
+  "positions": [
+    {
+      "name": "random-0-0ply",
+      "state": {
+        "pits": [
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9
+        ],
+        "scores": [
+          0,
+          0
+        ],
+        "tuzes": [
+          -1,
+          -1
+        ],
+        "side": 0
+      },
+      "depth": 5,
+      "results": {
+        "before-tt0": {
+          "depth": 5,
+          "global_move": 3,
+          "move": 4,
+          "nodes": 7274,
+          "nps": 5166193,
+          "pv_global_zero_based": [
+            3,
+            12,
+            8,
+            16,
+            5
+          ],
+          "score": 781,
+          "status": "estimate",
+          "time_ms": 1.408
+        },
+        "before-tt1": {
+          "depth": 5,
+          "global_move": 3,
+          "move": 4,
+          "nodes": 3278,
+          "nps": 1192867,
+          "pv_global_zero_based": [
+            3,
+            12,
+            8,
+            16,
+            5
+          ],
+          "score": 781,
+          "status": "estimate",
+          "time_ms": 2.748
+        },
+        "after-tt0": {
+          "depth": 5,
+          "global_move": 3,
+          "move": 4,
+          "nodes": 3392,
+          "nps": 4905987,
+          "pv_global_zero_based": [
+            3,
+            12,
+            8,
+            16,
+            5
+          ],
+          "score": 781,
+          "status": "estimate",
+          "time_ms": 0.6914
+        },
+        "after-tt1": {
+          "depth": 5,
+          "global_move": 3,
+          "move": 4,
+          "nodes": 2593,
+          "nps": 1052012,
+          "pv_global_zero_based": [
+            3,
+            12,
+            8,
+            16,
+            5
+          ],
+          "score": 781,
+          "status": "estimate",
+          "time_ms": 2.4648
+        }
+      }
+    },
+    {
+      "name": "random-1-1ply",
+      "state": {
+        "pits": [
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          1,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          0,
+          9,
+          9,
+          9
+        ],
+        "scores": [
+          10,
+          0
+        ],
+        "tuzes": [
+          -1,
+          -1
+        ],
+        "side": 1
+      },
+      "depth": 5,
+      "results": {
+        "before-tt0": {
+          "depth": 5,
+          "global_move": 9,
+          "move": 1,
+          "nodes": 4017,
+          "nps": 5189922,
+          "pv_global_zero_based": [
+            9,
+            5,
+            17,
+            5,
+            12
+          ],
+          "score": -562,
+          "status": "estimate",
+          "time_ms": 0.774
+        },
+        "before-tt1": {
+          "depth": 5,
+          "global_move": 9,
+          "move": 1,
+          "nodes": 2043,
+          "nps": 4293820,
+          "pv_global_zero_based": [
+            9,
+            5,
+            17,
+            5,
+            12
+          ],
+          "score": -562,
+          "status": "estimate",
+          "time_ms": 0.4758
+        },
+        "after-tt0": {
+          "depth": 5,
+          "global_move": 9,
+          "move": 1,
+          "nodes": 4777,
+          "nps": 5038498,
+          "pv_global_zero_based": [
+            9,
+            5,
+            17,
+            5,
+            12
+          ],
+          "score": -562,
+          "status": "estimate",
+          "time_ms": 0.9481
+        },
+        "after-tt1": {
+          "depth": 5,
+          "global_move": 9,
+          "move": 1,
+          "nodes": 1497,
+          "nps": 4770554,
+          "pv_global_zero_based": [
+            9,
+            5,
+            17,
+            5,
+            12
+          ],
+          "score": -562,
+          "status": "estimate",
+          "time_ms": 0.3138
+        }
+      }
+    },
+    {
+      "name": "random-2-14ply",
+      "state": {
+        "pits": [
+          2,
+          5,
+          4,
+          3,
+          16,
+          16,
+          3,
+          7,
+          4,
+          1,
+          8,
+          5,
+          2,
+          18,
+          6,
+          0,
+          15,
+          3
+        ],
+        "scores": [
+          30,
+          14
+        ],
+        "tuzes": [
+          6,
+          -1
+        ],
+        "side": 0
+      },
+      "depth": 5,
+      "results": {
+        "before-tt0": {
+          "depth": 5,
+          "global_move": 0,
+          "move": 1,
+          "nodes": 2735,
+          "nps": 5190738,
+          "pv_global_zero_based": [
+            0,
+            16,
+            5,
+            12,
+            0
+          ],
+          "score": 2420,
+          "status": "estimate",
+          "time_ms": 0.5269
+        },
+        "before-tt1": {
+          "depth": 5,
+          "global_move": 0,
+          "move": 1,
+          "nodes": 2323,
+          "nps": 4418870,
+          "pv_global_zero_based": [
+            0,
+            16,
+            5,
+            12,
+            0
+          ],
+          "score": 2420,
+          "status": "estimate",
+          "time_ms": 0.5257
+        },
+        "after-tt0": {
+          "depth": 5,
+          "global_move": 0,
+          "move": 1,
+          "nodes": 4527,
+          "nps": 4840675,
+          "pv_global_zero_based": [
+            0,
+            16,
+            5,
+            12,
+            0
+          ],
+          "score": 2420,
+          "status": "estimate",
+          "time_ms": 0.9352
+        },
+        "after-tt1": {
+          "depth": 5,
+          "global_move": 0,
+          "move": 1,
+          "nodes": 2167,
+          "nps": 4284302,
+          "pv_global_zero_based": [
+            0,
+            16,
+            5,
+            12,
+            0
+          ],
+          "score": 2420,
+          "status": "estimate",
+          "time_ms": 0.5058
+        }
+      }
+    },
+    {
+      "name": "random-3-15ply",
+      "state": {
+        "pits": [
+          15,
+          1,
+          4,
+          5,
+          3,
+          2,
+          16,
+          2,
+          5,
+          2,
+          17,
+          2,
+          5,
+          16,
+          14,
+          0,
+          14,
+          5
+        ],
+        "scores": [
+          20,
+          14
+        ],
+        "tuzes": [
+          -1,
+          -1
+        ],
+        "side": 1
+      },
+      "depth": 5,
+      "results": {
+        "before-tt0": {
+          "depth": 5,
+          "global_move": 10,
+          "move": 2,
+          "nodes": 1373,
+          "nps": 5212604,
+          "pv_global_zero_based": [
+            10,
+            7,
+            10,
+            1,
+            17
+          ],
+          "score": -770,
+          "status": "estimate",
+          "time_ms": 0.2634
+        },
+        "before-tt1": {
+          "depth": 5,
+          "global_move": 10,
+          "move": 2,
+          "nodes": 1236,
+          "nps": 4497816,
+          "pv_global_zero_based": [
+            10,
+            7,
+            10,
+            1,
+            17
+          ],
+          "score": -770,
+          "status": "estimate",
+          "time_ms": 0.2748
+        },
+        "after-tt0": {
+          "depth": 5,
+          "global_move": 10,
+          "move": 2,
+          "nodes": 1729,
+          "nps": 4742183,
+          "pv_global_zero_based": [
+            10,
+            7,
+            10,
+            1,
+            17
+          ],
+          "score": -770,
+          "status": "estimate",
+          "time_ms": 0.3646
+        },
+        "after-tt1": {
+          "depth": 5,
+          "global_move": 10,
+          "move": 2,
+          "nodes": 1400,
+          "nps": 4817618,
+          "pv_global_zero_based": [
+            10,
+            7,
+            10,
+            1,
+            17
+          ],
+          "score": -770,
+          "status": "estimate",
+          "time_ms": 0.2906
+        }
+      }
+    },
+    {
+      "name": "random-4-40ply",
+      "state": {
+        "pits": [
+          6,
+          19,
+          1,
+          3,
+          1,
+          12,
+          1,
+          0,
+          8,
+          0,
+          6,
+          0,
+          0,
+          1,
+          0,
+          5,
+          8,
+          2
+        ],
+        "scores": [
+          25,
+          64
+        ],
+        "tuzes": [
+          0,
+          7
+        ],
+        "side": 0
+      },
+      "depth": 5,
+      "results": {
+        "before-tt0": {
+          "depth": 5,
+          "global_move": 8,
+          "move": 9,
+          "nodes": 1271,
+          "nps": 4063299,
+          "pv_global_zero_based": [
+            8,
+            17,
+            1,
+            10,
+            0
+          ],
+          "score": -3469,
+          "status": "estimate",
+          "time_ms": 0.3128
+        },
+        "before-tt1": {
+          "depth": 5,
+          "global_move": 8,
+          "move": 9,
+          "nodes": 774,
+          "nps": 4502617,
+          "pv_global_zero_based": [
+            8,
+            17,
+            1,
+            10,
+            0
+          ],
+          "score": -3469,
+          "status": "estimate",
+          "time_ms": 0.1719
+        },
+        "after-tt0": {
+          "depth": 5,
+          "global_move": 8,
+          "move": 9,
+          "nodes": 1494,
+          "nps": 4506787,
+          "pv_global_zero_based": [
+            8,
+            17,
+            1,
+            10,
+            0
+          ],
+          "score": -3469,
+          "status": "estimate",
+          "time_ms": 0.3315
+        },
+        "after-tt1": {
+          "depth": 5,
+          "global_move": 8,
+          "move": 9,
+          "nodes": 857,
+          "nps": 4956622,
+          "pv_global_zero_based": [
+            8,
+            17,
+            1,
+            10,
+            0
+          ],
+          "score": -3469,
+          "status": "estimate",
+          "time_ms": 0.1729
+        }
+      }
+    },
+    {
+      "name": "random-5-41ply",
+      "state": {
+        "pits": [
+          0,
+          0,
+          6,
+          8,
+          3,
+          6,
+          0,
+          4,
+          3,
+          4,
+          0,
+          2,
+          1,
+          3,
+          9,
+          2,
+          5,
+          21
+        ],
+        "scores": [
+          46,
+          39
+        ],
+        "tuzes": [
+          -1,
+          1
+        ],
+        "side": 1
+      },
+      "depth": 5,
+      "results": {
+        "before-tt0": {
+          "depth": 5,
+          "global_move": 13,
+          "move": 5,
+          "nodes": 2195,
+          "nps": 4723477,
+          "pv_global_zero_based": [
+            13,
+            8,
+            15,
+            8,
+            17
+          ],
+          "score": -237,
+          "status": "estimate",
+          "time_ms": 0.4647
+        },
+        "before-tt1": {
+          "depth": 5,
+          "global_move": 13,
+          "move": 5,
+          "nodes": 1666,
+          "nps": 4115612,
+          "pv_global_zero_based": [
+            13,
+            8,
+            15,
+            8,
+            17
+          ],
+          "score": -237,
+          "status": "estimate",
+          "time_ms": 0.4048
+        },
+        "after-tt0": {
+          "depth": 5,
+          "global_move": 13,
+          "move": 5,
+          "nodes": 3135,
+          "nps": 3461028,
+          "pv_global_zero_based": [
+            13,
+            8,
+            15,
+            8,
+            17
+          ],
+          "score": -237,
+          "status": "estimate",
+          "time_ms": 0.9058
+        },
+        "after-tt1": {
+          "depth": 5,
+          "global_move": 13,
+          "move": 5,
+          "nodes": 1564,
+          "nps": 4522845,
+          "pv_global_zero_based": [
+            13,
+            8,
+            15,
+            8,
+            17
+          ],
+          "score": -237,
+          "status": "estimate",
+          "time_ms": 0.3458
+        }
+      }
+    },
+    {
+      "name": "random-6-80ply",
+      "state": {
+        "pits": [
+          1,
+          6,
+          1,
+          6,
+          4,
+          11,
+          1,
+          1,
+          1,
+          0,
+          9,
+          1,
+          3,
+          3,
+          6,
+          1,
+          6,
+          3
+        ],
+        "scores": [
+          40,
+          58
+        ],
+        "tuzes": [
+          0,
+          -1
+        ],
+        "side": 0
+      },
+      "depth": 5,
+      "results": {
+        "before-tt0": {
+          "depth": 5,
+          "global_move": 3,
+          "move": 4,
+          "nodes": 2546,
+          "nps": 5137207,
+          "pv_global_zero_based": [
+            3,
+            16,
+            4,
+            10,
+            5
+          ],
+          "score": -1537,
+          "status": "estimate",
+          "time_ms": 0.4956
+        },
+        "before-tt1": {
+          "depth": 5,
+          "global_move": 3,
+          "move": 4,
+          "nodes": 2311,
+          "nps": 4381042,
+          "pv_global_zero_based": [
+            3,
+            16,
+            4,
+            10,
+            5
+          ],
+          "score": -1537,
+          "status": "estimate",
+          "time_ms": 0.5275
+        },
+        "after-tt0": {
+          "depth": 5,
+          "global_move": 3,
+          "move": 4,
+          "nodes": 6625,
+          "nps": 3273059,
+          "pv_global_zero_based": [
+            3,
+            16,
+            4,
+            10,
+            5
+          ],
+          "score": -1537,
+          "status": "estimate",
+          "time_ms": 2.0241
+        },
+        "after-tt1": {
+          "depth": 5,
+          "global_move": 3,
+          "move": 4,
+          "nodes": 2265,
+          "nps": 3241270,
+          "pv_global_zero_based": [
+            3,
+            16,
+            4,
+            10,
+            5
+          ],
+          "score": -1537,
+          "status": "estimate",
+          "time_ms": 0.6988
+        }
+      }
+    },
+    {
+      "name": "random-7-81ply",
+      "state": {
+        "pits": [
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          9,
+          1,
+          1,
+          3,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          12
+        ],
+        "scores": [
+          78,
+          46
+        ],
+        "tuzes": [
+          2,
+          -1
+        ],
+        "side": 1
+      },
+      "depth": 5,
+      "results": {
+        "before-tt0": {
+          "depth": 5,
+          "global_move": 9,
+          "move": 1,
+          "nodes": 343,
+          "nps": 4899999,
+          "pv_global_zero_based": [
+            9,
+            6
+          ],
+          "score": -1000000,
+          "status": "estimate",
+          "time_ms": 0.07
+        },
+        "before-tt1": {
+          "depth": 5,
+          "global_move": 17,
+          "move": 9,
+          "nodes": 364,
+          "nps": 4482758,
+          "pv_global_zero_based": [
+            17,
+            6,
+            17,
+            7
+          ],
+          "score": -1000000,
+          "status": "estimate",
+          "time_ms": 0.0812
+        },
+        "after-tt0": {
+          "depth": 5,
+          "global_move": 17,
+          "move": 9,
+          "nodes": 469,
+          "nps": 5305429,
+          "pv_global_zero_based": [
+            17,
+            6,
+            17,
+            7
+          ],
+          "score": -1000000,
+          "status": "estimate",
+          "time_ms": 0.0884
+        },
+        "after-tt1": {
+          "depth": 5,
+          "global_move": 17,
+          "move": 9,
+          "nodes": 397,
+          "nps": 4829683,
+          "pv_global_zero_based": [
+            17,
+            6,
+            17,
+            7
+          ],
+          "score": -1000000,
+          "status": "estimate",
+          "time_ms": 0.0822
+        }
+      }
+    },
+    {
+      "name": "random-8-120ply",
+      "state": {
+        "pits": [
+          1,
+          0,
+          4,
+          3,
+          0,
+          1,
+          3,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          4,
+          8,
+          0,
+          0
+        ],
+        "scores": [
+          81,
+          55
+        ],
+        "tuzes": [
+          1,
+          7
+        ],
+        "side": 0
+      },
+      "depth": 5,
+      "results": {
+        "before-tt0": {
+          "depth": 5,
+          "global_move": 5,
+          "move": 6,
+          "nodes": 686,
+          "nps": 5289128,
+          "pv_global_zero_based": [
+            5,
+            13,
+            6,
+            14,
+            8
+          ],
+          "score": 1000000,
+          "status": "estimate",
+          "time_ms": 0.1297
+        },
+        "before-tt1": {
+          "depth": 5,
+          "global_move": 5,
+          "move": 6,
+          "nodes": 675,
+          "nps": 4620123,
+          "pv_global_zero_based": [
+            5,
+            14,
+            6,
+            17,
+            8
+          ],
+          "score": 1000000,
+          "status": "estimate",
+          "time_ms": 0.1461
+        },
+        "after-tt0": {
+          "depth": 5,
+          "global_move": 5,
+          "move": 6,
+          "nodes": 1197,
+          "nps": 5394321,
+          "pv_global_zero_based": [
+            5,
+            14,
+            6,
+            17,
+            8
+          ],
+          "score": 1000000,
+          "status": "estimate",
+          "time_ms": 0.2219
+        },
+        "after-tt1": {
+          "depth": 5,
+          "global_move": 5,
+          "move": 6,
+          "nodes": 724,
+          "nps": 5027777,
+          "pv_global_zero_based": [
+            5,
+            13,
+            6,
+            14,
+            8
+          ],
+          "score": 1000000,
+          "status": "estimate",
+          "time_ms": 0.144
+        }
+      }
+    },
+    {
+      "name": "random-9-121ply",
+      "state": {
+        "pits": [
+          0,
+          0,
+          0,
+          5,
+          1,
+          0,
+          2,
+          3,
+          0,
+          1,
+          0,
+          1,
+          1,
+          2,
+          8,
+          3,
+          0,
+          0
+        ],
+        "scores": [
+          79,
+          56
+        ],
+        "tuzes": [
+          7,
+          0
+        ],
+        "side": 1
+      },
+      "depth": 5,
+      "results": {
+        "before-tt0": {
+          "depth": 5,
+          "global_move": 9,
+          "move": 1,
+          "nodes": 356,
+          "nps": 5751211,
+          "pv_global_zero_based": [
+            9,
+            3,
+            10,
+            3,
+            12
+          ],
+          "score": -2295,
+          "status": "estimate",
+          "time_ms": 0.0619
+        },
+        "before-tt1": {
+          "depth": 5,
+          "global_move": 9,
+          "move": 1,
+          "nodes": 276,
+          "nps": 4919786,
+          "pv_global_zero_based": [
+            9,
+            3,
+            10,
+            3,
+            12
+          ],
+          "score": -2295,
+          "status": "estimate",
+          "time_ms": 0.0561
+        },
+        "after-tt0": {
+          "depth": 5,
+          "global_move": 9,
+          "move": 1,
+          "nodes": 472,
+          "nps": 5592417,
+          "pv_global_zero_based": [
+            9,
+            3,
+            10,
+            3,
+            12
+          ],
+          "score": -2295,
+          "status": "estimate",
+          "time_ms": 0.0844
+        },
+        "after-tt1": {
+          "depth": 5,
+          "global_move": 9,
+          "move": 1,
+          "nodes": 301,
+          "nps": 5647279,
+          "pv_global_zero_based": [
+            9,
+            3,
+            10,
+            3,
+            12
+          ],
+          "score": -2295,
+          "status": "estimate",
+          "time_ms": 0.0533
+        }
+      }
+    },
+    {
+      "name": "random-10-160ply",
+      "state": {
+        "pits": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "scores": [
+          79,
+          76
+        ],
+        "tuzes": [
+          5,
+          3
+        ],
+        "side": 0
+      },
+      "depth": 5,
+      "results": {
+        "before-tt0": {
+          "depth": 5,
+          "global_move": 1,
+          "move": 2,
+          "nodes": 153,
+          "nps": 5275862,
+          "pv_global_zero_based": [
+            1,
+            12,
+            4,
+            13,
+            5
+          ],
+          "score": 303,
+          "status": "estimate",
+          "time_ms": 0.029
+        },
+        "before-tt1": {
+          "depth": 5,
+          "global_move": 4,
+          "move": 5,
+          "nodes": 123,
+          "nps": 4270833,
+          "pv_global_zero_based": [
+            4,
+            12,
+            1,
+            13,
+            5
+          ],
+          "score": 303,
+          "status": "estimate",
+          "time_ms": 0.0288
+        },
+        "after-tt0": {
+          "depth": 5,
+          "global_move": 1,
+          "move": 2,
+          "nodes": 165,
+          "nps": 5463576,
+          "pv_global_zero_based": [
+            1,
+            12,
+            4,
+            13,
+            5
+          ],
+          "score": 303,
+          "status": "estimate",
+          "time_ms": 0.0302
+        },
+        "after-tt1": {
+          "depth": 5,
+          "global_move": 4,
+          "move": 5,
+          "nodes": 137,
+          "nps": 5436507,
+          "pv_global_zero_based": [
+            4,
+            12,
+            1,
+            13,
+            5
+          ],
+          "score": 303,
+          "status": "estimate",
+          "time_ms": 0.0252
+        }
+      }
+    },
+    {
+      "name": "random-11-161ply",
+      "state": {
+        "pits": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          3,
+          0,
+          2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          3,
+          2,
+          3,
+          0
+        ],
+        "scores": [
+          75,
+          71
+        ],
+        "tuzes": [
+          1,
+          0
+        ],
+        "side": 1
+      },
+      "depth": 5,
+      "results": {
+        "before-tt0": {
+          "depth": 5,
+          "global_move": 16,
+          "move": 8,
+          "nodes": 474,
+          "nps": 5977301,
+          "pv_global_zero_based": [
+            16,
+            5,
+            17,
+            7,
+            14
+          ],
+          "score": -144,
+          "status": "estimate",
+          "time_ms": 0.0793
+        },
+        "before-tt1": {
+          "depth": 5,
+          "global_move": 16,
+          "move": 8,
+          "nodes": 451,
+          "nps": 4902173,
+          "pv_global_zero_based": [
+            16,
+            5,
+            17,
+            7,
+            14
+          ],
+          "score": -144,
+          "status": "estimate",
+          "time_ms": 0.092
+        },
+        "after-tt0": {
+          "depth": 5,
+          "global_move": 16,
+          "move": 8,
+          "nodes": 389,
+          "nps": 5425383,
+          "pv_global_zero_based": [
+            16,
+            5,
+            17,
+            7,
+            14
+          ],
+          "score": -144,
+          "status": "estimate",
+          "time_ms": 0.0717
+        },
+        "after-tt1": {
+          "depth": 5,
+          "global_move": 16,
+          "move": 8,
+          "nodes": 421,
+          "nps": 5329113,
+          "pv_global_zero_based": [
+            16,
+            5,
+            17,
+            7,
+            14
+          ],
+          "score": -144,
+          "status": "estimate",
+          "time_ms": 0.079
+        }
+      }
+    },
+    {
+      "name": "lowstone-cycle-side0",
+      "state": {
+        "pits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "scores": [
+          80,
+          80
+        ],
+        "tuzes": [
+          -1,
+          -1
+        ],
+        "side": 0
+      },
+      "depth": 12,
+      "results": {
+        "before-tt0": {
+          "depth": 12,
+          "global_move": 8,
+          "move": 9,
+          "nodes": 101,
+          "nps": 7163120,
+          "pv_global_zero_based": [
+            8,
+            9
+          ],
+          "score": -1000000,
+          "status": "estimate",
+          "time_ms": 0.0141
+        },
+        "before-tt1": {
+          "depth": 12,
+          "global_move": 8,
+          "move": 9,
+          "nodes": 101,
+          "nps": 6688741,
+          "pv_global_zero_based": [
+            8,
+            9
+          ],
+          "score": -1000000,
+          "status": "estimate",
+          "time_ms": 0.0151
+        },
+        "after-tt0": {
+          "depth": 12,
+          "global_move": 8,
+          "move": 9,
+          "nodes": 104,
+          "nps": 7323943,
+          "pv_global_zero_based": [
+            8,
+            9
+          ],
+          "score": -1000000,
+          "status": "estimate",
+          "time_ms": 0.0142
+        },
+        "after-tt1": {
+          "depth": 12,
+          "global_move": 8,
+          "move": 9,
+          "nodes": 104,
+          "nps": 8666666,
+          "pv_global_zero_based": [
+            8,
+            9
+          ],
+          "score": -1000000,
+          "status": "estimate",
+          "time_ms": 0.012
+        }
+      }
+    },
+    {
+      "name": "lowstone-four-side0",
+      "state": {
+        "pits": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "scores": [
+          79,
+          79
+        ],
+        "tuzes": [
+          -1,
+          -1
+        ],
+        "side": 0
+      },
+      "depth": 8,
+      "results": {
+        "before-tt0": {
+          "depth": 8,
+          "global_move": 1,
+          "move": 2,
+          "nodes": 294,
+          "nps": 7259259,
+          "pv_global_zero_based": [
+            1,
+            11,
+            2,
+            12,
+            3,
+            13,
+            4,
+            15
+          ],
+          "score": -115,
+          "status": "estimate",
+          "time_ms": 0.0405
+        },
+        "before-tt1": {
+          "depth": 8,
+          "global_move": 1,
+          "move": 2,
+          "nodes": 203,
+          "nps": 5799999,
+          "pv_global_zero_based": [
+            1,
+            11,
+            2,
+            12,
+            4,
+            15,
+            3,
+            13
+          ],
+          "score": -115,
+          "status": "estimate",
+          "time_ms": 0.035
+        },
+        "after-tt0": {
+          "depth": 8,
+          "global_move": 1,
+          "move": 2,
+          "nodes": 438,
+          "nps": 7008000,
+          "pv_global_zero_based": [
+            1,
+            11,
+            2,
+            12,
+            4,
+            15,
+            3,
+            13
+          ],
+          "score": -115,
+          "status": "estimate",
+          "time_ms": 0.0625
+        },
+        "after-tt1": {
+          "depth": 8,
+          "global_move": 1,
+          "move": 2,
+          "nodes": 265,
+          "nps": 5995475,
+          "pv_global_zero_based": [
+            1,
+            11,
+            2,
+            12,
+            4,
+            15,
+            3,
+            13
+          ],
+          "score": -115,
+          "status": "estimate",
+          "time_ms": 0.0442
+        }
+      }
+    },
+    {
+      "name": "lowstone-cycle-side1",
+      "state": {
+        "pits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "scores": [
+          80,
+          80
+        ],
+        "tuzes": [
+          -1,
+          -1
+        ],
+        "side": 1
+      },
+      "depth": 12,
+      "results": {
+        "before-tt0": {
+          "depth": 12,
+          "global_move": 17,
+          "move": 9,
+          "nodes": 101,
+          "nps": 7651515,
+          "pv_global_zero_based": [
+            17,
+            0
+          ],
+          "score": -1000000,
+          "status": "estimate",
+          "time_ms": 0.0132
+        },
+        "before-tt1": {
+          "depth": 12,
+          "global_move": 17,
+          "move": 9,
+          "nodes": 101,
+          "nps": 7163120,
+          "pv_global_zero_based": [
+            17,
+            0
+          ],
+          "score": -1000000,
+          "status": "estimate",
+          "time_ms": 0.0141
+        },
+        "after-tt0": {
+          "depth": 12,
+          "global_move": 17,
+          "move": 9,
+          "nodes": 104,
+          "nps": 7123287,
+          "pv_global_zero_based": [
+            17,
+            0
+          ],
+          "score": -1000000,
+          "status": "estimate",
+          "time_ms": 0.0146
+        },
+        "after-tt1": {
+          "depth": 12,
+          "global_move": 17,
+          "move": 9,
+          "nodes": 104,
+          "nps": 7819548,
+          "pv_global_zero_based": [
+            17,
+            0
+          ],
+          "score": -1000000,
+          "status": "estimate",
+          "time_ms": 0.0133
+        }
+      }
+    },
+    {
+      "name": "lowstone-four-side1",
+      "state": {
+        "pits": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "scores": [
+          79,
+          79
+        ],
+        "tuzes": [
+          -1,
+          -1
+        ],
+        "side": 1
+      },
+      "depth": 8,
+      "results": {
+        "before-tt0": {
+          "depth": 8,
+          "global_move": 11,
+          "move": 3,
+          "nodes": 304,
+          "nps": 7272727,
+          "pv_global_zero_based": [
+            11,
+            1,
+            12,
+            2,
+            13,
+            3,
+            15,
+            4
+          ],
+          "score": -237,
+          "status": "estimate",
+          "time_ms": 0.0418
+        },
+        "before-tt1": {
+          "depth": 8,
+          "global_move": 11,
+          "move": 3,
+          "nodes": 209,
+          "nps": 5372750,
+          "pv_global_zero_based": [
+            11,
+            1,
+            12,
+            2,
+            13,
+            4,
+            15,
+            3
+          ],
+          "score": -237,
+          "status": "estimate",
+          "time_ms": 0.0389
+        },
+        "after-tt0": {
+          "depth": 8,
+          "global_move": 11,
+          "move": 3,
+          "nodes": 466,
+          "nps": 7269890,
+          "pv_global_zero_based": [
+            11,
+            1,
+            12,
+            4,
+            13,
+            2,
+            15,
+            3
+          ],
+          "score": -237,
+          "status": "estimate",
+          "time_ms": 0.0641
+        },
+        "after-tt1": {
+          "depth": 8,
+          "global_move": 11,
+          "move": 3,
+          "nodes": 290,
+          "nps": 6531531,
+          "pv_global_zero_based": [
+            11,
+            1,
+            12,
+            2,
+            13,
+            4,
+            15,
+            3
+          ],
+          "score": -237,
+          "status": "estimate",
+          "time_ms": 0.0444
+        }
+      }
+    }
+  ],
+  "minimax": [
+    {
+      "name": "random-0-0ply",
+      "depth": 3,
+      "independent_score": 432,
+      "engine_score": 432
+    },
+    {
+      "name": "random-1-1ply",
+      "depth": 3,
+      "independent_score": -532,
+      "engine_score": -532
+    },
+    {
+      "name": "random-2-14ply",
+      "depth": 3,
+      "independent_score": 2539,
+      "engine_score": 2539
+    },
+    {
+      "name": "random-3-15ply",
+      "depth": 3,
+      "independent_score": -713,
+      "engine_score": -713
+    },
+    {
+      "name": "lowstone-cycle-side0",
+      "depth": 4,
+      "independent_score": -1000000,
+      "engine_score": -1000000
+    },
+    {
+      "name": "lowstone-four-side0",
+      "depth": 4,
+      "independent_score": -157,
+      "engine_score": -157
+    },
+    {
+      "name": "lowstone-cycle-side1",
+      "depth": 4,
+      "independent_score": -1000000,
+      "engine_score": -1000000
+    },
+    {
+      "name": "lowstone-four-side1",
+      "depth": 4,
+      "independent_score": -174,
+      "engine_score": -174
+    }
+  ],
+  "aspiration": {
+    "fail_high": [
+      {
+        "name": "random-0-0ply",
+        "depth": 4,
+        "score_change": 303
+      },
+      {
+        "name": "random-1-1ply",
+        "depth": 2,
+        "score_change": 110
+      },
+      {
+        "name": "random-1-1ply",
+        "depth": 4,
+        "score_change": 254
+      },
+      {
+        "name": "random-2-14ply",
+        "depth": 3,
+        "score_change": 340
+      },
+      {
+        "name": "random-2-14ply",
+        "depth": 5,
+        "score_change": 216
+      },
+      {
+        "name": "random-3-15ply",
+        "depth": 3,
+        "score_change": 136
+      },
+      {
+        "name": "random-3-15ply",
+        "depth": 5,
+        "score_change": 230
+      },
+      {
+        "name": "random-4-40ply",
+        "depth": 3,
+        "score_change": 476
+      },
+      {
+        "name": "random-4-40ply",
+        "depth": 5,
+        "score_change": 402
+      },
+      {
+        "name": "random-5-41ply",
+        "depth": 3,
+        "score_change": 164
+      },
+      {
+        "name": "random-5-41ply",
+        "depth": 5,
+        "score_change": 437
+      },
+      {
+        "name": "random-6-80ply",
+        "depth": 3,
+        "score_change": 235
+      },
+      {
+        "name": "random-6-80ply",
+        "depth": 5,
+        "score_change": 337
+      },
+      {
+        "name": "random-7-81ply",
+        "depth": 3,
+        "score_change": 176
+      },
+      {
+        "name": "random-8-120ply",
+        "depth": 3,
+        "score_change": 197
+      },
+      {
+        "name": "random-8-120ply",
+        "depth": 5,
+        "score_change": 997481
+      },
+      {
+        "name": "random-9-121ply",
+        "depth": 3,
+        "score_change": 115
+      },
+      {
+        "name": "random-10-160ply",
+        "depth": 5,
+        "score_change": 127
+      },
+      {
+        "name": "lowstone-four-side0",
+        "depth": 3,
+        "score_change": 348
+      },
+      {
+        "name": "lowstone-four-side0",
+        "depth": 5,
+        "score_change": 350
+      },
+      {
+        "name": "lowstone-four-side1",
+        "depth": 3,
+        "score_change": 356
+      },
+      {
+        "name": "lowstone-four-side1",
+        "depth": 5,
+        "score_change": 385
+      }
+    ],
+    "fail_low": [
+      {
+        "name": "random-0-0ply",
+        "depth": 3,
+        "score_change": -307
+      },
+      {
+        "name": "random-1-1ply",
+        "depth": 3,
+        "score_change": -172
+      },
+      {
+        "name": "random-1-1ply",
+        "depth": 5,
+        "score_change": -284
+      },
+      {
+        "name": "random-2-14ply",
+        "depth": 2,
+        "score_change": -590
+      },
+      {
+        "name": "random-2-14ply",
+        "depth": 4,
+        "score_change": -335
+      },
+      {
+        "name": "random-3-15ply",
+        "depth": 2,
+        "score_change": -166
+      },
+      {
+        "name": "random-3-15ply",
+        "depth": 4,
+        "score_change": -287
+      },
+      {
+        "name": "random-4-40ply",
+        "depth": 2,
+        "score_change": -344
+      },
+      {
+        "name": "random-4-40ply",
+        "depth": 4,
+        "score_change": -580
+      },
+      {
+        "name": "random-5-41ply",
+        "depth": 2,
+        "score_change": -354
+      },
+      {
+        "name": "random-6-80ply",
+        "depth": 2,
+        "score_change": -275
+      },
+      {
+        "name": "random-6-80ply",
+        "depth": 4,
+        "score_change": -237
+      },
+      {
+        "name": "random-7-81ply",
+        "depth": 2,
+        "score_change": -413
+      },
+      {
+        "name": "random-7-81ply",
+        "depth": 4,
+        "score_change": -996247
+      },
+      {
+        "name": "random-8-120ply",
+        "depth": 2,
+        "score_change": -250
+      },
+      {
+        "name": "random-8-120ply",
+        "depth": 4,
+        "score_change": -189
+      },
+      {
+        "name": "random-9-121ply",
+        "depth": 2,
+        "score_change": -692
+      },
+      {
+        "name": "random-9-121ply",
+        "depth": 4,
+        "score_change": -116
+      },
+      {
+        "name": "lowstone-cycle-side0",
+        "depth": 2,
+        "score_change": -999890
+      },
+      {
+        "name": "lowstone-four-side0",
+        "depth": 2,
+        "score_change": -365
+      },
+      {
+        "name": "lowstone-four-side0",
+        "depth": 4,
+        "score_change": -335
+      },
+      {
+        "name": "lowstone-cycle-side1",
+        "depth": 2,
+        "score_change": -999890
+      },
+      {
+        "name": "lowstone-four-side1",
+        "depth": 2,
+        "score_change": -360
+      },
+      {
+        "name": "lowstone-four-side1",
+        "depth": 4,
+        "score_change": -378
+      }
+    ]
+  },
+  "interruptions": [
+    {
+      "name": "random-0-0ply",
+      "nodes_limit": 1,
+      "depth": 0,
+      "score": 554,
+      "nodes": 1
+    },
+    {
+      "name": "random-0-0ply",
+      "nodes_limit": 2,
+      "depth": 0,
+      "score": 554,
+      "nodes": 2
+    },
+    {
+      "name": "random-0-0ply",
+      "nodes_limit": 10,
+      "depth": 0,
+      "score": 554,
+      "nodes": 10
+    },
+    {
+      "name": "random-0-0ply",
+      "nodes_limit": 11,
+      "depth": 0,
+      "score": 554,
+      "nodes": 11
+    },
+    {
+      "name": "random-0-0ply",
+      "nodes_limit": 12,
+      "depth": 1,
+      "score": 657,
+      "nodes": 12
+    },
+    {
+      "name": "random-0-0ply",
+      "nodes_limit": 13,
+      "depth": 1,
+      "score": 657,
+      "nodes": 13
+    },
+    {
+      "name": "random-0-0ply",
+      "nodes_limit": 78,
+      "depth": 1,
+      "score": 657,
+      "nodes": 78
+    },
+    {
+      "name": "random-0-0ply",
+      "nodes_limit": 79,
+      "depth": 2,
+      "score": 739,
+      "nodes": 79
+    },
+    {
+      "name": "random-0-0ply",
+      "nodes_limit": 80,
+      "depth": 2,
+      "score": 739,
+      "nodes": 80
+    },
+    {
+      "name": "random-0-0ply",
+      "nodes_limit": 422,
+      "depth": 2,
+      "score": 739,
+      "nodes": 422
+    },
+    {
+      "name": "random-0-0ply",
+      "nodes_limit": 423,
+      "depth": 3,
+      "score": 432,
+      "nodes": 423
+    },
+    {
+      "name": "random-0-0ply",
+      "nodes_limit": 424,
+      "depth": 3,
+      "score": 432,
+      "nodes": 424
+    },
+    {
+      "name": "random-0-0ply",
+      "nodes_limit": 518,
+      "depth": 3,
+      "score": 432,
+      "nodes": 518
+    },
+    {
+      "name": "random-0-0ply",
+      "nodes_limit": 1037,
+      "depth": 3,
+      "score": 432,
+      "nodes": 1037
+    },
+    {
+      "name": "random-0-0ply",
+      "nodes_limit": 1173,
+      "depth": 3,
+      "score": 432,
+      "nodes": 1173
+    },
+    {
+      "name": "random-0-0ply",
+      "nodes_limit": 1174,
+      "depth": 4,
+      "score": 735,
+      "nodes": 1174
+    },
+    {
+      "name": "random-0-0ply",
+      "nodes_limit": 1175,
+      "depth": 4,
+      "score": 735,
+      "nodes": 1175
+    },
+    {
+      "name": "random-0-0ply",
+      "nodes_limit": 1555,
+      "depth": 4,
+      "score": 735,
+      "nodes": 1555
+    },
+    {
+      "name": "random-0-0ply",
+      "nodes_limit": 2074,
+      "depth": 4,
+      "score": 735,
+      "nodes": 2074
+    },
+    {
+      "name": "random-0-0ply",
+      "nodes_limit": 2592,
+      "depth": 4,
+      "score": 735,
+      "nodes": 2592
+    },
+    {
+      "name": "random-0-0ply",
+      "nodes_limit": 2593,
+      "depth": 5,
+      "score": 781,
+      "nodes": 2593
+    },
+    {
+      "name": "random-0-0ply",
+      "nodes_limit": 2594,
+      "depth": 5,
+      "score": 781,
+      "nodes": 2594
+    },
+    {
+      "name": "random-1-1ply",
+      "nodes_limit": 1,
+      "depth": 0,
+      "score": -590,
+      "nodes": 1
+    },
+    {
+      "name": "random-1-1ply",
+      "nodes_limit": 2,
+      "depth": 0,
+      "score": -590,
+      "nodes": 2
+    },
+    {
+      "name": "random-1-1ply",
+      "nodes_limit": 10,
+      "depth": 0,
+      "score": -590,
+      "nodes": 10
+    },
+    {
+      "name": "random-1-1ply",
+      "nodes_limit": 11,
+      "depth": 0,
+      "score": -590,
+      "nodes": 11
+    },
+    {
+      "name": "random-1-1ply",
+      "nodes_limit": 12,
+      "depth": 1,
+      "score": -470,
+      "nodes": 12
+    },
+    {
+      "name": "random-1-1ply",
+      "nodes_limit": 13,
+      "depth": 1,
+      "score": -470,
+      "nodes": 13
+    },
+    {
+      "name": "random-1-1ply",
+      "nodes_limit": 52,
+      "depth": 1,
+      "score": -470,
+      "nodes": 52
+    },
+    {
+      "name": "random-1-1ply",
+      "nodes_limit": 53,
+      "depth": 2,
+      "score": -360,
+      "nodes": 53
+    },
+    {
+      "name": "random-1-1ply",
+      "nodes_limit": 54,
+      "depth": 2,
+      "score": -360,
+      "nodes": 54
+    },
+    {
+      "name": "random-1-1ply",
+      "nodes_limit": 172,
+      "depth": 2,
+      "score": -360,
+      "nodes": 172
+    },
+    {
+      "name": "random-1-1ply",
+      "nodes_limit": 173,
+      "depth": 3,
+      "score": -532,
+      "nodes": 173
+    },
+    {
+      "name": "random-1-1ply",
+      "nodes_limit": 174,
+      "depth": 3,
+      "score": -532,
+      "nodes": 174
+    },
+    {
+      "name": "random-1-1ply",
+      "nodes_limit": 299,
+      "depth": 3,
+      "score": -532,
+      "nodes": 299
+    },
+    {
+      "name": "random-1-1ply",
+      "nodes_limit": 502,
+      "depth": 3,
+      "score": -532,
+      "nodes": 502
+    },
+    {
+      "name": "random-1-1ply",
+      "nodes_limit": 503,
+      "depth": 4,
+      "score": -278,
+      "nodes": 503
+    },
+    {
+      "name": "random-1-1ply",
+      "nodes_limit": 504,
+      "depth": 4,
+      "score": -278,
+      "nodes": 504
+    },
+    {
+      "name": "random-1-1ply",
+      "nodes_limit": 598,
+      "depth": 4,
+      "score": -278,
+      "nodes": 598
+    },
+    {
+      "name": "random-1-1ply",
+      "nodes_limit": 898,
+      "depth": 4,
+      "score": -278,
+      "nodes": 898
+    },
+    {
+      "name": "random-1-1ply",
+      "nodes_limit": 1197,
+      "depth": 4,
+      "score": -278,
+      "nodes": 1197
+    },
+    {
+      "name": "random-1-1ply",
+      "nodes_limit": 1496,
+      "depth": 4,
+      "score": -278,
+      "nodes": 1496
+    },
+    {
+      "name": "random-1-1ply",
+      "nodes_limit": 1497,
+      "depth": 5,
+      "score": -562,
+      "nodes": 1497
+    },
+    {
+      "name": "random-1-1ply",
+      "nodes_limit": 1498,
+      "depth": 5,
+      "score": -562,
+      "nodes": 1498
+    },
+    {
+      "name": "random-2-14ply",
+      "nodes_limit": 1,
+      "depth": 0,
+      "score": 2075,
+      "nodes": 1
+    },
+    {
+      "name": "random-2-14ply",
+      "nodes_limit": 2,
+      "depth": 0,
+      "score": 2075,
+      "nodes": 2
+    },
+    {
+      "name": "random-2-14ply",
+      "nodes_limit": 9,
+      "depth": 0,
+      "score": 2075,
+      "nodes": 9
+    },
+    {
+      "name": "random-2-14ply",
+      "nodes_limit": 10,
+      "depth": 1,
+      "score": 2789,
+      "nodes": 10
+    },
+    {
+      "name": "random-2-14ply",
+      "nodes_limit": 11,
+      "depth": 1,
+      "score": 2789,
+      "nodes": 11
+    },
+    {
+      "name": "random-2-14ply",
+      "nodes_limit": 58,
+      "depth": 1,
+      "score": 2789,
+      "nodes": 58
+    },
+    {
+      "name": "random-2-14ply",
+      "nodes_limit": 59,
+      "depth": 2,
+      "score": 2199,
+      "nodes": 59
+    },
+    {
+      "name": "random-2-14ply",
+      "nodes_limit": 60,
+      "depth": 2,
+      "score": 2199,
+      "nodes": 60
+    },
+    {
+      "name": "random-2-14ply",
+      "nodes_limit": 229,
+      "depth": 2,
+      "score": 2199,
+      "nodes": 229
+    },
+    {
+      "name": "random-2-14ply",
+      "nodes_limit": 230,
+      "depth": 3,
+      "score": 2539,
+      "nodes": 230
+    },
+    {
+      "name": "random-2-14ply",
+      "nodes_limit": 231,
+      "depth": 3,
+      "score": 2539,
+      "nodes": 231
+    },
+    {
+      "name": "random-2-14ply",
+      "nodes_limit": 433,
+      "depth": 3,
+      "score": 2539,
+      "nodes": 433
+    },
+    {
+      "name": "random-2-14ply",
+      "nodes_limit": 621,
+      "depth": 3,
+      "score": 2539,
+      "nodes": 621
+    },
+    {
+      "name": "random-2-14ply",
+      "nodes_limit": 622,
+      "depth": 4,
+      "score": 2204,
+      "nodes": 622
+    },
+    {
+      "name": "random-2-14ply",
+      "nodes_limit": 623,
+      "depth": 4,
+      "score": 2204,
+      "nodes": 623
+    },
+    {
+      "name": "random-2-14ply",
+      "nodes_limit": 866,
+      "depth": 4,
+      "score": 2204,
+      "nodes": 866
+    },
+    {
+      "name": "random-2-14ply",
+      "nodes_limit": 1300,
+      "depth": 4,
+      "score": 2204,
+      "nodes": 1300
+    },
+    {
+      "name": "random-2-14ply",
+      "nodes_limit": 1733,
+      "depth": 4,
+      "score": 2204,
+      "nodes": 1733
+    },
+    {
+      "name": "random-2-14ply",
+      "nodes_limit": 2166,
+      "depth": 4,
+      "score": 2204,
+      "nodes": 2166
+    },
+    {
+      "name": "random-2-14ply",
+      "nodes_limit": 2167,
+      "depth": 5,
+      "score": 2420,
+      "nodes": 2167
+    },
+    {
+      "name": "random-2-14ply",
+      "nodes_limit": 2168,
+      "depth": 5,
+      "score": 2420,
+      "nodes": 2168
+    },
+    {
+      "name": "random-3-15ply",
+      "nodes_limit": 1,
+      "depth": 0,
+      "score": -1308,
+      "nodes": 1
+    },
+    {
+      "name": "random-3-15ply",
+      "nodes_limit": 2,
+      "depth": 0,
+      "score": -1308,
+      "nodes": 2
+    },
+    {
+      "name": "random-3-15ply",
+      "nodes_limit": 8,
+      "depth": 0,
+      "score": -1308,
+      "nodes": 8
+    },
+    {
+      "name": "random-3-15ply",
+      "nodes_limit": 9,
+      "depth": 1,
+      "score": -683,
+      "nodes": 9
+    },
+    {
+      "name": "random-3-15ply",
+      "nodes_limit": 10,
+      "depth": 1,
+      "score": -683,
+      "nodes": 10
+    },
+    {
+      "name": "random-3-15ply",
+      "nodes_limit": 42,
+      "depth": 1,
+      "score": -683,
+      "nodes": 42
+    },
+    {
+      "name": "random-3-15ply",
+      "nodes_limit": 43,
+      "depth": 2,
+      "score": -849,
+      "nodes": 43
+    },
+    {
+      "name": "random-3-15ply",
+      "nodes_limit": 44,
+      "depth": 2,
+      "score": -849,
+      "nodes": 44
+    },
+    {
+      "name": "random-3-15ply",
+      "nodes_limit": 145,
+      "depth": 2,
+      "score": -849,
+      "nodes": 145
+    },
+    {
+      "name": "random-3-15ply",
+      "nodes_limit": 146,
+      "depth": 3,
+      "score": -713,
+      "nodes": 146
+    },
+    {
+      "name": "random-3-15ply",
+      "nodes_limit": 147,
+      "depth": 3,
+      "score": -713,
+      "nodes": 147
+    },
+    {
+      "name": "random-3-15ply",
+      "nodes_limit": 280,
+      "depth": 3,
+      "score": -713,
+      "nodes": 280
+    },
+    {
+      "name": "random-3-15ply",
+      "nodes_limit": 391,
+      "depth": 3,
+      "score": -713,
+      "nodes": 391
+    },
+    {
+      "name": "random-3-15ply",
+      "nodes_limit": 392,
+      "depth": 4,
+      "score": -1000,
+      "nodes": 392
+    },
+    {
+      "name": "random-3-15ply",
+      "nodes_limit": 393,
+      "depth": 4,
+      "score": -1000,
+      "nodes": 393
+    },
+    {
+      "name": "random-3-15ply",
+      "nodes_limit": 560,
+      "depth": 4,
+      "score": -1000,
+      "nodes": 560
+    },
+    {
+      "name": "random-3-15ply",
+      "nodes_limit": 840,
+      "depth": 4,
+      "score": -1000,
+      "nodes": 840
+    },
+    {
+      "name": "random-3-15ply",
+      "nodes_limit": 1120,
+      "depth": 4,
+      "score": -1000,
+      "nodes": 1120
+    },
+    {
+      "name": "random-3-15ply",
+      "nodes_limit": 1399,
+      "depth": 4,
+      "score": -1000,
+      "nodes": 1399
+    },
+    {
+      "name": "random-3-15ply",
+      "nodes_limit": 1400,
+      "depth": 5,
+      "score": -770,
+      "nodes": 1400
+    },
+    {
+      "name": "random-3-15ply",
+      "nodes_limit": 1401,
+      "depth": 5,
+      "score": -770,
+      "nodes": 1401
+    },
+    {
+      "name": "random-4-40ply",
+      "nodes_limit": 1,
+      "depth": 0,
+      "score": -4109,
+      "nodes": 1
+    },
+    {
+      "name": "random-4-40ply",
+      "nodes_limit": 2,
+      "depth": 0,
+      "score": -4109,
+      "nodes": 2
+    },
+    {
+      "name": "random-4-40ply",
+      "nodes_limit": 8,
+      "depth": 0,
+      "score": -4109,
+      "nodes": 8
+    },
+    {
+      "name": "random-4-40ply",
+      "nodes_limit": 9,
+      "depth": 1,
+      "score": -3423,
+      "nodes": 9
+    },
+    {
+      "name": "random-4-40ply",
+      "nodes_limit": 10,
+      "depth": 1,
+      "score": -3423,
+      "nodes": 10
+    },
+    {
+      "name": "random-4-40ply",
+      "nodes_limit": 41,
+      "depth": 1,
+      "score": -3423,
+      "nodes": 41
+    },
+    {
+      "name": "random-4-40ply",
+      "nodes_limit": 42,
+      "depth": 2,
+      "score": -3767,
+      "nodes": 42
+    },
+    {
+      "name": "random-4-40ply",
+      "nodes_limit": 43,
+      "depth": 2,
+      "score": -3767,
+      "nodes": 43
+    },
+    {
+      "name": "random-4-40ply",
+      "nodes_limit": 140,
+      "depth": 2,
+      "score": -3767,
+      "nodes": 140
+    },
+    {
+      "name": "random-4-40ply",
+      "nodes_limit": 141,
+      "depth": 3,
+      "score": -3291,
+      "nodes": 141
+    },
+    {
+      "name": "random-4-40ply",
+      "nodes_limit": 142,
+      "depth": 3,
+      "score": -3291,
+      "nodes": 142
+    },
+    {
+      "name": "random-4-40ply",
+      "nodes_limit": 171,
+      "depth": 3,
+      "score": -3291,
+      "nodes": 171
+    },
+    {
+      "name": "random-4-40ply",
+      "nodes_limit": 342,
+      "depth": 3,
+      "score": -3291,
+      "nodes": 342
+    },
+    {
+      "name": "random-4-40ply",
+      "nodes_limit": 358,
+      "depth": 3,
+      "score": -3291,
+      "nodes": 358
+    },
+    {
+      "name": "random-4-40ply",
+      "nodes_limit": 359,
+      "depth": 4,
+      "score": -3871,
+      "nodes": 359
+    },
+    {
+      "name": "random-4-40ply",
+      "nodes_limit": 360,
+      "depth": 4,
+      "score": -3871,
+      "nodes": 360
+    },
+    {
+      "name": "random-4-40ply",
+      "nodes_limit": 514,
+      "depth": 4,
+      "score": -3871,
+      "nodes": 514
+    },
+    {
+      "name": "random-4-40ply",
+      "nodes_limit": 685,
+      "depth": 4,
+      "score": -3871,
+      "nodes": 685
+    },
+    {
+      "name": "random-4-40ply",
+      "nodes_limit": 856,
+      "depth": 4,
+      "score": -3871,
+      "nodes": 856
+    },
+    {
+      "name": "random-4-40ply",
+      "nodes_limit": 857,
+      "depth": 5,
+      "score": -3469,
+      "nodes": 857
+    },
+    {
+      "name": "random-4-40ply",
+      "nodes_limit": 858,
+      "depth": 5,
+      "score": -3469,
+      "nodes": 858
+    },
+    {
+      "name": "random-5-41ply",
+      "nodes_limit": 1,
+      "depth": 0,
+      "score": -720,
+      "nodes": 1
+    },
+    {
+      "name": "random-5-41ply",
+      "nodes_limit": 2,
+      "depth": 0,
+      "score": -720,
+      "nodes": 2
+    },
+    {
+      "name": "random-5-41ply",
+      "nodes_limit": 8,
+      "depth": 0,
+      "score": -720,
+      "nodes": 8
+    },
+    {
+      "name": "random-5-41ply",
+      "nodes_limit": 9,
+      "depth": 1,
+      "score": -429,
+      "nodes": 9
+    },
+    {
+      "name": "random-5-41ply",
+      "nodes_limit": 10,
+      "depth": 1,
+      "score": -429,
+      "nodes": 10
+    },
+    {
+      "name": "random-5-41ply",
+      "nodes_limit": 51,
+      "depth": 1,
+      "score": -429,
+      "nodes": 51
+    },
+    {
+      "name": "random-5-41ply",
+      "nodes_limit": 52,
+      "depth": 2,
+      "score": -783,
+      "nodes": 52
+    },
+    {
+      "name": "random-5-41ply",
+      "nodes_limit": 53,
+      "depth": 2,
+      "score": -783,
+      "nodes": 53
+    },
+    {
+      "name": "random-5-41ply",
+      "nodes_limit": 169,
+      "depth": 2,
+      "score": -783,
+      "nodes": 169
+    },
+    {
+      "name": "random-5-41ply",
+      "nodes_limit": 170,
+      "depth": 3,
+      "score": -619,
+      "nodes": 170
+    },
+    {
+      "name": "random-5-41ply",
+      "nodes_limit": 171,
+      "depth": 3,
+      "score": -619,
+      "nodes": 171
+    },
+    {
+      "name": "random-5-41ply",
+      "nodes_limit": 312,
+      "depth": 3,
+      "score": -619,
+      "nodes": 312
+    },
+    {
+      "name": "random-5-41ply",
+      "nodes_limit": 424,
+      "depth": 3,
+      "score": -619,
+      "nodes": 424
+    },
+    {
+      "name": "random-5-41ply",
+      "nodes_limit": 425,
+      "depth": 4,
+      "score": -674,
+      "nodes": 425
+    },
+    {
+      "name": "random-5-41ply",
+      "nodes_limit": 426,
+      "depth": 4,
+      "score": -674,
+      "nodes": 426
+    },
+    {
+      "name": "random-5-41ply",
+      "nodes_limit": 625,
+      "depth": 4,
+      "score": -674,
+      "nodes": 625
+    },
+    {
+      "name": "random-5-41ply",
+      "nodes_limit": 938,
+      "depth": 4,
+      "score": -674,
+      "nodes": 938
+    },
+    {
+      "name": "random-5-41ply",
+      "nodes_limit": 1251,
+      "depth": 4,
+      "score": -674,
+      "nodes": 1251
+    },
+    {
+      "name": "random-5-41ply",
+      "nodes_limit": 1563,
+      "depth": 4,
+      "score": -674,
+      "nodes": 1563
+    },
+    {
+      "name": "random-5-41ply",
+      "nodes_limit": 1564,
+      "depth": 5,
+      "score": -237,
+      "nodes": 1564
+    },
+    {
+      "name": "random-5-41ply",
+      "nodes_limit": 1565,
+      "depth": 5,
+      "score": -237,
+      "nodes": 1565
+    },
+    {
+      "name": "random-6-80ply",
+      "nodes_limit": 1,
+      "depth": 0,
+      "score": -1938,
+      "nodes": 1
+    },
+    {
+      "name": "random-6-80ply",
+      "nodes_limit": 2,
+      "depth": 0,
+      "score": -1938,
+      "nodes": 2
+    },
+    {
+      "name": "random-6-80ply",
+      "nodes_limit": 10,
+      "depth": 0,
+      "score": -1938,
+      "nodes": 10
+    },
+    {
+      "name": "random-6-80ply",
+      "nodes_limit": 11,
+      "depth": 0,
+      "score": -1938,
+      "nodes": 11
+    },
+    {
+      "name": "random-6-80ply",
+      "nodes_limit": 12,
+      "depth": 1,
+      "score": -1597,
+      "nodes": 12
+    },
+    {
+      "name": "random-6-80ply",
+      "nodes_limit": 13,
+      "depth": 1,
+      "score": -1597,
+      "nodes": 13
+    },
+    {
+      "name": "random-6-80ply",
+      "nodes_limit": 48,
+      "depth": 1,
+      "score": -1597,
+      "nodes": 48
+    },
+    {
+      "name": "random-6-80ply",
+      "nodes_limit": 49,
+      "depth": 2,
+      "score": -1872,
+      "nodes": 49
+    },
+    {
+      "name": "random-6-80ply",
+      "nodes_limit": 50,
+      "depth": 2,
+      "score": -1872,
+      "nodes": 50
+    },
+    {
+      "name": "random-6-80ply",
+      "nodes_limit": 198,
+      "depth": 2,
+      "score": -1872,
+      "nodes": 198
+    },
+    {
+      "name": "random-6-80ply",
+      "nodes_limit": 199,
+      "depth": 3,
+      "score": -1637,
+      "nodes": 199
+    },
+    {
+      "name": "random-6-80ply",
+      "nodes_limit": 200,
+      "depth": 3,
+      "score": -1637,
+      "nodes": 200
+    },
+    {
+      "name": "random-6-80ply",
+      "nodes_limit": 453,
+      "depth": 3,
+      "score": -1637,
+      "nodes": 453
+    },
+    {
+      "name": "random-6-80ply",
+      "nodes_limit": 489,
+      "depth": 3,
+      "score": -1637,
+      "nodes": 489
+    },
+    {
+      "name": "random-6-80ply",
+      "nodes_limit": 490,
+      "depth": 4,
+      "score": -1874,
+      "nodes": 490
+    },
+    {
+      "name": "random-6-80ply",
+      "nodes_limit": 491,
+      "depth": 4,
+      "score": -1874,
+      "nodes": 491
+    },
+    {
+      "name": "random-6-80ply",
+      "nodes_limit": 906,
+      "depth": 4,
+      "score": -1874,
+      "nodes": 906
+    },
+    {
+      "name": "random-6-80ply",
+      "nodes_limit": 1359,
+      "depth": 4,
+      "score": -1874,
+      "nodes": 1359
+    },
+    {
+      "name": "random-6-80ply",
+      "nodes_limit": 1812,
+      "depth": 4,
+      "score": -1874,
+      "nodes": 1812
+    },
+    {
+      "name": "random-6-80ply",
+      "nodes_limit": 2264,
+      "depth": 4,
+      "score": -1874,
+      "nodes": 2264
+    },
+    {
+      "name": "random-6-80ply",
+      "nodes_limit": 2265,
+      "depth": 5,
+      "score": -1537,
+      "nodes": 2265
+    },
+    {
+      "name": "random-6-80ply",
+      "nodes_limit": 2266,
+      "depth": 5,
+      "score": -1537,
+      "nodes": 2266
+    },
+    {
+      "name": "random-7-81ply",
+      "nodes_limit": 1,
+      "depth": 0,
+      "score": -3662,
+      "nodes": 1
+    },
+    {
+      "name": "random-7-81ply",
+      "nodes_limit": 2,
+      "depth": 0,
+      "score": -3662,
+      "nodes": 2
+    },
+    {
+      "name": "random-7-81ply",
+      "nodes_limit": 9,
+      "depth": 0,
+      "score": -3662,
+      "nodes": 9
+    },
+    {
+      "name": "random-7-81ply",
+      "nodes_limit": 10,
+      "depth": 1,
+      "score": -3516,
+      "nodes": 10
+    },
+    {
+      "name": "random-7-81ply",
+      "nodes_limit": 11,
+      "depth": 1,
+      "score": -3516,
+      "nodes": 11
+    },
+    {
+      "name": "random-7-81ply",
+      "nodes_limit": 51,
+      "depth": 1,
+      "score": -3516,
+      "nodes": 51
+    },
+    {
+      "name": "random-7-81ply",
+      "nodes_limit": 52,
+      "depth": 2,
+      "score": -3929,
+      "nodes": 52
+    },
+    {
+      "name": "random-7-81ply",
+      "nodes_limit": 53,
+      "depth": 2,
+      "score": -3929,
+      "nodes": 53
+    },
+    {
+      "name": "random-7-81ply",
+      "nodes_limit": 79,
+      "depth": 2,
+      "score": -3929,
+      "nodes": 79
+    },
+    {
+      "name": "random-7-81ply",
+      "nodes_limit": 101,
+      "depth": 2,
+      "score": -3929,
+      "nodes": 101
+    },
+    {
+      "name": "random-7-81ply",
+      "nodes_limit": 102,
+      "depth": 3,
+      "score": -3753,
+      "nodes": 102
+    },
+    {
+      "name": "random-7-81ply",
+      "nodes_limit": 103,
+      "depth": 3,
+      "score": -3753,
+      "nodes": 103
+    },
+    {
+      "name": "random-7-81ply",
+      "nodes_limit": 158,
+      "depth": 3,
+      "score": -3753,
+      "nodes": 158
+    },
+    {
+      "name": "random-7-81ply",
+      "nodes_limit": 232,
+      "depth": 3,
+      "score": -3753,
+      "nodes": 232
+    },
+    {
+      "name": "random-7-81ply",
+      "nodes_limit": 233,
+      "depth": 4,
+      "score": -1000000,
+      "nodes": 233
+    },
+    {
+      "name": "random-7-81ply",
+      "nodes_limit": 234,
+      "depth": 4,
+      "score": -1000000,
+      "nodes": 234
+    },
+    {
+      "name": "random-7-81ply",
+      "nodes_limit": 238,
+      "depth": 4,
+      "score": -1000000,
+      "nodes": 238
+    },
+    {
+      "name": "random-7-81ply",
+      "nodes_limit": 317,
+      "depth": 4,
+      "score": -1000000,
+      "nodes": 317
+    },
+    {
+      "name": "random-7-81ply",
+      "nodes_limit": 396,
+      "depth": 4,
+      "score": -1000000,
+      "nodes": 396
+    },
+    {
+      "name": "random-7-81ply",
+      "nodes_limit": 397,
+      "depth": 5,
+      "score": -1000000,
+      "nodes": 397
+    },
+    {
+      "name": "random-7-81ply",
+      "nodes_limit": 398,
+      "depth": 5,
+      "score": -1000000,
+      "nodes": 398
+    },
+    {
+      "name": "random-8-120ply",
+      "nodes_limit": 1,
+      "depth": 0,
+      "score": 2499,
+      "nodes": 1
+    },
+    {
+      "name": "random-8-120ply",
+      "nodes_limit": 2,
+      "depth": 0,
+      "score": 2499,
+      "nodes": 2
+    },
+    {
+      "name": "random-8-120ply",
+      "nodes_limit": 6,
+      "depth": 0,
+      "score": 2499,
+      "nodes": 6
+    },
+    {
+      "name": "random-8-120ply",
+      "nodes_limit": 7,
+      "depth": 1,
+      "score": 2761,
+      "nodes": 7
+    },
+    {
+      "name": "random-8-120ply",
+      "nodes_limit": 8,
+      "depth": 1,
+      "score": 2761,
+      "nodes": 8
+    },
+    {
+      "name": "random-8-120ply",
+      "nodes_limit": 10,
+      "depth": 1,
+      "score": 2761,
+      "nodes": 10
+    },
+    {
+      "name": "random-8-120ply",
+      "nodes_limit": 38,
+      "depth": 1,
+      "score": 2761,
+      "nodes": 38
+    },
+    {
+      "name": "random-8-120ply",
+      "nodes_limit": 39,
+      "depth": 2,
+      "score": 2511,
+      "nodes": 39
+    },
+    {
+      "name": "random-8-120ply",
+      "nodes_limit": 40,
+      "depth": 2,
+      "score": 2511,
+      "nodes": 40
+    },
+    {
+      "name": "random-8-120ply",
+      "nodes_limit": 104,
+      "depth": 2,
+      "score": 2511,
+      "nodes": 104
+    },
+    {
+      "name": "random-8-120ply",
+      "nodes_limit": 105,
+      "depth": 3,
+      "score": 2708,
+      "nodes": 105
+    },
+    {
+      "name": "random-8-120ply",
+      "nodes_limit": 106,
+      "depth": 3,
+      "score": 2708,
+      "nodes": 106
+    },
+    {
+      "name": "random-8-120ply",
+      "nodes_limit": 144,
+      "depth": 3,
+      "score": 2708,
+      "nodes": 144
+    },
+    {
+      "name": "random-8-120ply",
+      "nodes_limit": 251,
+      "depth": 3,
+      "score": 2708,
+      "nodes": 251
+    },
+    {
+      "name": "random-8-120ply",
+      "nodes_limit": 252,
+      "depth": 4,
+      "score": 2519,
+      "nodes": 252
+    },
+    {
+      "name": "random-8-120ply",
+      "nodes_limit": 253,
+      "depth": 4,
+      "score": 2519,
+      "nodes": 253
+    },
+    {
+      "name": "random-8-120ply",
+      "nodes_limit": 289,
+      "depth": 4,
+      "score": 2519,
+      "nodes": 289
+    },
+    {
+      "name": "random-8-120ply",
+      "nodes_limit": 434,
+      "depth": 4,
+      "score": 2519,
+      "nodes": 434
+    },
+    {
+      "name": "random-8-120ply",
+      "nodes_limit": 579,
+      "depth": 4,
+      "score": 2519,
+      "nodes": 579
+    },
+    {
+      "name": "random-8-120ply",
+      "nodes_limit": 723,
+      "depth": 4,
+      "score": 2519,
+      "nodes": 723
+    },
+    {
+      "name": "random-8-120ply",
+      "nodes_limit": 724,
+      "depth": 5,
+      "score": 1000000,
+      "nodes": 724
+    },
+    {
+      "name": "random-8-120ply",
+      "nodes_limit": 725,
+      "depth": 5,
+      "score": 1000000,
+      "nodes": 725
+    },
+    {
+      "name": "random-9-121ply",
+      "nodes_limit": 1,
+      "depth": 0,
+      "score": -2290,
+      "nodes": 1
+    },
+    {
+      "name": "random-9-121ply",
+      "nodes_limit": 2,
+      "depth": 0,
+      "score": -2290,
+      "nodes": 2
+    },
+    {
+      "name": "random-9-121ply",
+      "nodes_limit": 6,
+      "depth": 0,
+      "score": -2290,
+      "nodes": 6
+    },
+    {
+      "name": "random-9-121ply",
+      "nodes_limit": 7,
+      "depth": 1,
+      "score": -1620,
+      "nodes": 7
+    },
+    {
+      "name": "random-9-121ply",
+      "nodes_limit": 8,
+      "depth": 1,
+      "score": -1620,
+      "nodes": 8
+    },
+    {
+      "name": "random-9-121ply",
+      "nodes_limit": 10,
+      "depth": 1,
+      "score": -1620,
+      "nodes": 10
+    },
+    {
+      "name": "random-9-121ply",
+      "nodes_limit": 30,
+      "depth": 1,
+      "score": -1620,
+      "nodes": 30
+    },
+    {
+      "name": "random-9-121ply",
+      "nodes_limit": 31,
+      "depth": 2,
+      "score": -2312,
+      "nodes": 31
+    },
+    {
+      "name": "random-9-121ply",
+      "nodes_limit": 32,
+      "depth": 2,
+      "score": -2312,
+      "nodes": 32
+    },
+    {
+      "name": "random-9-121ply",
+      "nodes_limit": 60,
+      "depth": 2,
+      "score": -2312,
+      "nodes": 60
+    },
+    {
+      "name": "random-9-121ply",
+      "nodes_limit": 75,
+      "depth": 2,
+      "score": -2312,
+      "nodes": 75
+    },
+    {
+      "name": "random-9-121ply",
+      "nodes_limit": 76,
+      "depth": 3,
+      "score": -2197,
+      "nodes": 76
+    },
+    {
+      "name": "random-9-121ply",
+      "nodes_limit": 77,
+      "depth": 3,
+      "score": -2197,
+      "nodes": 77
+    },
+    {
+      "name": "random-9-121ply",
+      "nodes_limit": 120,
+      "depth": 3,
+      "score": -2197,
+      "nodes": 120
+    },
+    {
+      "name": "random-9-121ply",
+      "nodes_limit": 161,
+      "depth": 3,
+      "score": -2197,
+      "nodes": 161
+    },
+    {
+      "name": "random-9-121ply",
+      "nodes_limit": 162,
+      "depth": 4,
+      "score": -2313,
+      "nodes": 162
+    },
+    {
+      "name": "random-9-121ply",
+      "nodes_limit": 163,
+      "depth": 4,
+      "score": -2313,
+      "nodes": 163
+    },
+    {
+      "name": "random-9-121ply",
+      "nodes_limit": 180,
+      "depth": 4,
+      "score": -2313,
+      "nodes": 180
+    },
+    {
+      "name": "random-9-121ply",
+      "nodes_limit": 240,
+      "depth": 4,
+      "score": -2313,
+      "nodes": 240
+    },
+    {
+      "name": "random-9-121ply",
+      "nodes_limit": 300,
+      "depth": 4,
+      "score": -2313,
+      "nodes": 300
+    },
+    {
+      "name": "random-9-121ply",
+      "nodes_limit": 301,
+      "depth": 5,
+      "score": -2295,
+      "nodes": 301
+    },
+    {
+      "name": "random-9-121ply",
+      "nodes_limit": 302,
+      "depth": 5,
+      "score": -2295,
+      "nodes": 302
+    },
+    {
+      "name": "random-10-160ply",
+      "nodes_limit": 1,
+      "depth": 0,
+      "score": 59,
+      "nodes": 1
+    },
+    {
+      "name": "random-10-160ply",
+      "nodes_limit": 2,
+      "depth": 0,
+      "score": 59,
+      "nodes": 2
+    },
+    {
+      "name": "random-10-160ply",
+      "nodes_limit": 4,
+      "depth": 0,
+      "score": 59,
+      "nodes": 4
+    },
+    {
+      "name": "random-10-160ply",
+      "nodes_limit": 5,
+      "depth": 1,
+      "score": 103,
+      "nodes": 5
+    },
+    {
+      "name": "random-10-160ply",
+      "nodes_limit": 6,
+      "depth": 1,
+      "score": 103,
+      "nodes": 6
+    },
+    {
+      "name": "random-10-160ply",
+      "nodes_limit": 10,
+      "depth": 1,
+      "score": 103,
+      "nodes": 10
+    },
+    {
+      "name": "random-10-160ply",
+      "nodes_limit": 13,
+      "depth": 1,
+      "score": 103,
+      "nodes": 13
+    },
+    {
+      "name": "random-10-160ply",
+      "nodes_limit": 14,
+      "depth": 2,
+      "score": 89,
+      "nodes": 14
+    },
+    {
+      "name": "random-10-160ply",
+      "nodes_limit": 15,
+      "depth": 2,
+      "score": 89,
+      "nodes": 15
+    },
+    {
+      "name": "random-10-160ply",
+      "nodes_limit": 27,
+      "depth": 2,
+      "score": 89,
+      "nodes": 27
+    },
+    {
+      "name": "random-10-160ply",
+      "nodes_limit": 32,
+      "depth": 2,
+      "score": 89,
+      "nodes": 32
+    },
+    {
+      "name": "random-10-160ply",
+      "nodes_limit": 33,
+      "depth": 3,
+      "score": 181,
+      "nodes": 33
+    },
+    {
+      "name": "random-10-160ply",
+      "nodes_limit": 34,
+      "depth": 3,
+      "score": 181,
+      "nodes": 34
+    },
+    {
+      "name": "random-10-160ply",
+      "nodes_limit": 54,
+      "depth": 3,
+      "score": 181,
+      "nodes": 54
+    },
+    {
+      "name": "random-10-160ply",
+      "nodes_limit": 62,
+      "depth": 3,
+      "score": 181,
+      "nodes": 62
+    },
+    {
+      "name": "random-10-160ply",
+      "nodes_limit": 63,
+      "depth": 4,
+      "score": 176,
+      "nodes": 63
+    },
+    {
+      "name": "random-10-160ply",
+      "nodes_limit": 64,
+      "depth": 4,
+      "score": 176,
+      "nodes": 64
+    },
+    {
+      "name": "random-10-160ply",
+      "nodes_limit": 82,
+      "depth": 4,
+      "score": 176,
+      "nodes": 82
+    },
+    {
+      "name": "random-10-160ply",
+      "nodes_limit": 109,
+      "depth": 4,
+      "score": 176,
+      "nodes": 109
+    },
+    {
+      "name": "random-10-160ply",
+      "nodes_limit": 136,
+      "depth": 4,
+      "score": 176,
+      "nodes": 136
+    },
+    {
+      "name": "random-10-160ply",
+      "nodes_limit": 137,
+      "depth": 5,
+      "score": 303,
+      "nodes": 137
+    },
+    {
+      "name": "random-10-160ply",
+      "nodes_limit": 138,
+      "depth": 5,
+      "score": 303,
+      "nodes": 138
+    },
+    {
+      "name": "random-11-161ply",
+      "nodes_limit": 1,
+      "depth": 0,
+      "score": -238,
+      "nodes": 1
+    },
+    {
+      "name": "random-11-161ply",
+      "nodes_limit": 2,
+      "depth": 0,
+      "score": -238,
+      "nodes": 2
+    },
+    {
+      "name": "random-11-161ply",
+      "nodes_limit": 4,
+      "depth": 0,
+      "score": -238,
+      "nodes": 4
+    },
+    {
+      "name": "random-11-161ply",
+      "nodes_limit": 5,
+      "depth": 1,
+      "score": -117,
+      "nodes": 5
+    },
+    {
+      "name": "random-11-161ply",
+      "nodes_limit": 6,
+      "depth": 1,
+      "score": -117,
+      "nodes": 6
+    },
+    {
+      "name": "random-11-161ply",
+      "nodes_limit": 10,
+      "depth": 1,
+      "score": -117,
+      "nodes": 10
+    },
+    {
+      "name": "random-11-161ply",
+      "nodes_limit": 18,
+      "depth": 1,
+      "score": -117,
+      "nodes": 18
+    },
+    {
+      "name": "random-11-161ply",
+      "nodes_limit": 19,
+      "depth": 2,
+      "score": -151,
+      "nodes": 19
+    },
+    {
+      "name": "random-11-161ply",
+      "nodes_limit": 20,
+      "depth": 2,
+      "score": -151,
+      "nodes": 20
+    },
+    {
+      "name": "random-11-161ply",
+      "nodes_limit": 80,
+      "depth": 2,
+      "score": -151,
+      "nodes": 80
+    },
+    {
+      "name": "random-11-161ply",
+      "nodes_limit": 81,
+      "depth": 3,
+      "score": -133,
+      "nodes": 81
+    },
+    {
+      "name": "random-11-161ply",
+      "nodes_limit": 82,
+      "depth": 3,
+      "score": -133,
+      "nodes": 82
+    },
+    {
+      "name": "random-11-161ply",
+      "nodes_limit": 84,
+      "depth": 3,
+      "score": -133,
+      "nodes": 84
+    },
+    {
+      "name": "random-11-161ply",
+      "nodes_limit": 168,
+      "depth": 3,
+      "score": -133,
+      "nodes": 168
+    },
+    {
+      "name": "random-11-161ply",
+      "nodes_limit": 184,
+      "depth": 3,
+      "score": -133,
+      "nodes": 184
+    },
+    {
+      "name": "random-11-161ply",
+      "nodes_limit": 185,
+      "depth": 4,
+      "score": -158,
+      "nodes": 185
+    },
+    {
+      "name": "random-11-161ply",
+      "nodes_limit": 186,
+      "depth": 4,
+      "score": -158,
+      "nodes": 186
+    },
+    {
+      "name": "random-11-161ply",
+      "nodes_limit": 252,
+      "depth": 4,
+      "score": -158,
+      "nodes": 252
+    },
+    {
+      "name": "random-11-161ply",
+      "nodes_limit": 336,
+      "depth": 4,
+      "score": -158,
+      "nodes": 336
+    },
+    {
+      "name": "random-11-161ply",
+      "nodes_limit": 420,
+      "depth": 4,
+      "score": -158,
+      "nodes": 420
+    },
+    {
+      "name": "random-11-161ply",
+      "nodes_limit": 421,
+      "depth": 5,
+      "score": -144,
+      "nodes": 421
+    },
+    {
+      "name": "random-11-161ply",
+      "nodes_limit": 422,
+      "depth": 5,
+      "score": -144,
+      "nodes": 422
+    },
+    {
+      "name": "lowstone-cycle-side0",
+      "nodes_limit": 1,
+      "depth": 0,
+      "score": -70,
+      "nodes": 1
+    },
+    {
+      "name": "lowstone-cycle-side0",
+      "nodes_limit": 2,
+      "depth": 1,
+      "score": -110,
+      "nodes": 2
+    },
+    {
+      "name": "lowstone-cycle-side0",
+      "nodes_limit": 3,
+      "depth": 1,
+      "score": -110,
+      "nodes": 3
+    },
+    {
+      "name": "lowstone-cycle-side0",
+      "nodes_limit": 5,
+      "depth": 1,
+      "score": -110,
+      "nodes": 5
+    },
+    {
+      "name": "lowstone-cycle-side0",
+      "nodes_limit": 8,
+      "depth": 1,
+      "score": -110,
+      "nodes": 8
+    },
+    {
+      "name": "lowstone-cycle-side0",
+      "nodes_limit": 9,
+      "depth": 2,
+      "score": -1000000,
+      "nodes": 9
+    },
+    {
+      "name": "lowstone-cycle-side0",
+      "nodes_limit": 10,
+      "depth": 2,
+      "score": -1000000,
+      "nodes": 10
+    },
+    {
+      "name": "lowstone-cycle-side0",
+      "nodes_limit": 13,
+      "depth": 2,
+      "score": -1000000,
+      "nodes": 13
+    },
+    {
+      "name": "lowstone-cycle-side0",
+      "nodes_limit": 14,
+      "depth": 3,
+      "score": -1000000,
+      "nodes": 14
+    },
+    {
+      "name": "lowstone-cycle-side0",
+      "nodes_limit": 15,
+      "depth": 3,
+      "score": -1000000,
+      "nodes": 15
+    },
+    {
+      "name": "lowstone-cycle-side0",
+      "nodes_limit": 16,
+      "depth": 3,
+      "score": -1000000,
+      "nodes": 16
+    },
+    {
+      "name": "lowstone-cycle-side0",
+      "nodes_limit": 19,
+      "depth": 3,
+      "score": -1000000,
+      "nodes": 19
+    },
+    {
+      "name": "lowstone-cycle-side0",
+      "nodes_limit": 20,
+      "depth": 4,
+      "score": -1000000,
+      "nodes": 20
+    },
+    {
+      "name": "lowstone-cycle-side0",
+      "nodes_limit": 21,
+      "depth": 4,
+      "score": -1000000,
+      "nodes": 21
+    },
+    {
+      "name": "lowstone-cycle-side0",
+      "nodes_limit": 26,
+      "depth": 4,
+      "score": -1000000,
+      "nodes": 26
+    },
+    {
+      "name": "lowstone-cycle-side0",
+      "nodes_limit": 27,
+      "depth": 5,
+      "score": -1000000,
+      "nodes": 27
+    },
+    {
+      "name": "lowstone-cycle-side0",
+      "nodes_limit": 28,
+      "depth": 5,
+      "score": -1000000,
+      "nodes": 28
+    },
+    {
+      "name": "lowstone-four-side0",
+      "nodes_limit": 1,
+      "depth": 0,
+      "score": -161,
+      "nodes": 1
+    },
+    {
+      "name": "lowstone-four-side0",
+      "nodes_limit": 2,
+      "depth": 0,
+      "score": -161,
+      "nodes": 2
+    },
+    {
+      "name": "lowstone-four-side0",
+      "nodes_limit": 3,
+      "depth": 0,
+      "score": -161,
+      "nodes": 3
+    },
+    {
+      "name": "lowstone-four-side0",
+      "nodes_limit": 4,
+      "depth": 1,
+      "score": 195,
+      "nodes": 4
+    },
+    {
+      "name": "lowstone-four-side0",
+      "nodes_limit": 5,
+      "depth": 1,
+      "score": 195,
+      "nodes": 5
+    },
+    {
+      "name": "lowstone-four-side0",
+      "nodes_limit": 10,
+      "depth": 1,
+      "score": 195,
+      "nodes": 10
+    },
+    {
+      "name": "lowstone-four-side0",
+      "nodes_limit": 13,
+      "depth": 1,
+      "score": 195,
+      "nodes": 13
+    },
+    {
+      "name": "lowstone-four-side0",
+      "nodes_limit": 14,
+      "depth": 2,
+      "score": -170,
+      "nodes": 14
+    },
+    {
+      "name": "lowstone-four-side0",
+      "nodes_limit": 15,
+      "depth": 2,
+      "score": -170,
+      "nodes": 15
+    },
+    {
+      "name": "lowstone-four-side0",
+      "nodes_limit": 19,
+      "depth": 2,
+      "score": -170,
+      "nodes": 19
+    },
+    {
+      "name": "lowstone-four-side0",
+      "nodes_limit": 30,
+      "depth": 2,
+      "score": -170,
+      "nodes": 30
+    },
+    {
+      "name": "lowstone-four-side0",
+      "nodes_limit": 31,
+      "depth": 3,
+      "score": 178,
+      "nodes": 31
+    },
+    {
+      "name": "lowstone-four-side0",
+      "nodes_limit": 32,
+      "depth": 3,
+      "score": 178,
+      "nodes": 32
+    },
+    {
+      "name": "lowstone-four-side0",
+      "nodes_limit": 38,
+      "depth": 3,
+      "score": 178,
+      "nodes": 38
+    },
+    {
+      "name": "lowstone-four-side0",
+      "nodes_limit": 54,
+      "depth": 3,
+      "score": 178,
+      "nodes": 54
+    },
+    {
+      "name": "lowstone-four-side0",
+      "nodes_limit": 55,
+      "depth": 4,
+      "score": -157,
+      "nodes": 55
+    },
+    {
+      "name": "lowstone-four-side0",
+      "nodes_limit": 56,
+      "depth": 4,
+      "score": -157,
+      "nodes": 56
+    },
+    {
+      "name": "lowstone-four-side0",
+      "nodes_limit": 57,
+      "depth": 4,
+      "score": -157,
+      "nodes": 57
+    },
+    {
+      "name": "lowstone-four-side0",
+      "nodes_limit": 76,
+      "depth": 4,
+      "score": -157,
+      "nodes": 76
+    },
+    {
+      "name": "lowstone-four-side0",
+      "nodes_limit": 95,
+      "depth": 4,
+      "score": -157,
+      "nodes": 95
+    },
+    {
+      "name": "lowstone-four-side0",
+      "nodes_limit": 96,
+      "depth": 5,
+      "score": 193,
+      "nodes": 96
+    },
+    {
+      "name": "lowstone-four-side0",
+      "nodes_limit": 97,
+      "depth": 5,
+      "score": 193,
+      "nodes": 97
+    },
+    {
+      "name": "lowstone-cycle-side1",
+      "nodes_limit": 1,
+      "depth": 0,
+      "score": -70,
+      "nodes": 1
+    },
+    {
+      "name": "lowstone-cycle-side1",
+      "nodes_limit": 2,
+      "depth": 1,
+      "score": -110,
+      "nodes": 2
+    },
+    {
+      "name": "lowstone-cycle-side1",
+      "nodes_limit": 3,
+      "depth": 1,
+      "score": -110,
+      "nodes": 3
+    },
+    {
+      "name": "lowstone-cycle-side1",
+      "nodes_limit": 5,
+      "depth": 1,
+      "score": -110,
+      "nodes": 5
+    },
+    {
+      "name": "lowstone-cycle-side1",
+      "nodes_limit": 8,
+      "depth": 1,
+      "score": -110,
+      "nodes": 8
+    },
+    {
+      "name": "lowstone-cycle-side1",
+      "nodes_limit": 9,
+      "depth": 2,
+      "score": -1000000,
+      "nodes": 9
+    },
+    {
+      "name": "lowstone-cycle-side1",
+      "nodes_limit": 10,
+      "depth": 2,
+      "score": -1000000,
+      "nodes": 10
+    },
+    {
+      "name": "lowstone-cycle-side1",
+      "nodes_limit": 13,
+      "depth": 2,
+      "score": -1000000,
+      "nodes": 13
+    },
+    {
+      "name": "lowstone-cycle-side1",
+      "nodes_limit": 14,
+      "depth": 3,
+      "score": -1000000,
+      "nodes": 14
+    },
+    {
+      "name": "lowstone-cycle-side1",
+      "nodes_limit": 15,
+      "depth": 3,
+      "score": -1000000,
+      "nodes": 15
+    },
+    {
+      "name": "lowstone-cycle-side1",
+      "nodes_limit": 16,
+      "depth": 3,
+      "score": -1000000,
+      "nodes": 16
+    },
+    {
+      "name": "lowstone-cycle-side1",
+      "nodes_limit": 19,
+      "depth": 3,
+      "score": -1000000,
+      "nodes": 19
+    },
+    {
+      "name": "lowstone-cycle-side1",
+      "nodes_limit": 20,
+      "depth": 4,
+      "score": -1000000,
+      "nodes": 20
+    },
+    {
+      "name": "lowstone-cycle-side1",
+      "nodes_limit": 21,
+      "depth": 4,
+      "score": -1000000,
+      "nodes": 21
+    },
+    {
+      "name": "lowstone-cycle-side1",
+      "nodes_limit": 26,
+      "depth": 4,
+      "score": -1000000,
+      "nodes": 26
+    },
+    {
+      "name": "lowstone-cycle-side1",
+      "nodes_limit": 27,
+      "depth": 5,
+      "score": -1000000,
+      "nodes": 27
+    },
+    {
+      "name": "lowstone-cycle-side1",
+      "nodes_limit": 28,
+      "depth": 5,
+      "score": -1000000,
+      "nodes": 28
+    },
+    {
+      "name": "lowstone-four-side1",
+      "nodes_limit": 1,
+      "depth": 0,
+      "score": -170,
+      "nodes": 1
+    },
+    {
+      "name": "lowstone-four-side1",
+      "nodes_limit": 2,
+      "depth": 0,
+      "score": -170,
+      "nodes": 2
+    },
+    {
+      "name": "lowstone-four-side1",
+      "nodes_limit": 3,
+      "depth": 1,
+      "score": 208,
+      "nodes": 3
+    },
+    {
+      "name": "lowstone-four-side1",
+      "nodes_limit": 4,
+      "depth": 1,
+      "score": 208,
+      "nodes": 4
+    },
+    {
+      "name": "lowstone-four-side1",
+      "nodes_limit": 10,
+      "depth": 1,
+      "score": 208,
+      "nodes": 10
+    },
+    {
+      "name": "lowstone-four-side1",
+      "nodes_limit": 13,
+      "depth": 1,
+      "score": 208,
+      "nodes": 13
+    },
+    {
+      "name": "lowstone-four-side1",
+      "nodes_limit": 14,
+      "depth": 2,
+      "score": -152,
+      "nodes": 14
+    },
+    {
+      "name": "lowstone-four-side1",
+      "nodes_limit": 15,
+      "depth": 2,
+      "score": -152,
+      "nodes": 15
+    },
+    {
+      "name": "lowstone-four-side1",
+      "nodes_limit": 18,
+      "depth": 2,
+      "score": -152,
+      "nodes": 18
+    },
+    {
+      "name": "lowstone-four-side1",
+      "nodes_limit": 29,
+      "depth": 2,
+      "score": -152,
+      "nodes": 29
+    },
+    {
+      "name": "lowstone-four-side1",
+      "nodes_limit": 30,
+      "depth": 3,
+      "score": 204,
+      "nodes": 30
+    },
+    {
+      "name": "lowstone-four-side1",
+      "nodes_limit": 31,
+      "depth": 3,
+      "score": 204,
+      "nodes": 31
+    },
+    {
+      "name": "lowstone-four-side1",
+      "nodes_limit": 37,
+      "depth": 3,
+      "score": 204,
+      "nodes": 37
+    },
+    {
+      "name": "lowstone-four-side1",
+      "nodes_limit": 55,
+      "depth": 3,
+      "score": 204,
+      "nodes": 55
+    },
+    {
+      "name": "lowstone-four-side1",
+      "nodes_limit": 59,
+      "depth": 3,
+      "score": 204,
+      "nodes": 59
+    },
+    {
+      "name": "lowstone-four-side1",
+      "nodes_limit": 60,
+      "depth": 4,
+      "score": -174,
+      "nodes": 60
+    },
+    {
+      "name": "lowstone-four-side1",
+      "nodes_limit": 61,
+      "depth": 4,
+      "score": -174,
+      "nodes": 61
+    },
+    {
+      "name": "lowstone-four-side1",
+      "nodes_limit": 74,
+      "depth": 4,
+      "score": -174,
+      "nodes": 74
+    },
+    {
+      "name": "lowstone-four-side1",
+      "nodes_limit": 92,
+      "depth": 4,
+      "score": -174,
+      "nodes": 92
+    },
+    {
+      "name": "lowstone-four-side1",
+      "nodes_limit": 93,
+      "depth": 5,
+      "score": 211,
+      "nodes": 93
+    },
+    {
+      "name": "lowstone-four-side1",
+      "nodes_limit": 94,
+      "depth": 5,
+      "score": 211,
+      "nodes": 94
+    }
+  ],
+  "research_interruptions": [
+    {
+      "name": "random-0-0ply",
+      "interrupted_depth": 3,
+      "last_completed_depth": 2,
+      "nodes_limit": 422
+    },
+    {
+      "name": "random-0-0ply",
+      "interrupted_depth": 4,
+      "last_completed_depth": 3,
+      "nodes_limit": 1173
+    },
+    {
+      "name": "random-1-1ply",
+      "interrupted_depth": 2,
+      "last_completed_depth": 1,
+      "nodes_limit": 52
+    },
+    {
+      "name": "random-1-1ply",
+      "interrupted_depth": 3,
+      "last_completed_depth": 2,
+      "nodes_limit": 172
+    },
+    {
+      "name": "random-1-1ply",
+      "interrupted_depth": 4,
+      "last_completed_depth": 3,
+      "nodes_limit": 502
+    },
+    {
+      "name": "random-1-1ply",
+      "interrupted_depth": 5,
+      "last_completed_depth": 4,
+      "nodes_limit": 1496
+    },
+    {
+      "name": "random-2-14ply",
+      "interrupted_depth": 2,
+      "last_completed_depth": 1,
+      "nodes_limit": 58
+    },
+    {
+      "name": "random-2-14ply",
+      "interrupted_depth": 3,
+      "last_completed_depth": 2,
+      "nodes_limit": 229
+    },
+    {
+      "name": "random-2-14ply",
+      "interrupted_depth": 4,
+      "last_completed_depth": 3,
+      "nodes_limit": 621
+    },
+    {
+      "name": "random-2-14ply",
+      "interrupted_depth": 5,
+      "last_completed_depth": 4,
+      "nodes_limit": 2166
+    },
+    {
+      "name": "random-3-15ply",
+      "interrupted_depth": 2,
+      "last_completed_depth": 1,
+      "nodes_limit": 42
+    },
+    {
+      "name": "random-3-15ply",
+      "interrupted_depth": 3,
+      "last_completed_depth": 2,
+      "nodes_limit": 145
+    },
+    {
+      "name": "random-3-15ply",
+      "interrupted_depth": 4,
+      "last_completed_depth": 3,
+      "nodes_limit": 391
+    },
+    {
+      "name": "random-3-15ply",
+      "interrupted_depth": 5,
+      "last_completed_depth": 4,
+      "nodes_limit": 1399
+    },
+    {
+      "name": "random-4-40ply",
+      "interrupted_depth": 2,
+      "last_completed_depth": 1,
+      "nodes_limit": 41
+    },
+    {
+      "name": "random-4-40ply",
+      "interrupted_depth": 3,
+      "last_completed_depth": 2,
+      "nodes_limit": 140
+    },
+    {
+      "name": "random-4-40ply",
+      "interrupted_depth": 4,
+      "last_completed_depth": 3,
+      "nodes_limit": 358
+    },
+    {
+      "name": "random-4-40ply",
+      "interrupted_depth": 5,
+      "last_completed_depth": 4,
+      "nodes_limit": 856
+    },
+    {
+      "name": "random-5-41ply",
+      "interrupted_depth": 2,
+      "last_completed_depth": 1,
+      "nodes_limit": 51
+    },
+    {
+      "name": "random-5-41ply",
+      "interrupted_depth": 3,
+      "last_completed_depth": 2,
+      "nodes_limit": 169
+    },
+    {
+      "name": "random-5-41ply",
+      "interrupted_depth": 5,
+      "last_completed_depth": 4,
+      "nodes_limit": 1563
+    },
+    {
+      "name": "random-6-80ply",
+      "interrupted_depth": 2,
+      "last_completed_depth": 1,
+      "nodes_limit": 48
+    },
+    {
+      "name": "random-6-80ply",
+      "interrupted_depth": 3,
+      "last_completed_depth": 2,
+      "nodes_limit": 198
+    },
+    {
+      "name": "random-6-80ply",
+      "interrupted_depth": 4,
+      "last_completed_depth": 3,
+      "nodes_limit": 489
+    },
+    {
+      "name": "random-6-80ply",
+      "interrupted_depth": 5,
+      "last_completed_depth": 4,
+      "nodes_limit": 2264
+    },
+    {
+      "name": "random-7-81ply",
+      "interrupted_depth": 2,
+      "last_completed_depth": 1,
+      "nodes_limit": 51
+    },
+    {
+      "name": "random-7-81ply",
+      "interrupted_depth": 3,
+      "last_completed_depth": 2,
+      "nodes_limit": 101
+    },
+    {
+      "name": "random-7-81ply",
+      "interrupted_depth": 4,
+      "last_completed_depth": 3,
+      "nodes_limit": 232
+    },
+    {
+      "name": "random-8-120ply",
+      "interrupted_depth": 2,
+      "last_completed_depth": 1,
+      "nodes_limit": 38
+    },
+    {
+      "name": "random-8-120ply",
+      "interrupted_depth": 3,
+      "last_completed_depth": 2,
+      "nodes_limit": 104
+    },
+    {
+      "name": "random-8-120ply",
+      "interrupted_depth": 4,
+      "last_completed_depth": 3,
+      "nodes_limit": 251
+    },
+    {
+      "name": "random-8-120ply",
+      "interrupted_depth": 5,
+      "last_completed_depth": 4,
+      "nodes_limit": 723
+    },
+    {
+      "name": "random-9-121ply",
+      "interrupted_depth": 2,
+      "last_completed_depth": 1,
+      "nodes_limit": 30
+    },
+    {
+      "name": "random-9-121ply",
+      "interrupted_depth": 3,
+      "last_completed_depth": 2,
+      "nodes_limit": 75
+    },
+    {
+      "name": "random-9-121ply",
+      "interrupted_depth": 4,
+      "last_completed_depth": 3,
+      "nodes_limit": 161
+    },
+    {
+      "name": "random-10-160ply",
+      "interrupted_depth": 5,
+      "last_completed_depth": 4,
+      "nodes_limit": 136
+    },
+    {
+      "name": "lowstone-cycle-side0",
+      "interrupted_depth": 2,
+      "last_completed_depth": 1,
+      "nodes_limit": 8
+    },
+    {
+      "name": "lowstone-four-side0",
+      "interrupted_depth": 2,
+      "last_completed_depth": 1,
+      "nodes_limit": 13
+    },
+    {
+      "name": "lowstone-four-side0",
+      "interrupted_depth": 3,
+      "last_completed_depth": 2,
+      "nodes_limit": 30
+    },
+    {
+      "name": "lowstone-four-side0",
+      "interrupted_depth": 4,
+      "last_completed_depth": 3,
+      "nodes_limit": 54
+    },
+    {
+      "name": "lowstone-four-side0",
+      "interrupted_depth": 5,
+      "last_completed_depth": 4,
+      "nodes_limit": 95
+    },
+    {
+      "name": "lowstone-cycle-side1",
+      "interrupted_depth": 2,
+      "last_completed_depth": 1,
+      "nodes_limit": 8
+    },
+    {
+      "name": "lowstone-four-side1",
+      "interrupted_depth": 2,
+      "last_completed_depth": 1,
+      "nodes_limit": 13
+    },
+    {
+      "name": "lowstone-four-side1",
+      "interrupted_depth": 3,
+      "last_completed_depth": 2,
+      "nodes_limit": 29
+    },
+    {
+      "name": "lowstone-four-side1",
+      "interrupted_depth": 4,
+      "last_completed_depth": 3,
+      "nodes_limit": 59
+    },
+    {
+      "name": "lowstone-four-side1",
+      "interrupted_depth": 5,
+      "last_completed_depth": 4,
+      "nodes_limit": 92
+    }
+  ]
+}

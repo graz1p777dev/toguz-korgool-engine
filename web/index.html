@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#184f45">
+  <title>Тогуз коргоол · Нейродвижок</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+<main class="shell">
+  <header class="masthead">
+    <div><p class="eyebrow"><span class="brandmark">✦</span> ИГРА НА ДЕВЯТЬ ЛУНОК</p><h1>Тогуз коргоол<span>.</span></h1><p class="intro">Нейродвижок · работает на вашем компьютере</p></div>
+    <div class="local-badge"><span></span> Локальная партия</div>
+  </header>
+  <section class="toolbar" aria-label="Настройки партии">
+    <label>Вы играете<select id="human"><option value="0">Первыми</option><option value="1">Вторыми</option></select></label>
+    <label>Время движка на ход<select id="time"><option value="200">0,2 секунды</option><option value="1000" selected>1 секунда</option><option value="3000">3 секунды</option><option value="10000">10 секунд</option></select></label>
+    <button id="new-game" class="primary">Новая партия <span aria-hidden="true">↗</span></button>
+  </section>
+  <div class="layout">
+    <section class="game" aria-label="Игровая доска">
+      <div class="player-bar opponent"><div><span class="avatar">Н</span><div><h2>Нейродвижок</h2><p id="engine-side">Второй игрок</p></div></div><div class="score"><span>КАЗАН</span><strong id="engine-score">0</strong></div></div>
+      <div class="board-frame"><div class="board">
+        <div id="opponent-row" class="pits" aria-label="Лунки движка"></div>
+        <div class="board-divider"><span>ТОГУЗ КОРГООЛ</span><span class="direction" aria-hidden="true">← &nbsp; &nbsp; →</span></div>
+        <div id="human-row" class="pits" aria-label="Ваши лунки"></div>
+      </div></div>
+      <div class="player-bar you"><div><span class="avatar">В</span><div><h2>Вы</h2><p id="human-side">Первый игрок</p></div></div><div class="score"><span>КАЗАН</span><strong id="human-score">0</strong></div></div>
+      <div id="status" class="status" role="status" aria-live="polite"><span class="status-dot"></span><div><strong id="status-title">Загружаем доску…</strong><p id="status-detail">Подключение к локальному движку</p></div><button id="retry" hidden>Повторить</button></div>
+      <p class="board-note">Нажмите на свою лунку, чтобы сделать ход. Золотая лунка — туз.</p>
+    </section>
+    <aside class="sidebar">
+      <section class="panel analysis"><p class="eyebrow">ЗА ДОСКОЙ</p><h2>Ход мысли</h2><p id="analysis-caption">Движок подключит нейросеть, когда наступит его ход.</p><div class="stats"><div><strong id="depth">—</strong><span>Глубина</span></div><div><strong id="elapsed">—</strong><span>Время, с</span></div></div><p class="estimate">Поиск с нейросетевой оценкой. Оценка позиции не является доказательством результата.</p></section>
+      <section class="panel history-panel"><div class="panel-heading"><h2>История ходов</h2><span id="move-count">0</span></div><p class="history-empty" id="history-empty">Первые камни ещё на месте.<br>Партия начинается с вашего хода.</p><ol id="history" aria-label="История ходов"></ol></section>
+      <section class="position-tools"><button id="save">↓ Сохранить позицию</button><button id="load">↑ Загрузить</button><input id="position-file" type="file" accept="application/json,.json" hidden></section>
+    </aside>
+  </div>
+  <footer><span>162 камня · 18 лунок · одна партия</span><span>Цель — собрать больше 81 камня</span></footer>
+</main>
+<div id="toast" class="toast" role="alert" hidden></div>
+</body>
+</html>

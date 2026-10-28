@@ -1,0 +1,71 @@
+{
+  "engine_sha256": "4fe1c11492a735a63de0e66a7e56a1cdd4db560760750ee4dd0dd902695b055f",
+  "model_sha256": "4334abb0e00e5723d09cee5958d37c4a5b9995b905114bdbaca0d214df37c41b",
+  "nodes_per_move": 400000,
+  "seed": 202610286,
+  "records": [
+    {
+      "workers": 4,
+      "requests": 64,
+      "seconds": 1.7379963000130374,
+      "nodes": 25600000,
+      "aggregate_nps": 14729605.580752943,
+      "mean_request_ms": 107.1144375
+    },
+    {
+      "workers": 8,
+      "requests": 64,
+      "seconds": 1.091357400000561,
+      "nodes": 25600000,
+      "aggregate_nps": 23457027.001408376,
+      "mean_request_ms": 131.6181046875
+    },
+    {
+      "workers": 16,
+      "requests": 64,
+      "seconds": 0.9855923999857623,
+      "nodes": 25600000,
+      "aggregate_nps": 25974226.262671884,
+      "mean_request_ms": 192.297071875
+    },
+    {
+      "workers": 16,
+      "requests": 64,
+      "seconds": 0.8117269999929704,
+      "nodes": 25600000,
+      "aggregate_nps": 31537696.787493452,
+      "mean_request_ms": 178.434915625
+    },
+    {
+      "workers": 8,
+      "requests": 64,
+      "seconds": 1.1252266000083182,
+      "nodes": 25600000,
+      "aggregate_nps": 22750973.00384718,
+      "mean_request_ms": 135.7824859375
+    },
+    {
+      "workers": 4,
+      "requests": 64,
+      "seconds": 1.7529578999965452,
+      "nodes": 25600000,
+      "aggregate_nps": 14603887.520658912,
+      "mean_request_ms": 108.204753125
+    }
+  ],
+  "summary": {
+    "4": {
+      "median_seconds": 1.7454771000047913,
+      "median_aggregate_nps": 14666746.550705928
+    },
+    "8": {
+      "median_seconds": 1.1082920000044396,
+      "median_aggregate_nps": 23104000.00262778
+    },
+    "16": {
+      "median_seconds": 0.8986596999893663,
+      "median_aggregate_nps": 28755961.52508267
+    }
+  },
+  "results_identical_across_worker_counts": true
+}

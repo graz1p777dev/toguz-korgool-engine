@@ -1,0 +1,176 @@
+{
+  "id": 1,
+  "cycle": 2,
+  "deepseek_side": 0,
+  "model": "deepseek-flash",
+  "status": "terminal",
+  "state": {
+    "pits": [
+      3,
+      6,
+      0,
+      1,
+      10,
+      2,
+      0,
+      4,
+      2,
+      4,
+      3,
+      0,
+      2,
+      3,
+      3,
+      3,
+      4,
+      2
+    ],
+    "scores": [
+      25,
+      85
+    ],
+    "tuzes": [
+      2,
+      6
+    ],
+    "side": 0
+  },
+  "moves": [
+    {
+      "move": 4,
+      "side": 0,
+      "eval": 0.1
+    },
+    {
+      "move": 11,
+      "side": 1
+    },
+    {
+      "move": 4,
+      "side": 0,
+      "eval": 0.05
+    },
+    {
+      "move": 14,
+      "side": 1
+    },
+    {
+      "move": 3,
+      "side": 0,
+      "eval": 0.1
+    },
+    {
+      "move": 16,
+      "side": 1
+    },
+    {
+      "move": 0,
+      "side": 0,
+      "eval": 0
+    },
+    {
+      "move": 15,
+      "side": 1
+    },
+    {
+      "move": 6,
+      "side": 0,
+      "eval": -1
+    },
+    {
+      "move": 9,
+      "side": 1
+    },
+    {
+      "move": 8,
+      "side": 0,
+      "eval": -0.85
+    },
+    {
+      "move": 16,
+      "side": 1
+    },
+    {
+      "move": 1,
+      "side": 0,
+      "eval": -0.85
+    },
+    {
+      "move": 10,
+      "side": 1
+    },
+    {
+      "move": 8,
+      "side": 0,
+      "eval": -1
+    },
+    {
+      "move": 13,
+      "side": 1
+    },
+    {
+      "move": 7,
+      "side": 0,
+      "eval": -0.85
+    },
+    {
+      "move": 14,
+      "side": 1
+    },
+    {
+      "move": 0,
+      "side": 0,
+      "eval": -0.95
+    },
+    {
+      "move": 16,
+      "side": 1
+    },
+    {
+      "move": 5,
+      "side": 0,
+      "eval": -0.85
+    },
+    {
+      "move": 15,
+      "side": 1
+    },
+    {
+      "move": 8,
+      "side": 0,
+      "eval": -0.95
+    },
+    {
+      "move": 12,
+      "side": 1
+    },
+    {
+      "move": 0,
+      "side": 0,
+      "eval": -0.85
+    },
+    {
+      "move": 17,
+      "side": 1
+    }
+  ],
+  "usage": {
+    "requests": 15
+  },
+  "correction": false,
+  "review_complete": true,
+  "deepseek_outcome": -1,
+  "result": {
+    "winner": "player1",
+    "reason": "82_stones",
+    "scores": [
+      25,
+      85
+    ]
+  },
+  "review_status": "received",
+  "review": {
+    "winner": "player1",
+    "reason": "Счёт 85:25, у player1 уже 82+ камней — победа по правилу 82_stones, ход player0 не спасает."
+  }
+}

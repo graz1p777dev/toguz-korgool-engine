@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build*/
+output/
+work/
+training/continuous/
+training/data/
+.env
+.env.*
+*.dpapi
+*credentials*
+*.key
+*.pem
+*.zip
+*.log

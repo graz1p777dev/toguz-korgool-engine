@@ -1,0 +1,14 @@
+{
+  "snapshot_utc": "2026-10-28T17:48:02.881189+00:00",
+  "snapshot_bishkek": "2026-10-28T23:48:02.881214+06:00",
+  "completed_cycles": 5,
+  "games_per_cycle": 5000,
+  "completed_cycle_selfplay_games": 25000,
+  "active_cycle": 6,
+  "active_stage": 0,
+  "accepted_model_source": "training\\continuous\\night-max-v03\\cycle-000004\\candidate.json",
+  "accepted_model_sha256": "b7374cb0d51ac51bf8d1ea727fe852b42e0c44f678f465d4697e3762dac17e81",
+  "accepted_checkpoint_sha256": "67b21fe5a31f8f05bc0524d8e90f4f9dd700c1db75eb4131eecee32284fe8d85",
+  "engine_sha256": "4fe1c11492a735a63de0e66a7e56a1cdd4db560760750ee4dd0dd902695b055f",
+  "note": "Completed-cycle self-play count only. Active cycle, arenas, perft, stress checks and older training lineages excluded."
+}

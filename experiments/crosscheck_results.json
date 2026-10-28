@@ -1,0 +1,37 @@
+{
+  "model": "KG-core-infinite-draw-v1",
+  "cpp_vs_literal_python_transitions": 10000,
+  "transition_mismatches": 0,
+  "perft_equal_depths": 6,
+  "perft": [
+    9,
+    73,
+    613,
+    5199,
+    43184,
+    360035
+  ],
+  "walk_seed": 20261028,
+  "walks": 128,
+  "position_visits": 16870,
+  "all_legal_children_checked": 115310,
+  "ranking": {
+    "rank_checks_per_persistent_anchor": 155229,
+    "no_capture_exact_potential_drop_checks": 101625,
+    "capture_rank_checks": 53604,
+    "canonical_min_potential_rank_checks": 98181
+  },
+  "ranking_failures": 0,
+  "potential_definition": "Phi(s,z)=sum_i p[i]*((z-i) mod18)",
+  "ranking_definition": "Xi=17*R*(R-1)/2+R+Phi",
+  "canonical_ranking_definition": "Same Xi with Phi=min_z Phi(s,z) over existing tuzes",
+  "anchor_policy": "Each parent tuz checked separately; same sink for parent and child.",
+  "scope": "Experimental checks supplement the symbolic proof; not proof of every possible state.",
+  "cpp_code_review": [
+    "Quotient/remainder sowing matches literal stone loop, including n=1 and full laps.",
+    "Legal generation omits explicit tuz test but valid invariant makes all tuz pits empty.",
+    "Terminal scores are side-to-move in C++; absolute player0 perspective in Python.",
+    "No identified mismatch in rules transition, tuz restrictions, or terminal adjudication.",
+    "No independent re-solve of the complete C++ WDL graph was performed in this crosscheck."
+  ]
+}

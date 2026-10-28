@@ -1,0 +1,23 @@
+cmake_minimum_required(VERSION 3.20)
+project(ToguzEngine VERSION 0.2 LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 23)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+add_library(toguz_core src/core.cpp src/exact.cpp src/neural.cpp)
+target_include_directories(toguz_core PUBLIC src)
+add_executable(toguz src/main.cpp)
+target_link_libraries(toguz PRIVATE toguz_core)
+enable_testing()
+find_package(Python3 REQUIRED COMPONENTS Interpreter)
+add_executable(core_tests tests/core_tests.cpp)
+target_link_libraries(core_tests PRIVATE toguz_core)
+add_test(NAME core_tests COMMAND core_tests)
+add_test(NAME oracle_crosscheck COMMAND ${Python3_EXECUTABLE} ${CMAKE_SOURCE_DIR}/tests/oracle.py $<TARGET_FILE:toguz>)
+
+add_test(NAME exact_crosscheck COMMAND ${Python3_EXECUTABLE} ${CMAKE_SOURCE_DIR}/tests/exact_crosscheck.py $<TARGET_FILE:toguz>)
+
+option(TOGUZ_NATIVE "Optimize for this CPU (binary may not run on older PCs)" OFF)
+if(TOGUZ_NATIVE AND CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang")
+  target_compile_options(toguz_core PRIVATE -march=native)
+endif()
+add_test(NAME neural_checks COMMAND ${Python3_EXECUTABLE} ${CMAKE_SOURCE_DIR}/tests/neural_checks.py $<TARGET_FILE:toguz>)
+

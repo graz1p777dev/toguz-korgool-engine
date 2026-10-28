@@ -1,0 +1,26 @@
+[
+  {
+    "cycle": 2,
+    "depth": 30,
+    "nodes": 400000,
+    "time_ms": 0,
+    "blend": 1,
+    "max_plies": 500,
+    "model_sha256": "2c6348722a340190df00f6cc0ca929bde14b11cd70a309c27db3da43eb27e95e",
+    "engine_sha256": "4fe1c11492a735a63de0e66a7e56a1cdd4db560760750ee4dd0dd902695b055f",
+    "model": "results/deepseek/models/cycle-000002.json",
+    "engine": "bin/toguz.exe"
+  },
+  {
+    "cycle": 3,
+    "depth": 30,
+    "nodes": 400000,
+    "time_ms": 0,
+    "blend": 1,
+    "max_plies": 500,
+    "model_sha256": "ff95d7239eb152168fa86b95199aca4c56b262ec3d31f559e86dcef58959d06b",
+    "engine_sha256": "4fe1c11492a735a63de0e66a7e56a1cdd4db560760750ee4dd0dd902695b055f",
+    "model": "results/deepseek/models/cycle-000003.json",
+    "engine": "bin/toguz.exe"
+  }
+]

@@ -1,0 +1,172 @@
+{
+  "id": 5,
+  "cycle": 3,
+  "deepseek_side": 0,
+  "model": "deepseek-flash",
+  "status": "terminal",
+  "state": {
+    "pits": [
+      0,
+      0,
+      0,
+      4,
+      2,
+      1,
+      1,
+      4,
+      1,
+      6,
+      3,
+      1,
+      18,
+      1,
+      2,
+      3,
+      5,
+      10
+    ],
+    "scores": [
+      18,
+      82
+    ],
+    "tuzes": [
+      -1,
+      0
+    ],
+    "side": 0
+  },
+  "moves": [
+    {
+      "move": 3,
+      "side": 0,
+      "eval": 0
+    },
+    {
+      "move": 17,
+      "side": 1
+    },
+    {
+      "move": 3,
+      "side": 0,
+      "eval": 0.1
+    },
+    {
+      "move": 16,
+      "side": 1
+    },
+    {
+      "move": 3,
+      "side": 0,
+      "eval": 0.2
+    },
+    {
+      "move": 17,
+      "side": 1
+    },
+    {
+      "move": 4,
+      "side": 0,
+      "eval": -0.2
+    },
+    {
+      "move": 14,
+      "side": 1
+    },
+    {
+      "move": 4,
+      "side": 0,
+      "eval": -0.85
+    },
+    {
+      "move": 15,
+      "side": 1
+    },
+    {
+      "move": 1,
+      "side": 0,
+      "eval": -1
+    },
+    {
+      "move": 17,
+      "side": 1
+    },
+    {
+      "move": 2,
+      "side": 0,
+      "eval": 0.2
+    },
+    {
+      "move": 9,
+      "side": 1
+    },
+    {
+      "move": 8,
+      "side": 0,
+      "eval": -0.15
+    },
+    {
+      "move": 13,
+      "side": 1
+    },
+    {
+      "move": 7,
+      "side": 0,
+      "eval": -0.95
+    },
+    {
+      "move": 16,
+      "side": 1
+    },
+    {
+      "move": 4,
+      "side": 0,
+      "eval": -0.85
+    },
+    {
+      "move": 10,
+      "side": 1
+    },
+    {
+      "move": 5,
+      "side": 0,
+      "eval": -0.85
+    },
+    {
+      "move": 15,
+      "side": 1
+    },
+    {
+      "move": 6,
+      "side": 0,
+      "eval": -1
+    },
+    {
+      "move": 14,
+      "side": 1
+    },
+    {
+      "move": 8,
+      "side": 0,
+      "eval": -0.9
+    },
+    {
+      "move": 11,
+      "side": 1
+    }
+  ],
+  "usage": {
+    "requests": 13
+  },
+  "correction": false,
+  "review_complete": true,
+  "deepseek_outcome": -1,
+  "result": {
+    "winner": "player1",
+    "reason": "82_stones",
+    "scores": [
+      18,
+      82
+    ]
+  },
+  "review_status": "skipped_cloud_disabled"
+}

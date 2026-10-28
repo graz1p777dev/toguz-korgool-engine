@@ -1,0 +1,1242 @@
+{
+  "status": "passed",
+  "model": "C:\\Users\\user\\Documents\\Codex\\2026-10-28\\new-chat-3\\outputs\\Toguz-Korgool-Engine\\training\\continuous\\local\\cycle-000004\\candidate.json",
+  "model_sha256": "7ef7c151a224c9934be53a868d3abe30903f5a49b14e53b42f9ae14938bd32a8",
+  "runs": [
+    {
+      "engine": 0,
+      "tt": true,
+      "workers": 2,
+      "seed": 20575288,
+      "games": 32,
+      "rows": 3970,
+      "sha256": "5af33c06539a5150116e0347cbcee6be9385074ed07cc777af6751049acdf8db",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": true,
+      "workers": 2,
+      "seed": 20575289,
+      "games": 32,
+      "rows": 3963,
+      "sha256": "8071a54fa7641d610d8a8c9abba37115a1eb309f2ea5017a3169bf41fcd95893",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": true,
+      "workers": 2,
+      "seed": 20575290,
+      "games": 32,
+      "rows": 4031,
+      "sha256": "643c1c74da27978912b8d4aa89d5c5f878bff029c91554182ba1f4f8e50087b0",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": true,
+      "workers": 2,
+      "seed": 20575291,
+      "games": 32,
+      "rows": 3873,
+      "sha256": "19d814647c253db9a570f2bf7ca59dcd82bcd50a41a13c0f10fecbdf5b7781db",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": true,
+      "workers": 2,
+      "seed": 20575292,
+      "games": 32,
+      "rows": 3611,
+      "sha256": "e62f972ad89930fd2f70b6ac5ec91f8d8b017fc2a547d1905deaaad80a1ecaed",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": true,
+      "workers": 2,
+      "seed": 20575293,
+      "games": 32,
+      "rows": 4672,
+      "sha256": "380bc0dbb1cd5ec74d44a2b48358b7c34ee8af9f5ab6af2d8ea49dee2776f14d",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": true,
+      "workers": 2,
+      "seed": 20575294,
+      "games": 32,
+      "rows": 4272,
+      "sha256": "a411eb71839d755e2f3a95eb6f651c0187b8f436652627086c9cbe94a4873138",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": true,
+      "workers": 2,
+      "seed": 20575295,
+      "games": 32,
+      "rows": 3847,
+      "sha256": "a9eeaaa8781bda50227ce4067a1e76fcefcab47f47e28bfdcbd76387c8bb76df",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": true,
+      "workers": 2,
+      "seed": 20575296,
+      "games": 32,
+      "rows": 3675,
+      "sha256": "b70f07491de10d1a05d293bc2e67acaef61525bcc12865c41800e38b04cb2206",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": true,
+      "workers": 2,
+      "seed": 20575297,
+      "games": 32,
+      "rows": 3994,
+      "sha256": "ee400d78d9045ebfeefe57736b0cd94af91828af765079bad896c8f459eccfa6",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": true,
+      "workers": 8,
+      "seed": 20575288,
+      "games": 32,
+      "rows": 3970,
+      "sha256": "5af33c06539a5150116e0347cbcee6be9385074ed07cc777af6751049acdf8db",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": true,
+      "workers": 8,
+      "seed": 20575289,
+      "games": 32,
+      "rows": 3963,
+      "sha256": "8071a54fa7641d610d8a8c9abba37115a1eb309f2ea5017a3169bf41fcd95893",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": true,
+      "workers": 8,
+      "seed": 20575290,
+      "games": 32,
+      "rows": 4031,
+      "sha256": "643c1c74da27978912b8d4aa89d5c5f878bff029c91554182ba1f4f8e50087b0",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": true,
+      "workers": 8,
+      "seed": 20575291,
+      "games": 32,
+      "rows": 3873,
+      "sha256": "19d814647c253db9a570f2bf7ca59dcd82bcd50a41a13c0f10fecbdf5b7781db",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": true,
+      "workers": 8,
+      "seed": 20575292,
+      "games": 32,
+      "rows": 3611,
+      "sha256": "e62f972ad89930fd2f70b6ac5ec91f8d8b017fc2a547d1905deaaad80a1ecaed",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": true,
+      "workers": 8,
+      "seed": 20575293,
+      "games": 32,
+      "rows": 4672,
+      "sha256": "380bc0dbb1cd5ec74d44a2b48358b7c34ee8af9f5ab6af2d8ea49dee2776f14d",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": true,
+      "workers": 8,
+      "seed": 20575294,
+      "games": 32,
+      "rows": 4272,
+      "sha256": "a411eb71839d755e2f3a95eb6f651c0187b8f436652627086c9cbe94a4873138",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": true,
+      "workers": 8,
+      "seed": 20575295,
+      "games": 32,
+      "rows": 3847,
+      "sha256": "a9eeaaa8781bda50227ce4067a1e76fcefcab47f47e28bfdcbd76387c8bb76df",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": true,
+      "workers": 8,
+      "seed": 20575296,
+      "games": 32,
+      "rows": 3675,
+      "sha256": "b70f07491de10d1a05d293bc2e67acaef61525bcc12865c41800e38b04cb2206",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": true,
+      "workers": 8,
+      "seed": 20575297,
+      "games": 32,
+      "rows": 3994,
+      "sha256": "ee400d78d9045ebfeefe57736b0cd94af91828af765079bad896c8f459eccfa6",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": true,
+      "workers": 16,
+      "seed": 20575288,
+      "games": 32,
+      "rows": 3970,
+      "sha256": "5af33c06539a5150116e0347cbcee6be9385074ed07cc777af6751049acdf8db",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": true,
+      "workers": 16,
+      "seed": 20575289,
+      "games": 32,
+      "rows": 3963,
+      "sha256": "8071a54fa7641d610d8a8c9abba37115a1eb309f2ea5017a3169bf41fcd95893",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": true,
+      "workers": 16,
+      "seed": 20575290,
+      "games": 32,
+      "rows": 4031,
+      "sha256": "643c1c74da27978912b8d4aa89d5c5f878bff029c91554182ba1f4f8e50087b0",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": true,
+      "workers": 16,
+      "seed": 20575291,
+      "games": 32,
+      "rows": 3873,
+      "sha256": "19d814647c253db9a570f2bf7ca59dcd82bcd50a41a13c0f10fecbdf5b7781db",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": true,
+      "workers": 16,
+      "seed": 20575292,
+      "games": 32,
+      "rows": 3611,
+      "sha256": "e62f972ad89930fd2f70b6ac5ec91f8d8b017fc2a547d1905deaaad80a1ecaed",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": true,
+      "workers": 16,
+      "seed": 20575293,
+      "games": 32,
+      "rows": 4672,
+      "sha256": "380bc0dbb1cd5ec74d44a2b48358b7c34ee8af9f5ab6af2d8ea49dee2776f14d",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": true,
+      "workers": 16,
+      "seed": 20575294,
+      "games": 32,
+      "rows": 4272,
+      "sha256": "a411eb71839d755e2f3a95eb6f651c0187b8f436652627086c9cbe94a4873138",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": true,
+      "workers": 16,
+      "seed": 20575295,
+      "games": 32,
+      "rows": 3847,
+      "sha256": "a9eeaaa8781bda50227ce4067a1e76fcefcab47f47e28bfdcbd76387c8bb76df",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": true,
+      "workers": 16,
+      "seed": 20575296,
+      "games": 32,
+      "rows": 3675,
+      "sha256": "b70f07491de10d1a05d293bc2e67acaef61525bcc12865c41800e38b04cb2206",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": true,
+      "workers": 16,
+      "seed": 20575297,
+      "games": 32,
+      "rows": 3994,
+      "sha256": "ee400d78d9045ebfeefe57736b0cd94af91828af765079bad896c8f459eccfa6",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": false,
+      "workers": 2,
+      "seed": 20575288,
+      "games": 32,
+      "rows": 3934,
+      "sha256": "76dd9a826b47eaa4df2a4a927655ef2c9491691cdfb32b15cf883060fd148452",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": false,
+      "workers": 2,
+      "seed": 20575289,
+      "games": 32,
+      "rows": 3965,
+      "sha256": "52e6b9d643ed4e13e14dcf75a67c6b5a2e71a74fe34241402ce7c9c18484a9ad",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": false,
+      "workers": 2,
+      "seed": 20575290,
+      "games": 32,
+      "rows": 4013,
+      "sha256": "cb2cf7ee845bbcf215bae9e4f3dc146de5208bb8bc6b7a202722a577e5e8376c",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": false,
+      "workers": 2,
+      "seed": 20575291,
+      "games": 32,
+      "rows": 3873,
+      "sha256": "e8091aa611ac934881fdac9dd3cde7cd92b33924c5642ec5fa062f11a9f66e22",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": false,
+      "workers": 2,
+      "seed": 20575292,
+      "games": 32,
+      "rows": 3738,
+      "sha256": "5ae44c49dd0128207dcbaad51826e31cc654733a5b04707f2ff2a887177cf1b9",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": false,
+      "workers": 2,
+      "seed": 20575293,
+      "games": 32,
+      "rows": 4714,
+      "sha256": "04809a916e8745ab8aa427bb03a686165441f35caf0d3cf593240a6c2ceb2f9e",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": false,
+      "workers": 2,
+      "seed": 20575294,
+      "games": 32,
+      "rows": 4303,
+      "sha256": "c88fefe50c3ede7700cf213d45041727cc4b6c999131fc84f7de397239f1f5c3",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": false,
+      "workers": 2,
+      "seed": 20575295,
+      "games": 32,
+      "rows": 3845,
+      "sha256": "8422c78699b45a14300374a7523749e60c7cafc533cb92a39f8189b15f1317c0",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": false,
+      "workers": 2,
+      "seed": 20575296,
+      "games": 32,
+      "rows": 3728,
+      "sha256": "40dc8f1220cc87f5e0a9e1b6c9eb380d0f6a0a0fa50d654a14869b19bce76cd6",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": false,
+      "workers": 2,
+      "seed": 20575297,
+      "games": 32,
+      "rows": 3958,
+      "sha256": "318d36b43156d639824f95a8647e44b23b1a4e4e6920a42cf653b92511a1a005",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": false,
+      "workers": 8,
+      "seed": 20575288,
+      "games": 32,
+      "rows": 3934,
+      "sha256": "76dd9a826b47eaa4df2a4a927655ef2c9491691cdfb32b15cf883060fd148452",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": false,
+      "workers": 8,
+      "seed": 20575289,
+      "games": 32,
+      "rows": 3965,
+      "sha256": "52e6b9d643ed4e13e14dcf75a67c6b5a2e71a74fe34241402ce7c9c18484a9ad",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": false,
+      "workers": 8,
+      "seed": 20575290,
+      "games": 32,
+      "rows": 4013,
+      "sha256": "cb2cf7ee845bbcf215bae9e4f3dc146de5208bb8bc6b7a202722a577e5e8376c",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": false,
+      "workers": 8,
+      "seed": 20575291,
+      "games": 32,
+      "rows": 3873,
+      "sha256": "e8091aa611ac934881fdac9dd3cde7cd92b33924c5642ec5fa062f11a9f66e22",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": false,
+      "workers": 8,
+      "seed": 20575292,
+      "games": 32,
+      "rows": 3738,
+      "sha256": "5ae44c49dd0128207dcbaad51826e31cc654733a5b04707f2ff2a887177cf1b9",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": false,
+      "workers": 8,
+      "seed": 20575293,
+      "games": 32,
+      "rows": 4714,
+      "sha256": "04809a916e8745ab8aa427bb03a686165441f35caf0d3cf593240a6c2ceb2f9e",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": false,
+      "workers": 8,
+      "seed": 20575294,
+      "games": 32,
+      "rows": 4303,
+      "sha256": "c88fefe50c3ede7700cf213d45041727cc4b6c999131fc84f7de397239f1f5c3",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": false,
+      "workers": 8,
+      "seed": 20575295,
+      "games": 32,
+      "rows": 3845,
+      "sha256": "8422c78699b45a14300374a7523749e60c7cafc533cb92a39f8189b15f1317c0",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": false,
+      "workers": 8,
+      "seed": 20575296,
+      "games": 32,
+      "rows": 3728,
+      "sha256": "40dc8f1220cc87f5e0a9e1b6c9eb380d0f6a0a0fa50d654a14869b19bce76cd6",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": false,
+      "workers": 8,
+      "seed": 20575297,
+      "games": 32,
+      "rows": 3958,
+      "sha256": "318d36b43156d639824f95a8647e44b23b1a4e4e6920a42cf653b92511a1a005",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": false,
+      "workers": 16,
+      "seed": 20575288,
+      "games": 32,
+      "rows": 3934,
+      "sha256": "76dd9a826b47eaa4df2a4a927655ef2c9491691cdfb32b15cf883060fd148452",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": false,
+      "workers": 16,
+      "seed": 20575289,
+      "games": 32,
+      "rows": 3965,
+      "sha256": "52e6b9d643ed4e13e14dcf75a67c6b5a2e71a74fe34241402ce7c9c18484a9ad",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": false,
+      "workers": 16,
+      "seed": 20575290,
+      "games": 32,
+      "rows": 4013,
+      "sha256": "cb2cf7ee845bbcf215bae9e4f3dc146de5208bb8bc6b7a202722a577e5e8376c",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": false,
+      "workers": 16,
+      "seed": 20575291,
+      "games": 32,
+      "rows": 3873,
+      "sha256": "e8091aa611ac934881fdac9dd3cde7cd92b33924c5642ec5fa062f11a9f66e22",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": false,
+      "workers": 16,
+      "seed": 20575292,
+      "games": 32,
+      "rows": 3738,
+      "sha256": "5ae44c49dd0128207dcbaad51826e31cc654733a5b04707f2ff2a887177cf1b9",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": false,
+      "workers": 16,
+      "seed": 20575293,
+      "games": 32,
+      "rows": 4714,
+      "sha256": "04809a916e8745ab8aa427bb03a686165441f35caf0d3cf593240a6c2ceb2f9e",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": false,
+      "workers": 16,
+      "seed": 20575294,
+      "games": 32,
+      "rows": 4303,
+      "sha256": "c88fefe50c3ede7700cf213d45041727cc4b6c999131fc84f7de397239f1f5c3",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": false,
+      "workers": 16,
+      "seed": 20575295,
+      "games": 32,
+      "rows": 3845,
+      "sha256": "8422c78699b45a14300374a7523749e60c7cafc533cb92a39f8189b15f1317c0",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": false,
+      "workers": 16,
+      "seed": 20575296,
+      "games": 32,
+      "rows": 3728,
+      "sha256": "40dc8f1220cc87f5e0a9e1b6c9eb380d0f6a0a0fa50d654a14869b19bce76cd6",
+      "exit_code": 0
+    },
+    {
+      "engine": 0,
+      "tt": false,
+      "workers": 16,
+      "seed": 20575297,
+      "games": 32,
+      "rows": 3958,
+      "sha256": "318d36b43156d639824f95a8647e44b23b1a4e4e6920a42cf653b92511a1a005",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": true,
+      "workers": 2,
+      "seed": 20575288,
+      "games": 32,
+      "rows": 3970,
+      "sha256": "6e2b8b9f6127aaf4a6549499fe785491283e1215426903c6dbbb2226a9da7290",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": true,
+      "workers": 2,
+      "seed": 20575289,
+      "games": 32,
+      "rows": 3963,
+      "sha256": "6e745b25ea6fcec3161e7d80d626939223457b816fe1c97ae3cf7361c1937d9a",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": true,
+      "workers": 2,
+      "seed": 20575290,
+      "games": 32,
+      "rows": 4031,
+      "sha256": "c8707987855ab9a4906d0c4462c3352b83fc06179af0cbde6e6773a2f420f199",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": true,
+      "workers": 2,
+      "seed": 20575291,
+      "games": 32,
+      "rows": 3873,
+      "sha256": "ab91f46fa8c747e233a0427529a17d081a102dbb40582a89c1e636733c58ed1d",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": true,
+      "workers": 2,
+      "seed": 20575292,
+      "games": 32,
+      "rows": 3611,
+      "sha256": "1348388891c99afa2cb7295d1e44fca159e17ff9e5c7ddbc631b60be4fbeeb60",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": true,
+      "workers": 2,
+      "seed": 20575293,
+      "games": 32,
+      "rows": 4672,
+      "sha256": "31f0599a60c03e63e84c0ecdbc871cc47ad2af60a92e9558cafd717f3a49fb8f",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": true,
+      "workers": 2,
+      "seed": 20575294,
+      "games": 32,
+      "rows": 4272,
+      "sha256": "49ccfc6641b63a7b1f3e2eb919984e43591b0b42487901238b9def9196d58fd2",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": true,
+      "workers": 2,
+      "seed": 20575295,
+      "games": 32,
+      "rows": 3847,
+      "sha256": "1c250b7ae01ac90b305ddefc0deeb9f93880a3ad351dbfd1e09b78f5adb82d92",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": true,
+      "workers": 2,
+      "seed": 20575296,
+      "games": 32,
+      "rows": 3675,
+      "sha256": "b70f07491de10d1a05d293bc2e67acaef61525bcc12865c41800e38b04cb2206",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": true,
+      "workers": 2,
+      "seed": 20575297,
+      "games": 32,
+      "rows": 3994,
+      "sha256": "bcfdcce055a5d75fad91c0474c5dc662a2018d6602927e2b643ed4f2e29c1b5a",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": true,
+      "workers": 8,
+      "seed": 20575288,
+      "games": 32,
+      "rows": 3970,
+      "sha256": "6e2b8b9f6127aaf4a6549499fe785491283e1215426903c6dbbb2226a9da7290",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": true,
+      "workers": 8,
+      "seed": 20575289,
+      "games": 32,
+      "rows": 3963,
+      "sha256": "6e745b25ea6fcec3161e7d80d626939223457b816fe1c97ae3cf7361c1937d9a",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": true,
+      "workers": 8,
+      "seed": 20575290,
+      "games": 32,
+      "rows": 4031,
+      "sha256": "c8707987855ab9a4906d0c4462c3352b83fc06179af0cbde6e6773a2f420f199",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": true,
+      "workers": 8,
+      "seed": 20575291,
+      "games": 32,
+      "rows": 3873,
+      "sha256": "ab91f46fa8c747e233a0427529a17d081a102dbb40582a89c1e636733c58ed1d",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": true,
+      "workers": 8,
+      "seed": 20575292,
+      "games": 32,
+      "rows": 3611,
+      "sha256": "1348388891c99afa2cb7295d1e44fca159e17ff9e5c7ddbc631b60be4fbeeb60",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": true,
+      "workers": 8,
+      "seed": 20575293,
+      "games": 32,
+      "rows": 4672,
+      "sha256": "31f0599a60c03e63e84c0ecdbc871cc47ad2af60a92e9558cafd717f3a49fb8f",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": true,
+      "workers": 8,
+      "seed": 20575294,
+      "games": 32,
+      "rows": 4272,
+      "sha256": "49ccfc6641b63a7b1f3e2eb919984e43591b0b42487901238b9def9196d58fd2",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": true,
+      "workers": 8,
+      "seed": 20575295,
+      "games": 32,
+      "rows": 3847,
+      "sha256": "1c250b7ae01ac90b305ddefc0deeb9f93880a3ad351dbfd1e09b78f5adb82d92",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": true,
+      "workers": 8,
+      "seed": 20575296,
+      "games": 32,
+      "rows": 3675,
+      "sha256": "b70f07491de10d1a05d293bc2e67acaef61525bcc12865c41800e38b04cb2206",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": true,
+      "workers": 8,
+      "seed": 20575297,
+      "games": 32,
+      "rows": 3994,
+      "sha256": "bcfdcce055a5d75fad91c0474c5dc662a2018d6602927e2b643ed4f2e29c1b5a",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": true,
+      "workers": 16,
+      "seed": 20575288,
+      "games": 32,
+      "rows": 3970,
+      "sha256": "6e2b8b9f6127aaf4a6549499fe785491283e1215426903c6dbbb2226a9da7290",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": true,
+      "workers": 16,
+      "seed": 20575289,
+      "games": 32,
+      "rows": 3963,
+      "sha256": "6e745b25ea6fcec3161e7d80d626939223457b816fe1c97ae3cf7361c1937d9a",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": true,
+      "workers": 16,
+      "seed": 20575290,
+      "games": 32,
+      "rows": 4031,
+      "sha256": "c8707987855ab9a4906d0c4462c3352b83fc06179af0cbde6e6773a2f420f199",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": true,
+      "workers": 16,
+      "seed": 20575291,
+      "games": 32,
+      "rows": 3873,
+      "sha256": "ab91f46fa8c747e233a0427529a17d081a102dbb40582a89c1e636733c58ed1d",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": true,
+      "workers": 16,
+      "seed": 20575292,
+      "games": 32,
+      "rows": 3611,
+      "sha256": "1348388891c99afa2cb7295d1e44fca159e17ff9e5c7ddbc631b60be4fbeeb60",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": true,
+      "workers": 16,
+      "seed": 20575293,
+      "games": 32,
+      "rows": 4672,
+      "sha256": "31f0599a60c03e63e84c0ecdbc871cc47ad2af60a92e9558cafd717f3a49fb8f",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": true,
+      "workers": 16,
+      "seed": 20575294,
+      "games": 32,
+      "rows": 4272,
+      "sha256": "49ccfc6641b63a7b1f3e2eb919984e43591b0b42487901238b9def9196d58fd2",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": true,
+      "workers": 16,
+      "seed": 20575295,
+      "games": 32,
+      "rows": 3847,
+      "sha256": "1c250b7ae01ac90b305ddefc0deeb9f93880a3ad351dbfd1e09b78f5adb82d92",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": true,
+      "workers": 16,
+      "seed": 20575296,
+      "games": 32,
+      "rows": 3675,
+      "sha256": "b70f07491de10d1a05d293bc2e67acaef61525bcc12865c41800e38b04cb2206",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": true,
+      "workers": 16,
+      "seed": 20575297,
+      "games": 32,
+      "rows": 3994,
+      "sha256": "bcfdcce055a5d75fad91c0474c5dc662a2018d6602927e2b643ed4f2e29c1b5a",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": false,
+      "workers": 2,
+      "seed": 20575288,
+      "games": 32,
+      "rows": 3934,
+      "sha256": "7170535c0de5198eea2d55ba80478d1dc327528301784f121808da845ed34519",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": false,
+      "workers": 2,
+      "seed": 20575289,
+      "games": 32,
+      "rows": 3965,
+      "sha256": "ba1f679e9f2168af31b42c44ce3b63da1f4f50506405181297bcb51a42f5d8a2",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": false,
+      "workers": 2,
+      "seed": 20575290,
+      "games": 32,
+      "rows": 4013,
+      "sha256": "f2ee044d3d7c607bc4a646de20b0e3c04296d78dddf244b43367c21e50b9354f",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": false,
+      "workers": 2,
+      "seed": 20575291,
+      "games": 32,
+      "rows": 3873,
+      "sha256": "f03a6a0e1c9c696891b6154e63869aaa0581e90571b1678b62bea4ce33b2cfa6",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": false,
+      "workers": 2,
+      "seed": 20575292,
+      "games": 32,
+      "rows": 3738,
+      "sha256": "1fb43b585e2dc6ab083a395077a314ad8c658516b104cf80b45ec36d3b5a2f6b",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": false,
+      "workers": 2,
+      "seed": 20575293,
+      "games": 32,
+      "rows": 4714,
+      "sha256": "a64d7ef292ec9635d15b7237a40627585b08085b75451e8e9bc36923ab0cdc9a",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": false,
+      "workers": 2,
+      "seed": 20575294,
+      "games": 32,
+      "rows": 4303,
+      "sha256": "c972f84f5812881b6bced4d7ff1993dc4d6facd4faa69ff9ad3d9625806728f9",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": false,
+      "workers": 2,
+      "seed": 20575295,
+      "games": 32,
+      "rows": 3845,
+      "sha256": "28f4d34ace1a6646b0e5b5e727cf56175d692fff7c5c0a61ea1fccea60e000d6",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": false,
+      "workers": 2,
+      "seed": 20575296,
+      "games": 32,
+      "rows": 3728,
+      "sha256": "60331c0ae80dcff570299d02a1b2d53f2d5414ed546f76e515ee75a359d9c642",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": false,
+      "workers": 2,
+      "seed": 20575297,
+      "games": 32,
+      "rows": 3958,
+      "sha256": "0eae52f82ff273e077ad2e152bdd94f31af25b40a8cafd845d86c884cb4ea25c",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": false,
+      "workers": 8,
+      "seed": 20575288,
+      "games": 32,
+      "rows": 3934,
+      "sha256": "7170535c0de5198eea2d55ba80478d1dc327528301784f121808da845ed34519",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": false,
+      "workers": 8,
+      "seed": 20575289,
+      "games": 32,
+      "rows": 3965,
+      "sha256": "ba1f679e9f2168af31b42c44ce3b63da1f4f50506405181297bcb51a42f5d8a2",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": false,
+      "workers": 8,
+      "seed": 20575290,
+      "games": 32,
+      "rows": 4013,
+      "sha256": "f2ee044d3d7c607bc4a646de20b0e3c04296d78dddf244b43367c21e50b9354f",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": false,
+      "workers": 8,
+      "seed": 20575291,
+      "games": 32,
+      "rows": 3873,
+      "sha256": "f03a6a0e1c9c696891b6154e63869aaa0581e90571b1678b62bea4ce33b2cfa6",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": false,
+      "workers": 8,
+      "seed": 20575292,
+      "games": 32,
+      "rows": 3738,
+      "sha256": "1fb43b585e2dc6ab083a395077a314ad8c658516b104cf80b45ec36d3b5a2f6b",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": false,
+      "workers": 8,
+      "seed": 20575293,
+      "games": 32,
+      "rows": 4714,
+      "sha256": "a64d7ef292ec9635d15b7237a40627585b08085b75451e8e9bc36923ab0cdc9a",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": false,
+      "workers": 8,
+      "seed": 20575294,
+      "games": 32,
+      "rows": 4303,
+      "sha256": "c972f84f5812881b6bced4d7ff1993dc4d6facd4faa69ff9ad3d9625806728f9",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": false,
+      "workers": 8,
+      "seed": 20575295,
+      "games": 32,
+      "rows": 3845,
+      "sha256": "28f4d34ace1a6646b0e5b5e727cf56175d692fff7c5c0a61ea1fccea60e000d6",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": false,
+      "workers": 8,
+      "seed": 20575296,
+      "games": 32,
+      "rows": 3728,
+      "sha256": "60331c0ae80dcff570299d02a1b2d53f2d5414ed546f76e515ee75a359d9c642",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": false,
+      "workers": 8,
+      "seed": 20575297,
+      "games": 32,
+      "rows": 3958,
+      "sha256": "0eae52f82ff273e077ad2e152bdd94f31af25b40a8cafd845d86c884cb4ea25c",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": false,
+      "workers": 16,
+      "seed": 20575288,
+      "games": 32,
+      "rows": 3934,
+      "sha256": "7170535c0de5198eea2d55ba80478d1dc327528301784f121808da845ed34519",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": false,
+      "workers": 16,
+      "seed": 20575289,
+      "games": 32,
+      "rows": 3965,
+      "sha256": "ba1f679e9f2168af31b42c44ce3b63da1f4f50506405181297bcb51a42f5d8a2",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": false,
+      "workers": 16,
+      "seed": 20575290,
+      "games": 32,
+      "rows": 4013,
+      "sha256": "f2ee044d3d7c607bc4a646de20b0e3c04296d78dddf244b43367c21e50b9354f",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": false,
+      "workers": 16,
+      "seed": 20575291,
+      "games": 32,
+      "rows": 3873,
+      "sha256": "f03a6a0e1c9c696891b6154e63869aaa0581e90571b1678b62bea4ce33b2cfa6",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": false,
+      "workers": 16,
+      "seed": 20575292,
+      "games": 32,
+      "rows": 3738,
+      "sha256": "1fb43b585e2dc6ab083a395077a314ad8c658516b104cf80b45ec36d3b5a2f6b",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": false,
+      "workers": 16,
+      "seed": 20575293,
+      "games": 32,
+      "rows": 4714,
+      "sha256": "a64d7ef292ec9635d15b7237a40627585b08085b75451e8e9bc36923ab0cdc9a",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": false,
+      "workers": 16,
+      "seed": 20575294,
+      "games": 32,
+      "rows": 4303,
+      "sha256": "c972f84f5812881b6bced4d7ff1993dc4d6facd4faa69ff9ad3d9625806728f9",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": false,
+      "workers": 16,
+      "seed": 20575295,
+      "games": 32,
+      "rows": 3845,
+      "sha256": "28f4d34ace1a6646b0e5b5e727cf56175d692fff7c5c0a61ea1fccea60e000d6",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": false,
+      "workers": 16,
+      "seed": 20575296,
+      "games": 32,
+      "rows": 3728,
+      "sha256": "60331c0ae80dcff570299d02a1b2d53f2d5414ed546f76e515ee75a359d9c642",
+      "exit_code": 0
+    },
+    {
+      "engine": 1,
+      "tt": false,
+      "workers": 16,
+      "seed": 20575297,
+      "games": 32,
+      "rows": 3958,
+      "sha256": "0eae52f82ff273e077ad2e152bdd94f31af25b40a8cafd845d86c884cb4ea25c",
+      "exit_code": 0
+    }
+  ],
+  "engines": [
+    {
+      "path": "C:\\Users\\user\\Documents\\Codex\\2026-10-28\\new-chat-3\\outputs\\Toguz-Korgool-Engine\\build-search-v03\\toguz.exe",
+      "sha256": "4fe1c11492a735a63de0e66a7e56a1cdd4db560760750ee4dd0dd902695b055f"
+    },
+    {
+      "path": "C:\\Users\\user\\Documents\\Codex\\2026-10-28\\new-chat-3\\outputs\\Toguz-Korgool-Engine\\build-search-v03-generic\\toguz.exe",
+      "sha256": "0c8c954d0a140f8097dc04a9612dc23236d21fd4f7306671ad6b9b78510b6c35"
+    }
+  ],
+  "arguments": {
+    "engine": [
+      "build-search-v03/toguz.exe",
+      "build-search-v03-generic/toguz.exe"
+    ],
+    "model": "training/continuous/local/cycle-000004/candidate.json",
+    "report": "results/search-parallel-stress.json",
+    "work_dir": "work/parallel-stress",
+    "runs": 10,
+    "games": 32,
+    "depth": 2,
+    "seed": 20575288,
+    "workers": [
+      2,
+      8,
+      16
+    ]
+  },
+  "elapsed_seconds": 10.650600699998904,
+  "summary": {
+    "process_launches": 120,
+    "games": 3840,
+    "rows": 479874,
+    "worker_count_determinism": "checked per engine, TT mode and seed"
+  }
+}

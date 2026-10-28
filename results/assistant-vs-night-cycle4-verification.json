@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "plies": 70,
+  "scores_assistant_engine": [
+    58,
+    83
+  ],
+  "outcome_assistant": -1,
+  "model_sha256": "b7374cb0d51ac51bf8d1ea727fe852b42e0c44f678f465d4697e3762dac17e81",
+  "trace_sha256": "d5a5a720e28c6a2173050f566ae244f292f2a8a4d7620c939ef609ac9ce283d2",
+  "all_moves_replayed_and_states_validated": true
+}

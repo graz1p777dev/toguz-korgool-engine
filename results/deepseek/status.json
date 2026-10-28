@@ -1,0 +1,12 @@
+{
+  "model": "deepseek-flash",
+  "consecutive_losses": 5,
+  "usage": {
+    "requests": 81
+  },
+  "games": 5,
+  "terminal_games": 5,
+  "updated_at": 1793208063.7600856,
+  "disabled": true,
+  "disabled_reason": "five_consecutive_terminal_losses"
+}

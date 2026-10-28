@@ -1,0 +1,74 @@
+[
+  {
+    "K": 3,
+    "board_tuples_with_turn": 147668,
+    "expanded_score_tuples": 565020,
+    "expanded_2bit_bytes": 141255.0,
+    "expanded_canonical_2bit_bytes": 70627.5,
+    "hybrid_canonical_value_bytes": 75164,
+    "hybrid_GB": 7.5164e-05
+  },
+  {
+    "K": 4,
+    "board_tuples_with_turn": 748790,
+    "expanded_score_tuples": 3570630,
+    "expanded_2bit_bytes": 892657.5,
+    "expanded_canonical_2bit_bytes": 446328.75,
+    "hybrid_canonical_value_bytes": 381710,
+    "hybrid_GB": 0.00038171
+  },
+  {
+    "K": 6,
+    "board_tuples_with_turn": 11856152,
+    "expanded_score_tuples": 78881880,
+    "expanded_2bit_bytes": 19720470.0,
+    "expanded_canonical_2bit_bytes": 9860235.0,
+    "hybrid_canonical_value_bytes": 6062672,
+    "hybrid_GB": 0.006062672
+  },
+  {
+    "K": 8,
+    "board_tuples_with_turn": 120107702,
+    "expanded_score_tuples": 1025507670,
+    "expanded_2bit_bytes": 256376917.5,
+    "expanded_canonical_2bit_bytes": 128188458.75,
+    "hybrid_canonical_value_bytes": 61616126,
+    "hybrid_GB": 0.061616126
+  },
+  {
+    "K": 10,
+    "board_tuples_with_turn": 891121660,
+    "expanded_score_tuples": 9288596460,
+    "expanded_2bit_bytes": 2322149115.0,
+    "expanded_canonical_2bit_bytes": 1161074557.5,
+    "hybrid_canonical_value_bytes": 458683940,
+    "hybrid_GB": 0.45868394
+  },
+  {
+    "K": 12,
+    "board_tuples_with_turn": 5240892930,
+    "expanded_score_tuples": 64510132050,
+    "expanded_2bit_bytes": 16127533012.5,
+    "expanded_canonical_2bit_bytes": 8063766506.25,
+    "hybrid_canonical_value_bytes": 2706939690,
+    "hybrid_GB": 2.70693969
+  },
+  {
+    "K": 16,
+    "board_tuples_with_turn": 109066626060,
+    "expanded_score_tuples": 1753870697100,
+    "expanded_2bit_bytes": 438467674275.0,
+    "expanded_canonical_2bit_bytes": 219233837137.5,
+    "hybrid_canonical_value_bytes": 56737274460,
+    "hybrid_GB": 56.73727446
+  },
+  {
+    "K": 20,
+    "board_tuples_with_turn": 1394609476260,
+    "expanded_score_tuples": 27687664633860,
+    "expanded_2bit_bytes": 6921916158465.0,
+    "expanded_canonical_2bit_bytes": 3460958079232.5,
+    "hybrid_canonical_value_bytes": 730882738740,
+    "hybrid_GB": 730.88273874
+  }
+]
